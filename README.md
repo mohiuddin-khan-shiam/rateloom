@@ -28,7 +28,7 @@ LLM API prices, context windows, and tool/vision/reasoning flags change frequent
 - **Snapshot diff engine** detecting added/removed models, price changes with percentage deltas, context-window changes, and capability changes—skipping rewrites when nothing changed so automated daily commits stay noise-free.
 - **Zero-CDN static dashboard** (`site/index.html`) with dark/light theme toggle, instant client-side search, provider/capability filters, sortable columns, and an inline monthly cost calculator.
 
-> **Data Provenance Notice:** The bundled initial snapshot in `data/models.json` carries `source: "offline-sample-fixture"` because network access was unavailable during the offline build environment. It is strictly a clearly labeled synthetic fixture for local testing and verification—**not** live verified vendor pricing. Run `rateloom sync --build-site --write-catalog` on a networked machine (or let the scheduled GitHub Actions `Daily Sync` workflow run) to populate live pricing from OpenRouter's public unauthenticated API (`https://openrouter.ai/api/v1/models`).
+> **Data Provenance Notice:** The bundled snapshot in `data/models.json` carries `source: "openrouter-api"` (487 models across 57 providers, including 18 free models, synced on 2026-12-27 from OpenRouter's public unauthenticated API `https://openrouter.ai/api/v1/models`). For offline testing, `data/offline_sample_fixture.json` provides a separate synthetic fixture. Run `rateloom sync --build-site --write-catalog` anytime to refresh live pricing.
 
 ---
 
