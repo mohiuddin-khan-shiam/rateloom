@@ -1,0 +1,9 @@
+id,provider,name,context_length,max_output_tokens,prompt_price_per_m,completion_price_per_m,blended_price_per_m,modality,supports_tools,supports_vision,supports_reasoning,supports_structured_output,is_free,source,updated_at
+anthropic/sample-frontier-sonnet,anthropic,Sample Frontier Sonnet (Offline Fixture),200000,16384,3.0,15.0,6.0,text+image->text,True,True,True,True,False,offline-sample-fixture,2026-12-27T00:00:00Z
+deepseek/sample-reasoner-r,deepseek,Sample Reasoner R (Offline Fixture),128000,16384,0.55,2.19,0.96,text->text,True,False,True,True,False,offline-sample-fixture,2026-12-27T00:00:00Z
+google/sample-flash-long,google,Sample Flash Long-Context (Offline Fixture),1000000,8192,0.1,0.4,0.175,text+image->text,True,True,False,True,False,offline-sample-fixture,2026-12-27T00:00:00Z
+meta-llama/sample-instruct-free:free,meta-llama,Sample Open Instruct Free (Offline Fixture),131072,4096,0.0,0.0,0.0,text->text,True,False,False,False,True,offline-sample-fixture,2026-12-27T00:00:00Z
+mistralai/sample-small-budget,mistralai,Sample Small Budget (Offline Fixture),128000,8192,0.2,0.6,0.3,text->text,True,False,False,True,False,offline-sample-fixture,2026-12-27T00:00:00Z
+openai/sample-mini,openai,Sample Mini (Offline Fixture),128000,16384,0.15,0.6,0.2625,text+image->text,True,True,False,True,False,offline-sample-fixture,2026-12-27T00:00:00Z
+openai/sample-reasoning-pro,openai,Sample Reasoning Pro (Offline Fixture),200000,32768,15.0,60.0,26.25,text+image->text,True,True,True,True,False,offline-sample-fixture,2026-12-27T00:00:00Z
+qwen/sample-coder-free:free,qwen,Sample Coder Free (Offline Fixture),32768,4096,0.0,0.0,0.0,text->text,False,False,False,False,True,offline-sample-fixture,2026-12-27T00:00:00Z

@@ -1,0 +1,5 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Documentation & Usage
+    url: https://github.com/mohiuddin-khan-shiam/rateloom#readme
+    about: Check CLI usage, dataset schemas, and offline-first workflow docs.

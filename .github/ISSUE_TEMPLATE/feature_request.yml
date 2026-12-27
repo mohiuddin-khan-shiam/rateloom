@@ -1,0 +1,26 @@
+name: Feature request
+description: Propose a new data adapter, CLI option, dataset export, or dashboard feature.
+title: "[Feature]: "
+labels: ["enhancement"]
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: Problem or use case
+      description: What workflow or question would this feature unlock?
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Proposed solution
+      description: Describe the CLI flags, output schema, or UI behavior you envision.
+    validations:
+      required: true
+  - type: checkboxes
+    id: constraints
+    attributes:
+      label: Compatibility check
+      options:
+        - label: Compatible with zero mandatory third-party runtime dependencies
+          required: false

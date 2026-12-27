@@ -1,0 +1,29 @@
+name: Bug report
+description: Report a bug in rateloom parsing, pricing math, diffing, dashboard generation, or CLI behavior.
+title: "[Bug]: "
+labels: ["bug"]
+body:
+  - type: textarea
+    id: description
+    attributes:
+      label: Description
+      description: Clearly describe what happened and what you expected.
+    validations:
+      required: true
+  - type: textarea
+    id: repro
+    attributes:
+      label: Steps to reproduce
+      description: Share the exact command, flags, and minimal input fixture (if applicable).
+      placeholder: |
+        rateloom estimate --prompt 1000 --completion 500 --models provider/model
+    validations:
+      required: true
+  - type: input
+    id: environment
+    attributes:
+      label: Environment
+      description: OS, Python version, and rateloom version (`rateloom --version`).
+      placeholder: Windows 11, Python 3.12, rateloom 0.1.0
+    validations:
+      required: true

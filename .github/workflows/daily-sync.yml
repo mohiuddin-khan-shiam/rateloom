@@ -1,0 +1,46 @@
+name: Daily Sync
+
+on:
+  schedule:
+    - cron: "19 4 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  sync:
+    name: Sync LLM catalog & rebuild outputs
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+
+      - name: Install uv
+        uses: astral-sh/setup-uv@v5
+        with:
+          enable-cache: true
+
+      - name: Set up Python 3.12
+        run: uv python install 3.12
+
+      - name: Install rateloom
+        run: uv sync
+
+      - name: Sync live pricing catalog
+        run: uv run rateloom sync --out-dir data --build-site --site-out site/index.html --write-catalog --catalog-out CATALOG.md
+
+      - name: Validate updated catalog
+        run: uv run rateloom validate --input data/models.json
+
+      - name: Commit changes only when catalog changed
+        run: |
+          if [ -z "$(git status --porcelain -- data/ CATALOG.md site/)" ]; then
+            echo "No catalog changes detected; skipping commit."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/models.json data/models.csv data/models.db CATALOG.md site/index.html
+          git commit -m "chore(data): sync LLM pricing catalog"
+          git push
