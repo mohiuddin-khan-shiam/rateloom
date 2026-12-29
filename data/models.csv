@@ -1,483 +1,483 @@
 id,provider,name,context_length,max_output_tokens,prompt_price_per_m,completion_price_per_m,blended_price_per_m,modality,supports_tools,supports_vision,supports_reasoning,supports_structured_output,is_free,source,updated_at
-aion-labs/aion-2.0,aion-labs,AionLabs: Aion-2.0,131072,32768,0.8,1.6,1.0,text->text,True,False,True,True,False,openrouter-api,2026-12-28T13:14:39Z
-aion-labs/aion-3.0,aion-labs,AionLabs: Aion-3.0,131072,32768,3.0,6.0,3.75,text->text,True,False,True,True,False,openrouter-api,2026-12-28T13:14:39Z
-aion-labs/aion-3.0-mini,aion-labs,AionLabs: Aion-3.0-Mini,131072,32768,0.7,1.4,0.875,text->text,True,False,True,True,False,openrouter-api,2026-12-28T13:14:39Z
-aion-labs/aion-3.5,aion-labs,AionLabs: Aion 3.5,262144,32768,3.0,6.0,3.75,text->text,True,False,True,True,False,openrouter-api,2026-12-28T13:14:39Z
-aion-labs/aion-3.5-mini,aion-labs,AionLabs: Aion 3.5 Mini,262144,32768,0.7,1.4,0.875,text->text,True,False,True,True,False,openrouter-api,2026-12-28T13:14:39Z
-aion-labs/aion-rp-llama-3.1-8b,aion-labs,AionLabs: Aion-RP 1.0 (8B),32768,29491,0.8,1.6,1.0,text->text,False,False,False,False,False,openrouter-api,2026-12-28T13:14:39Z
-amazon/ergo-1.0,amazon,Amazon Ergo,1048576,131072,1.0,3.0,1.5,text->text,True,False,True,True,False,openrouter-api,2026-12-28T13:14:39Z
-amazon/ergo-1.0:batch,amazon,Amazon Ergo (batch),1048576,131072,0.5,1.337,0.70925,text->text,True,False,True,True,False,openrouter-api,2026-12-28T13:14:39Z
-amazon/ergo-1.0:tee,amazon,Amazon Ergo (TEE),1048576,131072,1.6,5.05,2.4625,text->text,True,False,True,True,False,openrouter-api,2026-12-28T13:14:39Z
-amazon/nova-2-lite-v1,amazon,Amazon: Nova 2 Lite,1000000,65535,0.33,2.75,0.935,text+image+file+video->text,True,True,True,False,False,openrouter-api,2026-12-28T13:14:39Z
-amazon/nova-lite-v1,amazon,Amazon: Nova Lite 1.0,300000,5120,0.06,0.24,0.105,text+image->text,True,True,False,False,False,openrouter-api,2026-12-28T13:14:39Z
-amazon/nova-micro-v1,amazon,Amazon: Nova Micro 1.0,128000,5120,0.035,0.14,0.06125,text->text,True,False,False,False,False,openrouter-api,2026-12-28T13:14:39Z
-amazon/nova-pro-v1,amazon,Amazon: Nova Pro 1.0,300000,5120,0.8,3.2,1.4,text+image->text,True,True,False,False,False,openrouter-api,2026-12-28T13:14:39Z
-anthropic/claude-fable-5,anthropic,Anthropic: Claude Fable 5,1000000,128000,10.0,50.0,20.0,text+image+file->text,True,True,True,True,False,openrouter-api,2026-12-28T13:14:39Z
-anthropic/claude-fable-5.1,anthropic,Anthropic: Claude Fable 5.1,1000000,128000,10.0,50.0,20.0,text+image+file->text,True,True,True,True,False,openrouter-api,2026-12-28T13:14:39Z
-anthropic/claude-fable-5.1:batch,anthropic,Anthropic: Claude Fable 5.1 (batch),1000000,128000,5.0,25.0,10.0,text+image+file->text,True,True,True,True,False,openrouter-api,2026-12-28T13:14:39Z
-anthropic/claude-fable-5.2,anthropic,Anthropic: Claude Fable 5.2,1000000,128000,8.0,40.0,16.0,text+image+file->text,True,True,True,True,False,openrouter-api,2026-12-28T13:14:39Z
-anthropic/claude-fable-5.2:batch,anthropic,Anthropic: Claude Fable 5.2 (batch),1000000,128000,4.0,20.0,8.0,text+image+file->text,True,True,True,True,False,openrouter-api,2026-12-28T13:14:39Z
-anthropic/claude-fable-5:batch,anthropic,Anthropic: Claude Fable 5 (batch),1000000,128000,5.0,25.0,10.0,text+image+file->text,True,True,True,True,False,openrouter-api,2026-12-28T13:14:39Z
-anthropic/claude-haiku-4.5,anthropic,Anthropic: Claude Haiku 4.5,200000,64000,1.0,5.0,2.0,text+image+file->text,True,True,True,True,False,openrouter-api,2026-12-28T13:14:39Z
-anthropic/claude-haiku-4.5:batch,anthropic,Anthropic: Claude Haiku 4.5 (batch),200000,64000,0.5,2.5,1.0,text+image+file->text,True,True,True,True,False,openrouter-api,2026-12-28T13:14:39Z
-anthropic/claude-haiku-5.5,anthropic,Anthropic: Claude Haiku 5.5,1000000,128000,0.1,0.5,0.2,text+image+file->text,True,True,True,True,False,openrouter-api,2026-12-28T13:14:39Z
-anthropic/claude-haiku-5.5:batch,anthropic,Anthropic: Claude Haiku 5.5 (batch),1000000,128000,0.05,0.25,0.1,text+image+file->text,True,True,True,True,False,openrouter-api,2026-12-28T13:14:39Z
-anthropic/claude-mythos-5,anthropic,Anthropic: Claude Mythos 5,1000000,128000,10.0,50.0,20.0,text+image+file->text,True,True,True,True,False,openrouter-api,2026-12-28T13:14:39Z
-anthropic/claude-mythos-5.1,anthropic,Anthropic: Claude Mythos 5.1,1000000,128000,10.0,50.0,20.0,text+image+file->text,True,True,True,True,False,openrouter-api,2026-12-28T13:14:39Z
-anthropic/claude-mythos-5.2,anthropic,Anthropic: Claude Mythos 5.2,1000000,128000,8.0,40.0,16.0,text+image+file->text,True,True,True,True,False,openrouter-api,2026-12-28T13:14:39Z
-anthropic/claude-opus-4.1,anthropic,Anthropic: Claude Opus 4.1,200000,32000,15.0,75.0,30.0,text+image+file->text,True,True,True,False,False,openrouter-api,2026-12-28T13:14:39Z
-anthropic/claude-opus-4.5,anthropic,Anthropic: Claude Opus 4.5,200000,64000,5.0,25.0,10.0,text+image+file->text,True,True,True,True,False,openrouter-api,2026-12-28T13:14:39Z
-anthropic/claude-opus-4.5:batch,anthropic,Anthropic: Claude Opus 4.5 (batch),200000,64000,2.5,12.5,5.0,text+image+file->text,True,True,True,True,False,openrouter-api,2026-12-28T13:14:39Z
-anthropic/claude-opus-4.6,anthropic,Anthropic: Claude Opus 4.6,1000000,128000,5.0,25.0,10.0,text+image+file->text,True,True,True,True,False,openrouter-api,2026-12-28T13:14:39Z
-anthropic/claude-opus-4.6:batch,anthropic,Anthropic: Claude Opus 4.6 (batch),1000000,128000,2.5,12.5,5.0,text+image+file->text,True,True,True,True,False,openrouter-api,2026-12-28T13:14:39Z
-anthropic/claude-opus-4.7,anthropic,Anthropic: Claude Opus 4.7,1000000,128000,5.0,25.0,10.0,text+image+file->text,True,True,True,True,False,openrouter-api,2026-12-28T13:14:39Z
-anthropic/claude-opus-4.7:batch,anthropic,Anthropic: Claude Opus 4.7 (batch),1000000,128000,2.5,12.5,5.0,text+image+file->text,True,True,True,True,False,openrouter-api,2026-12-28T13:14:39Z
-anthropic/claude-opus-4.8,anthropic,Anthropic: Claude Opus 4.8,1000000,128000,5.0,25.0,10.0,text+image+file->text,True,True,True,True,False,openrouter-api,2026-12-28T13:14:39Z
-anthropic/claude-opus-4.8:batch,anthropic,Anthropic: Claude Opus 4.8 (batch),1000000,128000,2.5,12.5,5.0,text+image+file->text,True,True,True,True,False,openrouter-api,2026-12-28T13:14:39Z
-anthropic/claude-opus-5,anthropic,Anthropic: Claude Opus 5,1000000,128000,5.0,25.0,10.0,text+image+file->text,True,True,True,True,False,openrouter-api,2026-12-28T13:14:39Z
-anthropic/claude-opus-5.5,anthropic,Anthropic: Claude Opus 5.5,1000000,128000,4.0,20.0,8.0,text+image+file->text,True,True,True,True,False,openrouter-api,2026-12-28T13:14:39Z
-anthropic/claude-opus-5.5:batch,anthropic,Anthropic: Claude Opus 5.5 (batch),1000000,128000,2.0,10.0,4.0,text+image+file->text,True,True,True,True,False,openrouter-api,2026-12-28T13:14:39Z
-anthropic/claude-opus-5.6,anthropic,Anthropic: Claude Opus 5.6,1000000,128000,4.0,20.0,8.0,text+image+file->text,True,True,True,True,False,openrouter-api,2026-12-28T13:14:39Z
-anthropic/claude-opus-5.6:batch,anthropic,Anthropic: Claude Opus 5.6 (batch),1000000,128000,2.0,10.0,4.0,text+image+file->text,True,True,True,True,False,openrouter-api,2026-12-28T13:14:39Z
-anthropic/claude-opus-5:batch,anthropic,Anthropic: Claude Opus 5 (batch),1000000,128000,2.5,12.5,5.0,text+image+file->text,True,True,True,True,False,openrouter-api,2026-12-28T13:14:39Z
-anthropic/claude-sonnet-4.5,anthropic,Anthropic: Claude Sonnet 4.5,1000000,64000,3.0,15.0,6.0,text+image+file->text,True,True,True,True,False,openrouter-api,2026-12-28T13:14:39Z
-anthropic/claude-sonnet-4.6,anthropic,Anthropic: Claude Sonnet 4.6,1000000,128000,3.0,15.0,6.0,text+image+file->text,True,True,True,True,False,openrouter-api,2026-12-28T13:14:39Z
-anthropic/claude-sonnet-4.6:batch,anthropic,Anthropic: Claude Sonnet 4.6 (batch),1000000,128000,1.5,7.5,3.0,text+image+file->text,True,True,True,True,False,openrouter-api,2026-12-28T13:14:39Z
-anthropic/claude-sonnet-5,anthropic,Anthropic: Claude Sonnet 5,1000000,128000,2.0,10.0,4.0,text+image+file->text,True,True,True,True,False,openrouter-api,2026-12-28T13:14:39Z
-anthropic/claude-sonnet-5.5,anthropic,Anthropic: Claude Sonnet 5.5,1000000,128000,2.0,10.0,4.0,text+image+file->text,True,True,True,True,False,openrouter-api,2026-12-28T13:14:39Z
-anthropic/claude-sonnet-5.5:batch,anthropic,Anthropic: Claude Sonnet 5.5 (batch),1000000,128000,1.0,5.0,2.0,text+image+file->text,True,True,True,True,False,openrouter-api,2026-12-28T13:14:39Z
-anthropic/claude-sonnet-5.6,anthropic,Anthropic: Claude Sonnet 5.6,1000000,128000,2.0,10.0,4.0,text+image+file->text,True,True,True,True,False,openrouter-api,2026-12-28T13:14:39Z
-anthropic/claude-sonnet-5.6:batch,anthropic,Anthropic: Claude Sonnet 5.6 (batch),1000000,128000,1.0,5.0,2.0,text+image+file->text,True,True,True,True,False,openrouter-api,2026-12-28T13:14:39Z
-anthropic/claude-sonnet-5:batch,anthropic,Anthropic: Claude Sonnet 5 (batch),1000000,128000,1.0,5.0,2.0,text+image+file->text,True,True,True,True,False,openrouter-api,2026-12-28T13:14:39Z
-~anthropic/claude-fable-latest,anthropic,Anthropic: Claude Fable Latest,1000000,128000,8.0,40.0,16.0,text+image+file->text,True,True,True,True,False,openrouter-api,2026-12-28T13:14:39Z
-~anthropic/claude-haiku-latest,anthropic,Anthropic: Claude Haiku Latest,1000000,128000,0.1,0.5,0.2,text+image+file->text,True,True,True,True,False,openrouter-api,2026-12-28T13:14:39Z
-~anthropic/claude-opus-latest,anthropic,Anthropic: Claude Opus Latest,1000000,128000,4.0,20.0,8.0,text+image+file->text,True,True,True,True,False,openrouter-api,2026-12-28T13:14:39Z
-~anthropic/claude-sonnet-latest,anthropic,Anthropic: Claude Sonnet Latest,1000000,128000,2.0,10.0,4.0,text+image+file->text,True,True,True,True,False,openrouter-api,2026-12-28T13:14:39Z
-baidu/ernie-5.5-flash-preview,baidu,Baidu: ERNIE-5.5-Flash-Preview,1024000,921600,0.28,1.13,0.4925,text->text,True,False,True,True,False,openrouter-api,2026-12-28T13:14:39Z
-baidu/ernie-light-dt-1.0-intl,baidu,Baidu: ERNIE-Light-DT-1.0,1024000,131072,1.13,3.94,1.8325,text->text,True,False,True,True,False,openrouter-api,2026-12-28T13:14:39Z
-bytedance/ui-tars-1.5-7b,bytedance,ByteDance: UI-TARS 7B,128000,2048,0.1,0.2,0.125,text+image->text,False,True,False,True,False,openrouter-api,2026-12-28T13:14:39Z
-bytedance-seed/seed-2-1-turbo,bytedance-seed,ByteDance Seed: Seed 2.1 Turbo,262144,235929,0.5,2.5,1.0,text+image+video->text,True,True,True,True,False,openrouter-api,2026-12-28T13:14:39Z
-bytedance-seed/seed-2.0-lite,bytedance-seed,ByteDance Seed: Seed-2.0-Lite,262144,131072,0.25,2.0,0.6875,text+image+video->text,True,True,True,True,False,openrouter-api,2026-12-28T13:14:39Z
-bytedance-seed/seed-2.0-mini,bytedance-seed,ByteDance Seed: Seed-2.0-Mini,262144,131072,0.1,0.4,0.175,text+image+video->text,True,True,True,True,False,openrouter-api,2026-12-28T13:14:39Z
-cognitivecomputations/dolphin-mistral-24b-venice-edition,cognitivecomputations,Venice: Uncensored,128000,8192,0.2,0.9,0.375,text->text,False,False,False,True,False,openrouter-api,2026-12-28T13:14:39Z
-cohere/command-a,cohere,Cohere: Command A,256000,8192,2.5,10.0,4.375,text->text,True,False,False,True,False,openrouter-api,2026-12-28T13:14:39Z
-cohere/command-a-plus,cohere,Cohere: Command A+,192000,64000,0.3,1.5,0.6,text+image->text,True,True,True,True,False,openrouter-api,2026-12-28T13:14:39Z
-cohere/command-r-08-2024,cohere,Cohere: Command R (08-2024),128000,4000,0.15,0.6,0.2625,text->text,True,False,False,True,False,openrouter-api,2026-12-28T13:14:39Z
-cohere/command-r-plus-08-2024,cohere,Cohere: Command R+ (08-2024),128000,4000,2.5,10.0,4.375,text->text,True,False,False,True,False,openrouter-api,2026-12-28T13:14:39Z
-cohere/command-r7b-12-2024,cohere,Cohere: Command R7B (12-2024),128000,4000,0.0375,0.15,0.065625,text->text,True,False,False,True,False,openrouter-api,2026-12-28T13:14:39Z
-deepseek/deepseek-chat,deepseek,DeepSeek: DeepSeek V3,163840,16000,0.2574,1.0287,0.450225,text->text,True,False,False,True,False,openrouter-api,2026-12-28T13:14:39Z
-deepseek/deepseek-chat-v3-0324,deepseek,DeepSeek: DeepSeek V3 0324,163840,147456,0.25,1.0,0.4375,text->text,True,False,False,True,False,openrouter-api,2026-12-28T13:14:39Z
-deepseek/deepseek-chat-v3.1,deepseek,DeepSeek: DeepSeek V3.1,163840,147456,0.25,0.95,0.425,text->text,True,False,True,True,False,openrouter-api,2026-12-28T13:14:39Z
-deepseek/deepseek-r1-0528,deepseek,DeepSeek: R1 0528,163840,32768,0.5,2.15,0.9125,text->text,True,False,True,True,False,openrouter-api,2026-12-28T13:14:39Z
-deepseek/deepseek-v3.1-terminus,deepseek,DeepSeek: DeepSeek V3.1 Terminus,163840,147456,0.27,1.0,0.4525,text->text,True,False,True,True,False,openrouter-api,2026-12-28T13:14:39Z
-deepseek/deepseek-v3.2,deepseek,DeepSeek: DeepSeek V3.2,163840,147456,0.26,0.38,0.29,text->text,True,False,True,True,False,openrouter-api,2026-12-28T13:14:39Z
-deepseek/deepseek-v3.2-exp,deepseek,DeepSeek: DeepSeek V3.2 Exp,163840,147456,0.27,0.41,0.305,text->text,True,False,True,True,False,openrouter-api,2026-12-28T13:14:39Z
-deepseek/deepseek-v3.2:tee,deepseek,DeepSeek: DeepSeek V3.2 (TEE),163840,65536,1.42,4.7,2.24,text->text,True,False,True,True,False,openrouter-api,2026-12-28T13:14:39Z
-deepseek/deepseek-v4-flash,deepseek,DeepSeek: DeepSeek V4 Flash 0423,1048576,393216,0.09,0.18,0.1125,text->text,True,False,True,True,False,openrouter-api,2026-12-28T13:14:39Z
-deepseek/deepseek-v4-flash-0731,deepseek,DeepSeek: DeepSeek V4 Flash 0731,1048576,384000,0.06,0.18,0.09,text->text,True,False,True,True,False,openrouter-api,2026-12-28T13:14:39Z
-deepseek/deepseek-v4-flash-0731:batch,deepseek,DeepSeek: DeepSeek V4 Flash 0731 (batch),1048576,384000,0.048,0.144,0.072,text->text,True,False,True,True,False,openrouter-api,2026-12-28T13:14:39Z
-deepseek/deepseek-v4-flash-vision-exp,deepseek,DeepSeek: DeepSeek V4 Flash Vision Exp,1048576,262144,0.2156,0.6468,0.3234,text+image->text,True,True,True,True,False,openrouter-api,2026-12-28T13:14:39Z
-deepseek/deepseek-v4-pro,deepseek,DeepSeek: DeepSeek V4 Pro 0423,1048576,393216,0.89,1.5069,1.044225,text->text,True,False,True,True,False,openrouter-api,2026-12-28T13:14:39Z
-deepseek/deepseek-v4-pro-0813,deepseek,DeepSeek: DeepSeek V4 Pro 0813,1048576,393216,1.32,3.96,1.98,text->text,True,False,True,True,False,openrouter-api,2026-12-28T13:14:39Z
-deepseek/deepseek-v4.1-flash,deepseek,DeepSeek: DeepSeek V4.1 Flash,1048576,943718,0.05,0.24,0.0975,text+image->text,True,True,True,True,False,openrouter-api,2026-12-28T13:14:39Z
-deepseek/deepseek-v4.1-flash-1017,deepseek,DeepSeek: DeepSeek V4.1 Flash 1017,1048576,943718,0.04,0.3,0.105,text+image->text,True,True,True,True,False,openrouter-api,2026-12-28T13:14:39Z
-deepseek/deepseek-v4.1-flash-1017:batch,deepseek,DeepSeek: DeepSeek V4.1 Flash 1017 (batch),1048576,943718,0.035,0.149,0.0635,text+image->text,True,True,True,True,False,openrouter-api,2026-12-28T13:14:39Z
-deepseek/deepseek-v4.1-flash-1017:tee,deepseek,DeepSeek: DeepSeek V4.1 Flash 1017 (TEE),1048576,943718,0.3,1.2,0.525,text+image->text,True,True,True,True,False,openrouter-api,2026-12-28T13:14:39Z
-deepseek/deepseek-v4.1-flash-1214,deepseek,DeepSeek: DeepSeek V4.1 Flash 1214,1048576,943718,0.02,0.1,0.04,text+image->text,True,True,True,True,False,openrouter-api,2026-12-28T13:14:39Z
-deepseek/deepseek-v4.1-flash-1214:batch,deepseek,DeepSeek: DeepSeek V4.1 Flash 1214 (batch),1048576,943718,0.024,0.143,0.05375,text+image->text,True,True,True,True,False,openrouter-api,2026-12-28T13:14:39Z
-deepseek/deepseek-v4.1-flash-1214:tee,deepseek,DeepSeek: DeepSeek V4.1 Flash 1214 (TEE),1048576,65536,0.21,1.1,0.4325,text+image->text,True,True,True,True,False,openrouter-api,2026-12-28T13:14:39Z
-deepseek/deepseek-v4.1-flash:batch,deepseek,DeepSeek: DeepSeek V4.1 Flash (batch),1048576,384000,0.05,0.15,0.075,text+image->text,True,True,True,True,False,openrouter-api,2026-12-28T13:14:39Z
-~deepseek/deepseek-flash-latest,deepseek,DeepSeek: DeepSeek Flash Latest,1048576,943718,0.02,0.1,0.04,text+image->text,True,True,True,True,False,openrouter-api,2026-12-28T13:14:39Z
-~deepseek/deepseek-flash-latest:tee,deepseek,DeepSeek: DeepSeek Flash Latest (TEE),1048576,65536,0.21,1.1,0.4325,text+image->text,True,True,True,True,False,openrouter-api,2026-12-28T13:14:39Z
-~deepseek/deepseek-pro-latest,deepseek,DeepSeek: DeepSeek Pro Latest,1048576,393216,1.32,3.96,1.98,text->text,True,False,True,True,False,openrouter-api,2026-12-28T13:14:39Z
-~deepseek/deepseek-v4-flash-latest,deepseek,DeepSeek: DeepSeek V4 Flash Latest,1048576,384000,0.06,0.18,0.09,text->text,True,False,True,True,False,openrouter-api,2026-12-28T13:14:39Z
-elorian/glimpse,elorian,Elorian: Glimpse,262144,256000,0.6,3.0,1.2,text+image+video->text,True,True,True,True,False,openrouter-api,2026-12-28T13:14:39Z
-fireworks/ember-1,fireworks,Fireworks: Ember-1,1048576,943718,3.0,15.0,6.0,text+image->text,True,True,True,True,False,openrouter-api,2026-12-28T13:14:39Z
-google/gemini-2.5-flash-image,google,Google: Nano Banana (Gemini 2.5 Flash Image),32768,8192,0.3,2.5,0.85,text+image->text+image,False,True,False,True,False,openrouter-api,2026-12-28T13:14:39Z
-google/gemini-2.5-flash-lite,google,Google: Gemini 2.5 Flash Lite,1048576,65535,0.1,0.4,0.175,text+image+file+audio+video->text,True,True,True,True,False,openrouter-api,2026-12-28T13:14:39Z
-google/gemini-3-flash-preview,google,Google: Gemini 3 Flash Preview,1048576,65536,0.5,3.0,1.125,text+image+file+audio+video->text,True,True,True,True,False,openrouter-api,2026-12-28T13:14:39Z
-google/gemini-3-flash-preview:batch,google,Google: Gemini 3 Flash Preview (batch),1048576,65536,0.25,1.5,0.5625,text+image+file+audio+video->text,True,True,True,True,False,openrouter-api,2026-12-28T13:14:39Z
-google/gemini-3-pro-image,google,Google: Nano Banana Pro (Gemini 3 Pro Image),131072,32768,2.0,12.0,4.5,text+image->text+image,True,True,True,True,False,openrouter-api,2026-12-28T13:14:39Z
-google/gemini-3.1-flash-image,google,Google: Nano Banana 2 (Gemini 3.1 Flash Image),131072,58982,0.5,3.0,1.125,text+image->text+image,False,True,True,True,False,openrouter-api,2026-12-28T13:14:39Z
-google/gemini-3.1-flash-lite,google,Google: Gemini 3.1 Flash Lite,1048576,65536,0.25,1.5,0.5625,text+image+file+audio+video->text,True,True,True,True,False,openrouter-api,2026-12-28T13:14:39Z
-google/gemini-3.1-flash-lite-image,google,Google: Nano Banana 2 Lite (Gemini 3.1 Flash Lite Image),65536,58982,0.25,1.5,0.5625,text+image->text+image,False,True,True,True,False,openrouter-api,2026-12-28T13:14:39Z
-google/gemini-3.1-flash-lite-image:batch,google,Google: Nano Banana 2 Lite (Gemini 3.1 Flash Lite Image) (batch),65536,58982,0.125,0.75,0.28125,text+image->text+image,False,True,True,True,False,openrouter-api,2026-12-28T13:14:39Z
-google/gemini-3.1-flash-lite:batch,google,Google: Gemini 3.1 Flash Lite (batch),1048576,65536,0.125,0.75,0.28125,text+image+file+audio+video->text,True,True,True,True,False,openrouter-api,2026-12-28T13:14:39Z
-google/gemini-3.1-pro-preview,google,Google: Gemini 3.1 Pro Preview,1048576,65536,2.0,12.0,4.5,text+image+file+audio+video->text,True,True,True,True,False,openrouter-api,2026-12-28T13:14:39Z
-google/gemini-3.1-pro-preview-customtools,google,Google: Gemini 3.1 Pro Preview Custom Tools,1048576,65536,2.0,12.0,4.5,text+image+file+audio+video->text,True,True,True,True,False,openrouter-api,2026-12-28T13:14:39Z
-google/gemini-3.1-pro-preview:batch,google,Google: Gemini 3.1 Pro Preview (batch),1048576,65536,1.0,6.0,2.25,text+image+file+audio+video->text,True,True,True,True,False,openrouter-api,2026-12-28T13:14:39Z
-google/gemini-3.5-flash,google,Google: Gemini 3.5 Flash,1048576,65536,1.5,9.0,3.375,text+image+file+audio+video->text,True,True,True,True,False,openrouter-api,2026-12-28T13:14:39Z
-google/gemini-3.5-flash-lite,google,Google: Gemini 3.5 Flash Lite,1048576,65536,0.3,2.5,0.85,text+image+file+audio+video->text,True,True,True,True,False,openrouter-api,2026-12-28T13:14:39Z
-google/gemini-3.5-flash-lite:batch,google,Google: Gemini 3.5 Flash Lite (batch),1048576,65536,0.15,1.25,0.425,text+image+file+audio+video->text,True,True,True,True,False,openrouter-api,2026-12-28T13:14:39Z
-google/gemini-3.5-flash:batch,google,Google: Gemini 3.5 Flash (batch),1048576,65536,0.75,4.5,1.6875,text+image+file+audio+video->text,True,True,True,True,False,openrouter-api,2026-12-28T13:14:39Z
-google/gemini-3.6-flash,google,Google: Gemini 3.6 Flash,1048576,65536,0.75,3.75,1.5,text+image+file+audio+video->text,True,True,True,True,False,openrouter-api,2026-12-28T13:14:39Z
-google/gemini-3.6-flash:batch,google,Google: Gemini 3.6 Flash (batch),1048576,65536,0.375,1.875,0.75,text+image+file+audio+video->text,True,True,True,True,False,openrouter-api,2026-12-28T13:14:39Z
-google/gemini-3.7-flash,google,Google: Gemini 3.7 Flash,1048576,65536,0.75,3.75,1.5,text+image+file+audio+video->text,True,True,True,True,False,openrouter-api,2026-12-28T13:14:39Z
-google/gemini-3.7-flash:batch,google,Google: Gemini 3.7 Flash (batch),1048576,65536,0.375,1.875,0.75,text+image+file+audio+video->text,True,True,True,True,False,openrouter-api,2026-12-28T13:14:39Z
-google/gemini-3.8-flash,google,Google: Gemini 3.8 Flash,1048576,65536,0.825,4.125,1.65,text+image+file+audio+video->text,True,True,True,True,False,openrouter-api,2026-12-28T13:14:39Z
-google/gemini-3.8-flash:batch,google,Google: Gemini 3.8 Flash (batch),1048576,65536,0.375,1.875,0.75,text+image+file+audio+video->text,True,True,True,True,False,openrouter-api,2026-12-28T13:14:39Z
-google/gemini-4-argon,google,Google: Gemini 4 Argon,1048576,943718,4.0,20.0,8.0,text+image+file+audio+video->text,True,True,True,True,False,openrouter-api,2026-12-28T13:14:39Z
-google/gemini-4-argon:batch,google,Google: Gemini 4 Argon (batch),1048576,32768,2.0,10.0,4.0,text+image+file+audio+video->text,True,True,True,True,False,openrouter-api,2026-12-28T13:14:39Z
-google/gemini-4-carbon,google,Google: Gemini 4 Carbon,1048576,943718,4.0,20.0,8.0,text+image+file+audio+video->text,True,True,True,True,False,openrouter-api,2026-12-28T13:14:39Z
-google/gemini-4-carbon:batch,google,Google: Gemini 4 Carbon (batch),1048576,943718,2.0,10.0,4.0,text+image+file+audio+video->text,True,True,True,True,False,openrouter-api,2026-12-28T13:14:39Z
-google/gemini-4-hydrogen,google,Google: Gemini 4 Hydrogen,1048576,943718,1.5,7.5,3.0,text+image+file+audio+video->text,True,True,True,True,False,openrouter-api,2026-12-28T13:14:39Z
-google/gemini-4-hydrogen:batch,google,Google: Gemini 4 Hydrogen (batch),1048576,943718,0.75,3.75,1.5,text+image+file+audio+video->text,True,True,True,True,False,openrouter-api,2026-12-28T13:14:39Z
-google/gemini-4-neon,google,Google: Gemini 4 Neon,1048576,943718,3.0,15.0,6.0,text+image+file+audio+video->text,True,True,True,True,False,openrouter-api,2026-12-28T13:14:39Z
-google/gemini-4-neon:batch,google,Google: Gemini 4 Neon (batch),1048576,943718,1.5,7.5,3.0,text+image+file+audio+video->text,True,True,True,True,False,openrouter-api,2026-12-28T13:14:39Z
-google/gemini-helium,google,Google: Gemini Helium,1048576,65536,1.5,7.5,3.0,text+image+file+audio+video->text,True,True,True,True,False,openrouter-api,2026-12-28T13:14:39Z
-google/gemini-helium:batch,google,Google: Gemini Helium (batch),1048576,65536,0.75,3.75,1.5,text+image+file+audio+video->text,True,True,True,True,False,openrouter-api,2026-12-28T13:14:39Z
-google/gemini-nano-banana-2.1,google,Google: Nano Banana 2.1,65536,58982,1.5,7.5,3.0,text+image->text+image,True,True,True,True,False,openrouter-api,2026-12-28T13:14:39Z
-google/gemini-nano-banana-2.1:batch,google,Google: Nano Banana 2.1 (batch),65536,58982,0.75,3.75,1.5,text+image->text+image,True,True,True,True,False,openrouter-api,2026-12-28T13:14:39Z
-google/gemini-nano-banana-3,google,Google: Nano Banana 3,131072,65536,1.5,7.5,3.0,text+image->text+image,True,True,True,False,False,openrouter-api,2026-12-28T13:14:39Z
-google/gemini-nano-banana-3:batch,google,Google: Nano Banana 3 (batch),131072,65536,0.75,3.75,1.5,text+image->text+image,True,True,True,False,False,openrouter-api,2026-12-28T13:14:39Z
-google/gemini-omni-1.1-flash,google,Google: Gemini Omni 1.1 Flash,131072,65536,1.5,9.0,3.375,text+image+video->text+video,False,True,True,False,False,openrouter-api,2026-12-28T13:14:39Z
-google/gemini-omni-1.2-flash,google,Google: Gemini Omni 1.2 Flash,131072,65536,1.5,9.0,3.375,text+image+video->text+video,False,True,True,False,False,openrouter-api,2026-12-28T13:14:39Z
-google/gemma-2-27b-it,google,Google: Gemma 2 27B,8192,2048,0.65,0.65,0.65,text->text,False,False,False,True,False,openrouter-api,2026-12-28T13:14:39Z
-google/gemma-3-12b-it,google,Google: Gemma 3 12B,131072,16384,0.05,0.15,0.075,text+image->text,True,True,False,True,False,openrouter-api,2026-12-28T13:14:39Z
-google/gemma-3-27b-it,google,Google: Gemma 3 27B,131072,117964,0.08,0.45,0.1725,text+image->text,True,True,False,True,False,openrouter-api,2026-12-28T13:14:39Z
-google/gemma-3-4b-it,google,Google: Gemma 3 4B,131072,16384,0.05,0.1,0.0625,text+image->text,False,True,False,True,False,openrouter-api,2026-12-28T13:14:39Z
-google/gemma-4-26b-a4b-it,google,Google: Gemma 4 26B A4B,262144,235929,0.075,0.225,0.1125,text+image+video->text,True,True,True,True,False,openrouter-api,2026-12-28T13:14:39Z
-google/gemma-4-26b-a4b-it:free,google,Google: Gemma 4 26B A4B  (free),262144,32768,0.0,0.0,0.0,text+image+video->text,True,True,True,True,True,openrouter-api,2026-12-28T13:14:39Z
-google/gemma-4-26b-a4b-it:tee,google,Google: Gemma 4 26B A4B  (TEE),262144,235929,0.032,0.117,0.05325,text+image+video->text,True,True,True,True,False,openrouter-api,2026-12-28T13:14:39Z
-google/gemma-4-31b-it,google,Google: Gemma 4 31B,262144,16384,0.085,0.142,0.09925,text+image+video->text,True,True,True,True,False,openrouter-api,2026-12-28T13:14:39Z
-google/gemma-4-31b-it:free,google,Google: Gemma 4 31B (free),262144,32768,0.0,0.0,0.0,text+image+video->text,True,True,True,True,True,openrouter-api,2026-12-28T13:14:39Z
-google/gemma-4-31b-it:tee,google,Google: Gemma 4 31B (TEE),262144,65536,0.095,0.29,0.14375,text+image+video->text,True,True,True,True,False,openrouter-api,2026-12-28T13:14:39Z
-google/lyria-3-clip-preview,google,Google: Lyria 3 Clip Preview,1048576,65536,0.0,0.0,0.0,text+image->text+audio,False,True,False,True,True,openrouter-api,2026-12-28T13:14:39Z
-google/lyria-3-pro-preview,google,Google: Lyria 3 Pro Preview,1048576,65536,0.0,0.0,0.0,text+image->text+audio,False,True,False,True,True,openrouter-api,2026-12-28T13:14:39Z
-google/lyria-4,google,Google: Lyria 4,1048576,65536,0.0,0.0,0.0,text+audio->text+audio,False,False,False,True,True,openrouter-api,2026-12-28T13:14:39Z
-~google/gemini-carbon-latest,google,Google: Gemini Carbon Latest,1048576,943718,4.0,20.0,8.0,text+image+file+audio+video->text,True,True,True,True,False,openrouter-api,2026-12-28T13:14:39Z
-~google/gemini-flash-latest,google,Google: Gemini Flash Latest,1048576,65536,1.5,7.5,3.0,text+image+file+audio+video->text,True,True,True,True,False,openrouter-api,2026-12-28T13:14:39Z
-~google/gemini-helium-latest,google,Google: Gemini Helium Latest,1048576,65536,1.5,7.5,3.0,text+image+file+audio+video->text,True,True,True,True,False,openrouter-api,2026-12-28T13:14:39Z
-~google/gemini-neon-latest,google,Google: Gemini Neon Latest,1048576,943718,3.0,15.0,6.0,text+image+file+audio+video->text,True,True,True,True,False,openrouter-api,2026-12-28T13:14:39Z
-~google/gemini-pro-latest,google,Google: Gemini Pro Latest,1048576,943718,4.0,20.0,8.0,text+image+file+audio+video->text,True,True,True,True,False,openrouter-api,2026-12-28T13:14:39Z
-gryphe/mythomax-l2-13b,gryphe,MythoMax 13B,4096,3686,0.08,0.11,0.0875,text->text,False,False,False,True,False,openrouter-api,2026-12-28T13:14:39Z
-ibm-granite/granite-4.2-8b,ibm-granite,IBM: Granite 4.2 8B,131072,117964,0.06,0.15,0.0825,text->text,True,False,True,True,False,openrouter-api,2026-12-28T13:14:39Z
-inclusionai/ling-3.1-flash,inclusionai,inclusionAI: Ling 3.1 Flash,1048576,262144,0.4,1.2,0.6,text->text,True,False,True,True,False,openrouter-api,2026-12-28T13:14:39Z
-inclusionai/ling-3.2-air,inclusionai,inclusionAI: Ling 3.2 Air,262144,32768,0.5,1.0,0.625,text+image->text,True,True,True,False,False,openrouter-api,2026-12-28T13:14:39Z
-inclusionai/ling-3.2-flash,inclusionai,inclusionAI: Ling 3.2 Flash,262144,235929,0.3,0.9,0.45,text+image->text,True,True,True,True,False,openrouter-api,2026-12-28T13:14:39Z
-inclusionai/lingsante-3.1-air-vl,inclusionai,inclusionAI: LingSante 3.1 Air VL,131072,32768,0.12,0.36,0.18,text+image->text,True,True,True,True,False,openrouter-api,2026-12-28T13:14:39Z
-inference-net/schematron-v2-small,inference-net,Inference.net: Schematron V2 Small,128000,8192,0.05,0.23,0.095,text->text,False,False,False,True,False,openrouter-api,2026-12-28T13:14:39Z
-inference-net/schematron-v2-turbo,inference-net,Inference.net: Schematron V2 Turbo,128000,8192,0.03,0.15,0.06,text->text,False,False,False,True,False,openrouter-api,2026-12-28T13:14:39Z
-juice/juice-1,juice,MagicPath: Juice 1,32000,28800,4.0,22.0,8.5,text+image->text,False,True,False,False,False,openrouter-api,2026-12-28T13:14:39Z
-kt/midm-k-3.0-pro,kt,KT: Mi:dm K 3.0 Pro,261795,235615,0.2,0.8,0.35,text->text,True,False,True,True,False,openrouter-api,2026-12-28T13:14:39Z
-liquid/lfm-2.5-24b-a2b,liquid,LiquidAI: LFM2.5-24B-A2B,128000,8192,0.05,0.7,0.2125,text->text,True,False,True,True,False,openrouter-api,2026-12-28T13:14:39Z
-liquid/lfm-3-1.7b,liquid,LiquidAI: LFM3-1.7B,262144,8192,0.08,0.2,0.11,text->text,True,False,True,True,False,openrouter-api,2026-12-28T13:14:39Z
-liquid/lfm-3-1.7b:free,liquid,LiquidAI: LFM3-1.7B (free),262144,8192,0.0,0.0,0.0,text->text,True,False,True,True,True,openrouter-api,2026-12-28T13:14:39Z
-meta/muse-ember,meta,Meta: Muse Ember,1048576,524288,0.1,0.5,0.2,text+image+file+audio+video->text,True,True,True,True,False,openrouter-api,2026-12-28T13:14:39Z
-meta/muse-ember-1.1,meta,Meta: Muse Ember 1.1,1048576,943718,0.07,0.35,0.14,text+image+file+audio+video->text,True,True,True,True,False,openrouter-api,2026-12-28T13:14:39Z
-meta/muse-glimmer-1.5,meta,Meta: Muse Glimmer 1.5,1048576,943718,0.3,1.2,0.525,text+image+video->text,True,True,True,True,False,openrouter-api,2026-12-28T13:14:39Z
-meta/muse-glimmer-1.5:tee,meta,Meta: Muse Glimmer 1.5 (TEE),1048576,65536,0.3,1.2,0.525,text+image+video->text,True,True,True,True,False,openrouter-api,2026-12-28T13:14:39Z
-meta/muse-glimmer-30b,meta,Meta: Muse Glimmer 30B,131072,16384,0.3,1.2,0.525,text+image->text,True,True,True,True,False,openrouter-api,2026-12-28T13:14:39Z
-meta/muse-glimmer-30b:batch,meta,Meta: Muse Glimmer 30B (batch),131072,16384,0.24,0.96,0.42,text+image->text,True,True,True,True,False,openrouter-api,2026-12-28T13:14:39Z
-meta/muse-spark-1.1,meta,Meta: Muse Spark 1.1,1048576,943718,1.25,4.25,2.0,text+image+file+video->text,True,True,True,True,False,openrouter-api,2026-12-28T13:14:39Z
-meta/muse-spark-1.2,meta,Meta: Muse Spark 1.2,1048576,943718,1.25,4.25,2.0,text+image+file+video->text,True,True,True,True,False,openrouter-api,2026-12-28T13:14:39Z
-meta/muse-spark-1.3,meta,Meta: Muse Spark 1.3,1048576,943718,1.25,4.25,2.0,text+image+file+video->text,True,True,True,True,False,openrouter-api,2026-12-28T13:14:39Z
-meta/muse-spark-open,meta,Meta: Muse Spark Open,1048576,943718,1.25,4.25,2.0,text+image+file+audio+video->text,True,True,True,True,False,openrouter-api,2026-12-28T13:14:39Z
-meta/muse-wonder,meta,Meta: Muse Wonder,1048576,943718,4.0,20.0,8.0,text+image+file+audio+video->text,True,True,True,True,False,openrouter-api,2026-12-28T13:14:39Z
-meta-llama/llama-3.1-70b-instruct,meta-llama,Meta: Llama 3.1 70B Instruct,131072,8192,0.72,0.72,0.72,text->text,True,False,False,False,False,openrouter-api,2026-12-28T13:14:39Z
-meta-llama/llama-3.1-8b-instruct,meta-llama,Meta: Llama 3.1 8B Instruct,131072,16384,0.02,0.04,0.025,text->text,True,False,False,True,False,openrouter-api,2026-12-28T13:14:39Z
-meta-llama/llama-3.2-3b-instruct,meta-llama,Meta: Llama 3.2 3B Instruct,131072,117964,0.05,0.33,0.12,text->text,False,False,False,True,False,openrouter-api,2026-12-28T13:14:39Z
-meta-llama/llama-3.3-70b-instruct,meta-llama,Meta: Llama 3.3 70B Instruct,131072,32768,0.59,0.79,0.64,text->text,True,False,False,True,False,openrouter-api,2026-12-28T13:14:39Z
-meta-llama/llama-4-maverick,meta-llama,Meta: Llama 4 Maverick,524288,32768,0.35,1.0,0.5125,text+image->text,True,True,False,True,False,openrouter-api,2026-12-28T13:14:39Z
-meta-llama/llama-4-scout,meta-llama,Meta: Llama 4 Scout,1310720,16384,0.1,0.3,0.15,text+image->text,True,True,False,True,False,openrouter-api,2026-12-28T13:14:39Z
-meta-llama/llama-guard-4-12b,meta-llama,Meta: Llama Guard 4 12B,163840,16384,0.18,0.18,0.18,text+image->text,False,True,False,False,False,openrouter-api,2026-12-28T13:14:39Z
-microsoft/phi-4,microsoft,Microsoft: Phi 4,16384,14745,0.07,0.14,0.0875,text->text,False,False,False,True,False,openrouter-api,2026-12-28T13:14:39Z
-minimax/minimax-m2.5,minimax,MiniMax: MiniMax M2.5,65536,58982,0.3,1.2,0.525,text->text,True,False,True,True,False,openrouter-api,2026-12-28T13:14:39Z
-minimax/minimax-m2.7,minimax,MiniMax: MiniMax M2.7,196608,131072,0.6,1.8,0.9,text->text,True,False,True,False,False,openrouter-api,2026-12-28T13:14:39Z
-minimax/minimax-m3,minimax,MiniMax: MiniMax M3,1048576,512000,0.3,1.2,0.525,text+image+video->text,True,True,True,True,False,openrouter-api,2026-12-28T13:14:39Z
-minimax/minimax-m3.1-flash,minimax,MiniMax: MiniMax M3.1 Flash,1048576,524288,0.15,0.6,0.2625,text+image+video->text,True,True,True,True,False,openrouter-api,2026-12-28T13:14:39Z
-minimax/minimax-m3:batch,minimax,MiniMax: MiniMax M3 (batch),524288,512000,0.224,0.88,0.388,text+image+video->text,True,True,True,True,False,openrouter-api,2026-12-28T13:14:39Z
-minimax/minimax-m4,minimax,MiniMax: MiniMax M4,1048576,524288,0.8,3.1,1.375,text+image+video->text,True,True,True,True,False,openrouter-api,2026-12-28T13:14:39Z
-mistralai/codestral-2508,mistralai,Mistral: Codestral 2508,256000,204800,0.3,0.9,0.45,text+file->text,True,False,False,True,False,openrouter-api,2026-12-28T13:14:39Z
-mistralai/codestral-2508:batch,mistralai,Mistral: Codestral 2508 (batch),256000,204800,0.15,0.45,0.225,text+file->text,True,False,False,True,False,openrouter-api,2026-12-28T13:14:39Z
-mistralai/ministral-14b-2512,mistralai,Mistral: Ministral 3 14B 2512,262144,209715,0.2,0.2,0.2,text+image->text,True,True,False,True,False,openrouter-api,2026-12-28T13:14:39Z
-mistralai/ministral-3b-2512,mistralai,Mistral: Ministral 3 3B 2512,131072,104857,0.1,0.1,0.1,text+image->text,True,True,False,True,False,openrouter-api,2026-12-28T13:14:39Z
-mistralai/ministral-8b-2512,mistralai,Mistral: Ministral 3 8B 2512,262144,209715,0.15,0.15,0.15,text+image->text,True,True,False,True,False,openrouter-api,2026-12-28T13:14:39Z
-mistralai/ministral-8b-2512:batch,mistralai,Mistral: Ministral 3 8B 2512 (batch),262144,209715,0.075,0.075,0.075,text+image->text,True,True,False,True,False,openrouter-api,2026-12-28T13:14:39Z
-mistralai/mistral-5-flash,mistralai,Mistral: Mistral 5 Flash,1048576,262144,0.084,0.24,0.123,text+image->text,True,True,True,True,False,openrouter-api,2026-12-28T13:14:39Z
-mistralai/mistral-5-nano,mistralai,Mistral: Mistral 5 Nano,1048576,262144,0.042,0.12,0.0615,text+image->text,True,True,True,True,False,openrouter-api,2026-12-28T13:14:39Z
-mistralai/mistral-large-2512,mistralai,Mistral: Mistral Large 3 2512,262144,209715,0.5,1.5,0.75,text+image+file->text,True,True,False,True,False,openrouter-api,2026-12-28T13:14:39Z
-mistralai/mistral-large-2512:batch,mistralai,Mistral: Mistral Large 3 2512 (batch),262144,209715,0.25,0.75,0.375,text+image+file->text,True,True,False,True,False,openrouter-api,2026-12-28T13:14:39Z
-mistralai/mistral-large-4-0,mistralai,Mistral: Mistral Large 4,1048576,262144,0.7,2.1,1.05,text+image->text,True,True,True,True,False,openrouter-api,2026-12-28T13:14:39Z
-mistralai/mistral-medium-3-5,mistralai,Mistral: Mistral Medium 3.5,262144,209715,1.5,7.5,3.0,text+image+file->text,True,True,True,True,False,openrouter-api,2026-12-28T13:14:39Z
-mistralai/mistral-medium-3-5:batch,mistralai,Mistral: Mistral Medium 3.5 (batch),262144,209715,0.75,3.75,1.5,text+image+file->text,True,True,True,True,False,openrouter-api,2026-12-28T13:14:39Z
-mistralai/mistral-nemo,mistralai,Mistral: Mistral Nemo,131072,16384,0.029,0.03,0.02925,text->text,True,False,False,True,False,openrouter-api,2026-12-28T13:14:39Z
-mistralai/mistral-nemo:tee,mistralai,Mistral: Mistral Nemo (TEE),131072,65536,0.03,0.03,0.03,text->text,True,False,False,True,False,openrouter-api,2026-12-28T13:14:39Z
-mistralai/mistral-small-24b-instruct-2501,mistralai,Mistral: Mistral Small 3,32768,16384,0.05,0.08,0.0575,text->text,False,False,False,True,False,openrouter-api,2026-12-28T13:14:39Z
-mistralai/mistral-small-2603,mistralai,Mistral: Mistral Small 4,262144,209715,0.15,0.6,0.2625,text+image->text,True,True,True,True,False,openrouter-api,2026-12-28T13:14:39Z
-mistralai/mistral-small-2603:batch,mistralai,Mistral: Mistral Small 4 (batch),262144,209715,0.075,0.3,0.13125,text+image->text,True,True,True,True,False,openrouter-api,2026-12-28T13:14:39Z
-mistralai/mistral-small-3.1-24b-instruct,mistralai,Mistral: Mistral Small 3.1 24B,128000,102400,0.351,0.555,0.402,text+image->text,True,True,False,True,False,openrouter-api,2026-12-28T13:14:39Z
-mistralai/mistral-small-3.2-24b-instruct,mistralai,Mistral: Mistral Small 3.2 24B,131072,16384,0.075,0.2,0.10625,text+image->text,True,True,False,True,False,openrouter-api,2026-12-28T13:14:39Z
-mistralai/pixtral-large-2502,mistralai,Mistral: Pixtral Large 2502,128000,102400,2.0,6.0,3.0,text+image->text,False,True,False,False,False,openrouter-api,2026-12-28T13:14:39Z
-mistralai/voxtral-small-24b-2507,mistralai,Mistral: Voxtral Small 24B 2507,32768,26214,0.1,0.3,0.15,text+file+audio->text,True,False,False,True,False,openrouter-api,2026-12-28T13:14:39Z
-moonshotai/kimi-k2.5,moonshotai,MoonshotAI: Kimi K2.5,262144,235929,0.6,3.0,1.2,text+image->text,True,True,True,True,False,openrouter-api,2026-12-28T13:14:39Z
-moonshotai/kimi-k2.6,moonshotai,MoonshotAI: Kimi K2.6,262144,235929,0.65,3.41,1.34,text+image->text,True,True,True,True,False,openrouter-api,2026-12-28T13:14:39Z
-moonshotai/kimi-k2.7-code,moonshotai,MoonshotAI: Kimi K2.7 Code,262144,235929,0.63,3.5,1.3475,text+image->text,True,True,True,True,False,openrouter-api,2026-12-28T13:14:39Z
-moonshotai/kimi-k3,moonshotai,MoonshotAI: Kimi K3,1048576,943718,0.192,15.9,4.119,text+image+video->text,True,True,True,True,False,openrouter-api,2026-12-28T13:14:39Z
-moonshotai/kimi-k3.1-pro,moonshotai,MoonshotAI: Kimi K3.1 Pro,1048576,943718,0.3,8.0,2.225,text+image+video->text,True,True,True,True,False,openrouter-api,2026-12-28T13:14:39Z
-moonshotai/kimi-k3.1-pro:batch,moonshotai,MoonshotAI: Kimi K3.1 Pro (batch),1048576,943718,0.372,5.583,1.67475,text+image+video->text,True,True,True,True,False,openrouter-api,2026-12-28T13:14:39Z
-moonshotai/kimi-k3.1-pro:tee,moonshotai,MoonshotAI: Kimi K3.1 Pro (TEE),1048576,65535,2.7,13.5,5.4,text+image+video->text,True,True,True,True,False,openrouter-api,2026-12-28T13:14:39Z
-moonshotai/kimi-k3.2-flash,moonshotai,MoonshotAI: Kimi K3.2 Flash,1048576,943718,0.3,1.2,0.525,text+image+video->text,True,True,True,True,False,openrouter-api,2026-12-28T13:14:39Z
-moonshotai/kimi-k3:batch,moonshotai,MoonshotAI: Kimi K3 (batch),1048576,16384,2.28,11.4,4.56,text+image+video->text,True,True,True,True,False,openrouter-api,2026-12-28T13:14:39Z
-~moonshotai/kimi-latest,moonshotai,MoonshotAI: Kimi Latest,1048576,943718,0.192,15.9,4.119,text+image+video->text,True,True,True,True,False,openrouter-api,2026-12-28T13:14:39Z
-~moonshotai/kimi-pro-latest,moonshotai,MoonshotAI: Kimi Pro Latest,1048576,943718,0.3,8.0,2.225,text+image+video->text,True,True,True,True,False,openrouter-api,2026-12-28T13:14:39Z
-~moonshotai/kimi-pro-latest:tee,moonshotai,MoonshotAI: Kimi Pro Latest (TEE),1048576,65535,2.7,13.5,5.4,text+image+video->text,True,True,True,True,False,openrouter-api,2026-12-28T13:14:39Z
-morph/morph-v3-fast,morph,Morph: Morph V3 Fast,262144,131072,0.8,1.2,0.9,text->text,False,False,False,True,False,openrouter-api,2026-12-28T13:14:39Z
-morph/morph-v3-large,morph,Morph: Morph V3 Large,262144,131072,0.9,1.9,1.15,text->text,False,False,False,True,False,openrouter-api,2026-12-28T13:14:39Z
-morph/morph-v3-large:batch,morph,Morph: Morph V3 Large (batch),262144,131072,0.45,0.95,0.575,text->text,False,False,False,True,False,openrouter-api,2026-12-28T13:14:39Z
-motif-technologies/motif-3,motif-technologies,Motif Technologies: Motif 3,262144,235929,0.3,1.2,0.525,text->text,True,False,True,True,False,openrouter-api,2026-12-28T13:14:39Z
-nex-agi/nex-ic,nex-agi,Nex AGI: Nex-IC,262144,235929,0.6,2.4,1.05,text+image->text,True,True,True,True,False,openrouter-api,2026-12-28T13:14:39Z
-nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free,nvidia,NVIDIA: Nemotron 3 Nano Omni (free),256000,65536,0.0,0.0,0.0,text+image+audio+video->text,True,True,True,False,True,openrouter-api,2026-12-28T13:14:39Z
-nvidia/nemotron-3-super-120b-a12b,nvidia,NVIDIA: Nemotron 3 Super,262144,16384,0.075,0.4,0.15625,text->text,True,False,True,True,False,openrouter-api,2026-12-28T13:14:39Z
-nvidia/nemotron-3-ultra-550b-a55b,nvidia,NVIDIA: Nemotron 3 Ultra,262144,235929,0.3,1.2,0.525,text->text,True,False,True,True,False,openrouter-api,2026-12-28T13:14:39Z
-nvidia/nemotron-3-ultra-550b-a55b:free,nvidia,NVIDIA: Nemotron 3 Ultra (free),1000000,65536,0.0,0.0,0.0,text->text,True,False,True,False,True,openrouter-api,2026-12-28T13:14:39Z
-nvidia/nemotron-3.5-lightning,nvidia,NVIDIA: Nemotron 3.5 Lightning,262144,235929,0.05,0.16,0.0775,text->text,True,False,True,True,False,openrouter-api,2026-12-28T13:14:39Z
-nvidia/nemotron-3.5-lightning:free,nvidia,NVIDIA: Nemotron 3.5 Lightning (free),1000000,65536,0.0,0.0,0.0,text->text,True,False,True,False,True,openrouter-api,2026-12-28T13:14:39Z
-nvidia/nemotron-3.5-super-vl,nvidia,NVIDIA: Nemotron 3.5 Super VL,1048576,943718,0.15,0.47,0.23,text+image+video->text,True,True,True,True,False,openrouter-api,2026-12-28T13:14:39Z
-nvidia/nemotron-3.5-super-vl:free,nvidia,NVIDIA: Nemotron 3.5 Super VL (free),1000000,131072,0.0,0.0,0.0,text+image+video->text,True,True,True,True,True,openrouter-api,2026-12-28T13:14:39Z
-openai/gpt-4.1,openai,OpenAI: GPT-4.1,1047576,32768,2.0,8.0,3.5,text+image+file->text,True,True,False,True,False,openrouter-api,2026-12-28T13:14:39Z
-openai/gpt-4.1-mini,openai,OpenAI: GPT-4.1 Mini,1047576,32768,0.4,1.6,0.7,text+image+file->text,True,True,False,True,False,openrouter-api,2026-12-28T13:14:39Z
-openai/gpt-4.1-mini:batch,openai,OpenAI: GPT-4.1 Mini (batch),1047576,32768,0.2,0.8,0.35,text+image+file->text,True,True,False,True,False,openrouter-api,2026-12-28T13:14:39Z
-openai/gpt-4.1-nano,openai,OpenAI: GPT-4.1 Nano,1047576,942818,0.1,0.4,0.175,text+image+file->text,True,True,False,True,False,openrouter-api,2026-12-28T13:14:39Z
-openai/gpt-4.1:batch,openai,OpenAI: GPT-4.1 (batch),1047576,32768,1.0,4.0,1.75,text+image+file->text,True,True,False,True,False,openrouter-api,2026-12-28T13:14:39Z
-openai/gpt-4o,openai,OpenAI: GPT-4o,128000,16384,2.5,10.0,4.375,text+image+file->text,True,True,False,True,False,openrouter-api,2026-12-28T13:14:39Z
-openai/gpt-4o-2024-05-13,openai,OpenAI: GPT-4o (2024-05-13),128000,4096,5.0,15.0,7.5,text+image+file->text,True,True,False,True,False,openrouter-api,2026-12-28T13:14:39Z
-openai/gpt-4o-2024-08-06,openai,OpenAI: GPT-4o (2024-08-06),128000,16384,2.5,10.0,4.375,text+image+file->text,True,True,False,True,False,openrouter-api,2026-12-28T13:14:39Z
-openai/gpt-4o-2024-11-20,openai,OpenAI: GPT-4o (2024-11-20),128000,16384,2.5,10.0,4.375,text+image+file->text,True,True,False,True,False,openrouter-api,2026-12-28T13:14:39Z
-openai/gpt-4o-mini,openai,OpenAI: GPT-4o-mini,128000,16384,0.15,0.6,0.2625,text+image+file->text,True,True,False,True,False,openrouter-api,2026-12-28T13:14:39Z
-openai/gpt-4o-mini-2024-07-18,openai,OpenAI: GPT-4o-mini (2024-07-18),128000,16384,0.15,0.6,0.2625,text+image+file->text,True,True,False,True,False,openrouter-api,2026-12-28T13:14:39Z
-openai/gpt-4o-mini:batch,openai,OpenAI: GPT-4o-mini (batch),128000,16384,0.075,0.3,0.13125,text+image+file->text,True,True,False,True,False,openrouter-api,2026-12-28T13:14:39Z
-openai/gpt-4o:batch,openai,OpenAI: GPT-4o (batch),128000,16384,1.25,5.0,2.1875,text+image+file->text,True,True,False,True,False,openrouter-api,2026-12-28T13:14:39Z
-openai/gpt-5,openai,OpenAI: GPT-5,400000,128000,1.25,10.0,3.4375,text+image+file->text,True,True,True,True,False,openrouter-api,2026-12-28T13:14:39Z
-openai/gpt-5-mini,openai,OpenAI: GPT-5 Mini,400000,360000,0.25,2.0,0.6875,text+image+file->text,True,True,True,True,False,openrouter-api,2026-12-28T13:14:39Z
-openai/gpt-5-nano,openai,OpenAI: GPT-5 Nano,400000,360000,0.05,0.4,0.1375,text+image+file->text,True,True,True,True,False,openrouter-api,2026-12-28T13:14:39Z
-openai/gpt-5.1,openai,OpenAI: GPT-5.1,400000,128000,1.25,10.0,3.4375,text+image+file->text,True,True,True,True,False,openrouter-api,2026-12-28T13:14:39Z
-openai/gpt-5.1-codex,openai,OpenAI: GPT-5.1-Codex,400000,128000,1.25,10.0,3.4375,text+image->text,True,True,True,True,False,openrouter-api,2026-12-28T13:14:39Z
-openai/gpt-5.1-codex-max,openai,OpenAI: GPT-5.1-Codex-Max,400000,128000,1.25,10.0,3.4375,text+image->text,True,True,True,True,False,openrouter-api,2026-12-28T13:14:39Z
-openai/gpt-5.1-codex-mini,openai,OpenAI: GPT-5.1-Codex-Mini,400000,128000,0.25,2.0,0.6875,text+image->text,True,True,True,True,False,openrouter-api,2026-12-28T13:14:39Z
-openai/gpt-5.1:batch,openai,OpenAI: GPT-5.1 (batch),400000,128000,0.625,5.0,1.71875,text+image+file->text,True,True,True,True,False,openrouter-api,2026-12-28T13:14:39Z
-openai/gpt-5.2,openai,OpenAI: GPT-5.2,400000,128000,1.75,14.0,4.8125,text+image+file->text,True,True,True,True,False,openrouter-api,2026-12-28T13:14:39Z
-openai/gpt-5.2-chat,openai,OpenAI: GPT-5.2 Chat,128000,32000,1.75,14.0,4.8125,text+image+file->text,True,True,False,True,False,openrouter-api,2026-12-28T13:14:39Z
-openai/gpt-5.2-codex,openai,OpenAI: GPT-5.2-Codex,400000,128000,1.75,14.0,4.8125,text+image->text,True,True,True,True,False,openrouter-api,2026-12-28T13:14:39Z
-openai/gpt-5.2-pro,openai,OpenAI: GPT-5.2 Pro,400000,128000,21.0,168.0,57.75,text+image+file->text,True,True,True,True,False,openrouter-api,2026-12-28T13:14:39Z
-openai/gpt-5.2-pro:batch,openai,OpenAI: GPT-5.2 Pro (batch),400000,128000,10.5,84.0,28.875,text+image+file->text,True,True,True,True,False,openrouter-api,2026-12-28T13:14:39Z
-openai/gpt-5.2:batch,openai,OpenAI: GPT-5.2 (batch),400000,128000,0.875,7.0,2.40625,text+image+file->text,True,True,True,True,False,openrouter-api,2026-12-28T13:14:39Z
-openai/gpt-5.3-codex,openai,OpenAI: GPT-5.3-Codex,400000,128000,1.75,14.0,4.8125,text+image+file->text,True,True,True,True,False,openrouter-api,2026-12-28T13:14:39Z
-openai/gpt-5.4,openai,OpenAI: GPT-5.4,1050000,128000,2.5,15.0,5.625,text+image+file->text,True,True,True,True,False,openrouter-api,2026-12-28T13:14:39Z
-openai/gpt-5.4-image-2,openai,OpenAI: GPT-5.4 Image 2,272000,128000,8.0,15.0,9.75,text+image+file->text+image,False,True,True,True,False,openrouter-api,2026-12-28T13:14:39Z
-openai/gpt-5.4-mini,openai,OpenAI: GPT-5.4 Mini,400000,128000,0.75,4.5,1.6875,text+image+file->text,True,True,True,True,False,openrouter-api,2026-12-28T13:14:39Z
-openai/gpt-5.4-mini:batch,openai,OpenAI: GPT-5.4 Mini (batch),400000,128000,0.375,2.25,0.84375,text+image+file->text,True,True,True,True,False,openrouter-api,2026-12-28T13:14:39Z
-openai/gpt-5.4-nano,openai,OpenAI: GPT-5.4 Nano,400000,128000,0.2,1.25,0.4625,text+image+file->text,True,True,True,True,False,openrouter-api,2026-12-28T13:14:39Z
-openai/gpt-5.4-nano:batch,openai,OpenAI: GPT-5.4 Nano (batch),400000,128000,0.1,0.625,0.23125,text+image+file->text,True,True,True,True,False,openrouter-api,2026-12-28T13:14:39Z
-openai/gpt-5.4-pro,openai,OpenAI: GPT-5.4 Pro,1050000,128000,30.0,180.0,67.5,text+image+file->text,True,True,True,True,False,openrouter-api,2026-12-28T13:14:39Z
-openai/gpt-5.4-pro:batch,openai,OpenAI: GPT-5.4 Pro (batch),1050000,128000,15.0,90.0,33.75,text+image+file->text,True,True,True,True,False,openrouter-api,2026-12-28T13:14:39Z
-openai/gpt-5.4:batch,openai,OpenAI: GPT-5.4 (batch),1050000,128000,1.25,7.5,2.8125,text+image+file->text,True,True,True,True,False,openrouter-api,2026-12-28T13:14:39Z
-openai/gpt-5.5,openai,OpenAI: GPT-5.5,1050000,128000,5.0,30.0,11.25,text+image+file->text,True,True,True,True,False,openrouter-api,2026-12-28T13:14:39Z
-openai/gpt-5.5-pro,openai,OpenAI: GPT-5.5 Pro,1050000,128000,30.0,180.0,67.5,text+image+file->text,True,True,True,True,False,openrouter-api,2026-12-28T13:14:39Z
-openai/gpt-5.5-pro:batch,openai,OpenAI: GPT-5.5 Pro (batch),1050000,128000,15.0,90.0,33.75,text+image+file->text,True,True,True,True,False,openrouter-api,2026-12-28T13:14:39Z
-openai/gpt-5.5:batch,openai,OpenAI: GPT-5.5 (batch),1050000,128000,2.5,15.0,5.625,text+image+file->text,True,True,True,True,False,openrouter-api,2026-12-28T13:14:39Z
-openai/gpt-5.6-cyber,openai,OpenAI: GPT-5.6 Cyber,400000,128000,12.5,75.0,28.125,text+image->text,True,True,True,True,False,openrouter-api,2026-12-28T13:14:39Z
-openai/gpt-5.6-luna,openai,OpenAI: GPT-5.6 Luna,1050000,128000,0.2,1.2,0.45,text+image+file->text,True,True,True,True,False,openrouter-api,2026-12-28T13:14:39Z
-openai/gpt-5.6-luna-pro,openai,OpenAI: GPT-5.6 Luna Pro,1050000,128000,0.2,1.2,0.45,text+image+file->text,True,True,True,True,False,openrouter-api,2026-12-28T13:14:39Z
-openai/gpt-5.6-luna-pro:batch,openai,OpenAI: GPT-5.6 Luna Pro (batch),1050000,128000,0.1,0.6,0.225,text+image+file->text,True,True,True,True,False,openrouter-api,2026-12-28T13:14:39Z
-openai/gpt-5.6-luna:batch,openai,OpenAI: GPT-5.6 Luna (batch),1050000,128000,0.1,0.6,0.225,text+image+file->text,True,True,True,True,False,openrouter-api,2026-12-28T13:14:39Z
-openai/gpt-5.6-sol,openai,OpenAI: GPT-5.6 Sol,1050000,128000,5.5,33.0,12.375,text+image+file->text,True,True,True,True,False,openrouter-api,2026-12-28T13:14:39Z
-openai/gpt-5.6-sol-pro,openai,OpenAI: GPT-5.6 Sol Pro,1050000,128000,5.0,30.0,11.25,text+image+file->text,True,True,True,True,False,openrouter-api,2026-12-28T13:14:39Z
-openai/gpt-5.6-sol-pro:batch,openai,OpenAI: GPT-5.6 Sol Pro (batch),1050000,128000,2.5,15.0,5.625,text+image+file->text,True,True,True,True,False,openrouter-api,2026-12-28T13:14:39Z
-openai/gpt-5.6-sol:batch,openai,OpenAI: GPT-5.6 Sol (batch),1050000,128000,2.5,15.0,5.625,text+image+file->text,True,True,True,True,False,openrouter-api,2026-12-28T13:14:39Z
-openai/gpt-5.6-terra,openai,OpenAI: GPT-5.6 Terra,1050000,128000,2.0,12.0,4.5,text+image+file->text,True,True,True,True,False,openrouter-api,2026-12-28T13:14:39Z
-openai/gpt-5.6-terra-pro,openai,OpenAI: GPT-5.6 Terra Pro,1050000,128000,2.0,12.0,4.5,text+image+file->text,True,True,True,True,False,openrouter-api,2026-12-28T13:14:39Z
-openai/gpt-5.6-terra-pro:batch,openai,OpenAI: GPT-5.6 Terra Pro (batch),1050000,128000,1.0,6.0,2.25,text+image+file->text,True,True,True,True,False,openrouter-api,2026-12-28T13:14:39Z
-openai/gpt-5.6-terra:batch,openai,OpenAI: GPT-5.6 Terra (batch),1050000,128000,1.0,6.0,2.25,text+image+file->text,True,True,True,True,False,openrouter-api,2026-12-28T13:14:39Z
-openai/gpt-6-astra,openai,OpenAI: GPT-6 Astra,1050000,128000,10.0,50.0,20.0,text+image+file->text,True,True,True,True,False,openrouter-api,2026-12-28T13:14:39Z
-openai/gpt-6-astra-pro,openai,OpenAI: GPT-6 Astra Pro,1050000,128000,10.0,50.0,20.0,text+image+file->text,True,True,True,True,False,openrouter-api,2026-12-28T13:14:39Z
-openai/gpt-6-astra-pro:batch,openai,OpenAI: GPT-6 Astra Pro (batch),1050000,128000,5.0,25.0,10.0,text+image+file->text,True,True,True,True,False,openrouter-api,2026-12-28T13:14:39Z
-openai/gpt-6-astra:batch,openai,OpenAI: GPT-6 Astra (batch),1050000,128000,5.0,25.0,10.0,text+image+file->text,True,True,True,True,False,openrouter-api,2026-12-28T13:14:39Z
-openai/gpt-6-luna,openai,OpenAI: GPT-6 Luna,1050000,128000,0.1,0.5,0.2,text+image+file->text,True,True,True,True,False,openrouter-api,2026-12-28T13:14:39Z
-openai/gpt-6-luna-pro,openai,OpenAI: GPT-6 Luna Pro,1050000,128000,0.1,0.5,0.2,text+image+file->text,True,True,True,True,False,openrouter-api,2026-12-28T13:14:39Z
-openai/gpt-6-luna-pro:batch,openai,OpenAI: GPT-6 Luna Pro (batch),1050000,128000,0.05,0.25,0.1,text+image+file->text,True,True,True,True,False,openrouter-api,2026-12-28T13:14:39Z
-openai/gpt-6-luna:batch,openai,OpenAI: GPT-6 Luna (batch),1050000,128000,0.05,0.25,0.1,text+image+file->text,True,True,True,True,False,openrouter-api,2026-12-28T13:14:39Z
-openai/gpt-6-sol,openai,OpenAI: GPT-6 Sol,1050000,128000,2.0,10.0,4.0,text+image+file->text,True,True,True,True,False,openrouter-api,2026-12-28T13:14:39Z
-openai/gpt-6-sol-pro,openai,OpenAI: GPT-6 Sol Pro,1050000,128000,2.0,10.0,4.0,text+image+file->text,True,True,True,True,False,openrouter-api,2026-12-28T13:14:39Z
-openai/gpt-6-sol-pro:batch,openai,OpenAI: GPT-6 Sol Pro (batch),1050000,128000,1.0,5.0,2.0,text+image+file->text,True,True,True,True,False,openrouter-api,2026-12-28T13:14:39Z
-openai/gpt-6-sol:batch,openai,OpenAI: GPT-6 Sol (batch),1050000,128000,1.0,5.0,2.0,text+image+file->text,True,True,True,True,False,openrouter-api,2026-12-28T13:14:39Z
-openai/gpt-6.1-sol,openai,OpenAI: GPT-6.1 Sol,1050000,128000,2.0,10.0,4.0,text+image+file->text,True,True,True,True,False,openrouter-api,2026-12-28T13:14:39Z
-openai/gpt-6.1-sol-pro,openai,OpenAI: GPT-6.1 Sol Pro,1050000,128000,2.0,10.0,4.0,text+image+file->text,True,True,True,True,False,openrouter-api,2026-12-28T13:14:39Z
-openai/gpt-6.1-sol-pro:batch,openai,OpenAI: GPT-6.1 Sol Pro (batch),1050000,128000,1.0,5.0,2.0,text+image+file->text,True,True,True,True,False,openrouter-api,2026-12-28T13:14:39Z
-openai/gpt-6.1-sol:batch,openai,OpenAI: GPT-6.1 Sol (batch),1050000,128000,1.0,5.0,2.0,text+image+file->text,True,True,True,True,False,openrouter-api,2026-12-28T13:14:39Z
-openai/gpt-6.1-terra,openai,OpenAI: GPT-6.1 Terra,1050000,128000,1.0,5.0,2.0,text+image+file->text,True,True,True,True,False,openrouter-api,2026-12-28T13:14:39Z
-openai/gpt-6.1-terra-pro,openai,OpenAI: GPT-6.1 Terra Pro,1050000,128000,1.0,5.0,2.0,text+image+file->text,True,True,True,True,False,openrouter-api,2026-12-28T13:14:39Z
-openai/gpt-6.1-terra-pro:batch,openai,OpenAI: GPT-6.1 Terra Pro (batch),1050000,128000,0.5,2.5,1.0,text+image+file->text,True,True,True,True,False,openrouter-api,2026-12-28T13:14:39Z
-openai/gpt-6.1-terra:batch,openai,OpenAI: GPT-6.1 Terra (batch),1050000,128000,0.5,2.5,1.0,text+image+file->text,True,True,True,True,False,openrouter-api,2026-12-28T13:14:39Z
-openai/gpt-6.2-astra,openai,OpenAI: GPT-6.2 Astra,1050000,128000,8.0,40.0,16.0,text+image+file->text,True,True,True,True,False,openrouter-api,2026-12-28T13:14:39Z
-openai/gpt-6.2-astra-pro,openai,OpenAI: GPT-6.2 Astra Pro,1050000,128000,8.0,40.0,16.0,text+image+file->text,True,True,True,True,False,openrouter-api,2026-12-28T13:14:39Z
-openai/gpt-6.2-astra-pro:batch,openai,OpenAI: GPT-6.2 Astra Pro (batch),1050000,128000,4.0,20.0,8.0,text+image+file->text,True,True,True,True,False,openrouter-api,2026-12-28T13:14:39Z
-openai/gpt-6.2-astra:batch,openai,OpenAI: GPT-6.2 Astra (batch),1050000,128000,4.0,20.0,8.0,text+image+file->text,True,True,True,True,False,openrouter-api,2026-12-28T13:14:39Z
-openai/gpt-6.2-cyber,openai,OpenAI: GPT-6.2 Cyber,1050000,128000,40.0,200.0,80.0,text->text,False,False,True,True,False,openrouter-api,2026-12-28T13:14:39Z
-openai/gpt-6.2-sol,openai,OpenAI: GPT-6.2 Sol,1050000,128000,2.0,10.0,4.0,text+image+file->text,True,True,True,True,False,openrouter-api,2026-12-28T13:14:39Z
-openai/gpt-6.2-sol-pro,openai,OpenAI: GPT-6.2 Sol Pro,1050000,128000,2.0,10.0,4.0,text+image+file->text,True,True,True,True,False,openrouter-api,2026-12-28T13:14:39Z
-openai/gpt-6.2-sol-pro:batch,openai,OpenAI: GPT-6.2 Sol Pro (batch),1050000,128000,1.0,5.0,2.0,text+image+file->text,True,True,True,True,False,openrouter-api,2026-12-28T13:14:39Z
-openai/gpt-6.2-sol:batch,openai,OpenAI: GPT-6.2 Sol (batch),1050000,128000,1.0,5.0,2.0,text+image+file->text,True,True,True,True,False,openrouter-api,2026-12-28T13:14:39Z
-openai/gpt-6.3-astra,openai,OpenAI: GPT-6.3 Astra,1050000,128000,8.0,40.0,16.0,text+image+file+audio->text,True,True,True,True,False,openrouter-api,2026-12-28T13:14:39Z
-openai/gpt-6.3-astra:batch,openai,OpenAI: GPT-6.3 Astra (batch),1050000,128000,4.0,20.0,8.0,text+image+file+audio->text,True,True,True,True,False,openrouter-api,2026-12-28T13:14:39Z
-openai/gpt-audio,openai,OpenAI: GPT Audio,128000,16384,2.5,10.0,4.375,text+audio->text+audio,True,False,False,True,False,openrouter-api,2026-12-28T13:14:39Z
-openai/gpt-audio-mini,openai,OpenAI: GPT Audio Mini,128000,16384,0.6,2.4,1.05,text+audio->text+audio,True,False,False,True,False,openrouter-api,2026-12-28T13:14:39Z
-openai/gpt-chat-latest,openai,OpenAI: GPT Chat Latest,400000,128000,5.0,30.0,11.25,text+image+file->text,True,True,False,True,False,openrouter-api,2026-12-28T13:14:39Z
-openai/gpt-oss-120b,openai,OpenAI: gpt-oss-120b,131072,117964,0.09,0.36,0.1575,text->text,True,False,True,True,False,openrouter-api,2026-12-28T13:14:39Z
-openai/gpt-oss-120b:batch,openai,OpenAI: gpt-oss-120b (batch),131072,117964,0.0296,0.136,0.0562,text->text,True,False,True,True,False,openrouter-api,2026-12-28T13:14:39Z
-openai/gpt-oss-120b:tee,openai,OpenAI: gpt-oss-120b (TEE),131072,65536,0.12,0.5,0.215,text->text,True,False,True,True,False,openrouter-api,2026-12-28T13:14:39Z
-openai/gpt-oss-20b,openai,OpenAI: gpt-oss-20b,131072,117964,0.03,0.13,0.055,text->text,True,False,True,True,False,openrouter-api,2026-12-28T13:14:39Z
-openai/gpt-oss-20b:batch,openai,OpenAI: gpt-oss-20b (batch),131072,117964,0.024,0.112,0.046,text->text,True,False,True,True,False,openrouter-api,2026-12-28T13:14:39Z
-openai/gpt-oss-safeguard-20b,openai,OpenAI: gpt-oss-safeguard-20b,131072,65536,0.17,0.36,0.2175,text->text,True,False,True,True,False,openrouter-api,2026-12-28T13:14:39Z
-~openai/gpt-astra-latest,openai,OpenAI: GPT Astra Latest,1050000,128000,8.0,40.0,16.0,text+image+file+audio->text,True,True,True,True,False,openrouter-api,2026-12-28T13:14:39Z
-~openai/gpt-luna-latest,openai,OpenAI: GPT Luna Latest,1050000,128000,0.1,0.5,0.2,text+image+file->text,True,True,True,True,False,openrouter-api,2026-12-28T13:14:39Z
-~openai/gpt-mini-latest,openai,OpenAI: GPT Mini Latest,400000,128000,0.75,4.5,1.6875,text+image+file->text,True,True,True,True,False,openrouter-api,2026-12-28T13:14:39Z
-~openai/gpt-sol-latest,openai,OpenAI: GPT Sol Latest,1050000,128000,2.0,10.0,4.0,text+image+file->text,True,True,True,True,False,openrouter-api,2026-12-28T13:14:39Z
-~openai/gpt-terra-latest,openai,OpenAI: GPT Terra Latest,1050000,128000,1.0,5.0,2.0,text+image+file->text,True,True,True,True,False,openrouter-api,2026-12-28T13:14:39Z
-openrouter/free,openrouter,Free Models Router,200000,,0.0,0.0,0.0,text+image->text,True,True,True,True,True,openrouter-api,2026-12-28T13:14:39Z
-particle-ai/particle-1,particle-ai,Particle AI: Particle-1,1048576,943718,0.07,0.5,0.1775,text+image->text,True,True,True,True,False,openrouter-api,2026-12-28T13:14:39Z
-particle-ai/particle-1:free,particle-ai,Particle AI: Particle-1 (free),1048576,943718,0.0,0.0,0.0,text+image->text,True,True,True,True,True,openrouter-api,2026-12-28T13:14:39Z
-perceptron/perceptron-mk1,perceptron,Perceptron: Perceptron Mk1,32768,8192,0.15,1.5,0.4875,text+image+video->text,False,True,True,True,False,openrouter-api,2026-12-28T13:14:39Z
-perceptron/perceptron-mk1.5,perceptron,Perceptron: Perceptron Mk1.5,36864,8192,0.15,1.5,0.4875,text+image+audio+video->text,True,True,True,True,False,openrouter-api,2026-12-28T13:14:39Z
-perplexity/sonar,perplexity,Perplexity: Sonar,127072,114364,1.0,1.0,1.0,text+image->text,False,True,False,False,False,openrouter-api,2026-12-28T13:14:39Z
-perplexity/sonar-deep-research,perplexity,Perplexity: Sonar Deep Research,128000,115200,2.0,8.0,3.5,text->text,False,False,True,False,False,openrouter-api,2026-12-28T13:14:39Z
-perplexity/sonar-pro,perplexity,Perplexity: Sonar Pro,200000,8000,3.0,15.0,6.0,text+image->text,False,True,False,False,False,openrouter-api,2026-12-28T13:14:39Z
-perplexity/sonar-pro-search,perplexity,Perplexity: Sonar Pro Search,200000,8000,3.0,15.0,6.0,text+image->text,False,True,True,True,False,openrouter-api,2026-12-28T13:14:39Z
-perplexity/sonar-reasoning-pro,perplexity,Perplexity: Sonar Reasoning Pro,128000,115200,2.0,8.0,3.5,text+image->text,False,True,True,False,False,openrouter-api,2026-12-28T13:14:39Z
-prime-intellect/intellect-4,prime-intellect,Prime Intellect: INTELLECT-4,1048576,131072,0.1,0.4,0.175,text->text,True,False,True,True,False,openrouter-api,2026-12-28T13:14:39Z
-prime-intellect/intellect-4:free,prime-intellect,Prime Intellect: INTELLECT-4 (free),1048576,131072,0.0,0.0,0.0,text->text,True,False,True,True,True,openrouter-api,2026-12-28T13:14:39Z
-prism-ml/ternary-bonsai-2-27b,prism-ml,PrismML: Ternary Bonsai 2 27B,262144,32768,0.075,0.5,0.18125,text+image->text,True,True,True,True,False,openrouter-api,2026-12-28T13:14:39Z
-prism-ml/ternary-bonsai-2-9b,prism-ml,PrismML: Ternary Bonsai 2 9B,262144,65536,0.08,0.13,0.0925,text+image->text,True,True,True,True,False,openrouter-api,2026-12-28T13:14:39Z
-qwen/qwen-2.5-72b-instruct,qwen,Qwen2.5 72B Instruct,32768,16384,0.36,0.4,0.37,text->text,True,False,False,True,False,openrouter-api,2026-12-28T13:14:39Z
-qwen/qwen-2.5-coder-32b-instruct,qwen,Qwen2.5 Coder 32B Instruct,32768,29491,0.66,1.0,0.745,text->text,False,False,False,True,False,openrouter-api,2026-12-28T13:14:39Z
-qwen/qwen-plus,qwen,Qwen: Qwen-Plus,1000000,32768,0.26,0.78,0.39,text->text,True,False,False,True,False,openrouter-api,2026-12-28T13:14:39Z
-qwen/qwen2.5-vl-72b-instruct,qwen,Qwen: Qwen2.5 VL 72B Instruct,128000,115200,0.8,1.0,0.85,text+image->text,False,True,False,True,False,openrouter-api,2026-12-28T13:14:39Z
-qwen/qwen3-14b,qwen,Qwen: Qwen3 14B,40960,16384,0.12,0.24,0.15,text->text,True,False,True,True,False,openrouter-api,2026-12-28T13:14:39Z
-qwen/qwen3-235b-a22b-2507,qwen,Qwen: Qwen3 235B A22B Instruct 2507,262144,235929,0.14,0.8,0.305,text->text,True,False,False,True,False,openrouter-api,2026-12-28T13:14:39Z
-qwen/qwen3-30b-a3b,qwen,Qwen: Qwen3 30B A3B,40960,16384,0.12,0.5,0.215,text->text,True,False,True,True,False,openrouter-api,2026-12-28T13:14:39Z
-qwen/qwen3-30b-a3b-instruct-2507,qwen,Qwen: Qwen3 30B A3B Instruct 2507,262144,235929,0.09,0.3,0.1425,text->text,True,False,False,True,False,openrouter-api,2026-12-28T13:14:39Z
-qwen/qwen3-30b-a3b-instruct-2507:tee,qwen,Qwen: Qwen3 30B A3B Instruct 2507 (TEE),262144,65536,0.1,0.32,0.155,text->text,True,False,False,True,False,openrouter-api,2026-12-28T13:14:39Z
-qwen/qwen3-32b,qwen,Qwen: Qwen3 32B,131072,16384,0.08,0.28,0.13,text->text,True,False,True,True,False,openrouter-api,2026-12-28T13:14:39Z
-qwen/qwen3-coder,qwen,Qwen: Qwen3 Coder 480B A35B,262144,65536,0.3,1.0,0.475,text->text,True,False,False,True,False,openrouter-api,2026-12-28T13:14:39Z
-qwen/qwen3-coder-30b-a3b-instruct,qwen,Qwen: Qwen3 Coder 30B A3B Instruct,262144,235929,0.15,0.6,0.2625,text->text,True,False,False,True,False,openrouter-api,2026-12-28T13:14:39Z
-qwen/qwen3-coder-flash,qwen,Qwen: Qwen3 Coder Flash,1000000,65536,0.195,0.975,0.39,text->text,True,False,False,True,False,openrouter-api,2026-12-28T13:14:39Z
-qwen/qwen3-coder-next,qwen,Qwen: Qwen3 Coder Next,262144,235929,0.12,0.8,0.29,text->text,True,False,False,True,False,openrouter-api,2026-12-28T13:14:39Z
-qwen/qwen3-coder-next:tee,qwen,Qwen: Qwen3 Coder Next (TEE),262144,65536,0.11,0.8,0.2825,text->text,True,False,False,True,False,openrouter-api,2026-12-28T13:14:39Z
-qwen/qwen3-next-80b-a3b-instruct,qwen,Qwen: Qwen3 Next 80B A3B Instruct,262144,16384,0.09,1.1,0.3425,text->text,True,False,False,True,False,openrouter-api,2026-12-28T13:14:39Z
-qwen/qwen3-vl-235b-a22b-instruct,qwen,Qwen: Qwen3 VL 235B A22B Instruct,262144,235929,0.21,1.9,0.6325,text+image->text,True,True,False,True,False,openrouter-api,2026-12-28T13:14:39Z
-qwen/qwen3-vl-30b-a3b-instruct,qwen,Qwen: Qwen3 VL 30B A3B Instruct,262144,16384,0.15,0.6,0.2625,text+image->text,True,True,False,True,False,openrouter-api,2026-12-28T13:14:39Z
-qwen/qwen3-vl-30b-a3b-instruct:tee,qwen,Qwen: Qwen3 VL 30B A3B Instruct (TEE),262144,16384,0.17,0.65,0.29,text+image->text,True,True,False,True,False,openrouter-api,2026-12-28T13:14:39Z
-qwen/qwen3-vl-8b-instruct,qwen,Qwen: Qwen3 VL 8B Instruct,262144,235929,0.25,0.75,0.375,text+image->text,True,True,False,True,False,openrouter-api,2026-12-28T13:14:39Z
-qwen/qwen3.5-122b-a10b,qwen,Qwen: Qwen3.5-122B-A10B,262144,65536,0.26,2.08,0.715,text+image+video->text,True,True,True,True,False,openrouter-api,2026-12-28T13:14:39Z
-qwen/qwen3.5-27b,qwen,Qwen: Qwen3.5-27B,262144,81920,0.26,2.6,0.845,text+image+video->text,True,True,True,True,False,openrouter-api,2026-12-28T13:14:39Z
-qwen/qwen3.5-27b:tee,qwen,Qwen: Qwen3.5-27B (TEE),262144,235929,0.225,1.88,0.63875,text+image+video->text,True,True,True,True,False,openrouter-api,2026-12-28T13:14:39Z
-qwen/qwen3.5-35b-a3b,qwen,Qwen: Qwen3.5-35B-A3B,262144,81920,0.14,1.0,0.355,text+image+video->text,True,True,True,True,False,openrouter-api,2026-12-28T13:14:39Z
-qwen/qwen3.5-397b-a17b,qwen,Qwen: Qwen3.5 397B A17B,262144,235929,0.5,3.6,1.275,text+image+video->text,True,True,True,True,False,openrouter-api,2026-12-28T13:14:39Z
-qwen/qwen3.5-9b,qwen,Qwen: Qwen3.5-9B,262144,40960,0.085,0.125,0.095,text+image+video->text,True,True,True,True,False,openrouter-api,2026-12-28T13:14:39Z
-qwen/qwen3.5-flash-02-23,qwen,Qwen: Qwen3.5-Flash,1000000,65536,0.065,0.26,0.11375,text+image+video->text,True,True,True,True,False,openrouter-api,2026-12-28T13:14:39Z
-qwen/qwen3.5-plus-02-15,qwen,Qwen: Qwen3.5 Plus 2026-02-15,1000000,65536,0.26,1.56,0.585,text+image+video->text,True,True,True,True,False,openrouter-api,2026-12-28T13:14:39Z
-qwen/qwen3.5-plus-20260420,qwen,Qwen: Qwen3.5 Plus 2026-04-20,1000000,65536,0.3,1.8,0.675,text+image+video->text,True,True,True,True,False,openrouter-api,2026-12-28T13:14:39Z
-qwen/qwen3.6-27b,qwen,Qwen: Qwen3.6 27B,262144,32768,0.45,3.2,1.1375,text+image+video->text,True,True,True,True,False,openrouter-api,2026-12-28T13:14:39Z
-qwen/qwen3.6-27b:tee,qwen,Qwen: Qwen3.6 27B (TEE),262144,65536,0.31,3.04,0.9925,text+image+video->text,True,True,True,True,False,openrouter-api,2026-12-28T13:14:39Z
-qwen/qwen3.6-35b-a3b,qwen,Qwen: Qwen3.6 35B A3B,262144,65536,0.12,0.9,0.315,text+image+video->text,True,True,True,True,False,openrouter-api,2026-12-28T13:14:39Z
-qwen/qwen3.6-flash,qwen,Qwen: Qwen3.6 Flash,1000000,65536,0.1875,1.125,0.421875,text+image+video->text,True,True,True,True,False,openrouter-api,2026-12-28T13:14:39Z
-qwen/qwen3.6-plus,qwen,Qwen: Qwen3.6 Plus,1000000,65536,0.325,1.95,0.73125,text+image+video->text,True,True,True,True,False,openrouter-api,2026-12-28T13:14:39Z
-qwen/qwen3.7-flash,qwen,Qwen: Qwen3.7 Flash,1000000,131072,0.03,0.13,0.055,text+image+video->text,True,True,True,True,False,openrouter-api,2026-12-28T13:14:39Z
-qwen/qwen3.7-max,qwen,Qwen: Qwen3.7 Max,1000000,131072,1.475,4.425,2.2125,text->text,True,False,True,True,False,openrouter-api,2026-12-28T13:14:39Z
-qwen/qwen3.7-plus,qwen,Qwen: Qwen3.7 Plus,1000000,131072,0.32,1.28,0.56,text+image->text,True,True,True,True,False,openrouter-api,2026-12-28T13:14:39Z
-qwen/qwen3.7-plus:batch,qwen,Qwen: Qwen3.7 Plus (batch),262144,131072,0.23,0.92,0.4025,text+image->text,True,True,True,True,False,openrouter-api,2026-12-28T13:14:39Z
-qwen/qwen3.8-2.4t-a95b,qwen,Qwen: Qwen3.8 2.4T A95B,1000000,900000,2.0,6.0,3.0,text->text,True,False,True,True,False,openrouter-api,2026-12-28T13:14:39Z
-qwen/qwen3.8-27b,qwen,Qwen: Qwen3.8 27B,1024000,235929,0.06,1.96,0.535,text+image+video->text,True,True,True,True,False,openrouter-api,2026-12-28T13:14:39Z
-qwen/qwen3.8-27b:batch,qwen,Qwen: Qwen3.8 27B (batch),262144,235929,0.16,2.0,0.62,text+image+video->text,True,True,True,True,False,openrouter-api,2026-12-28T13:14:39Z
-qwen/qwen3.8-27b:tee,qwen,Qwen: Qwen3.8 27B (TEE),262144,235929,0.04,1.25,0.3425,text+image+video->text,True,True,True,True,False,openrouter-api,2026-12-28T13:14:39Z
-qwen/qwen3.8-flash,qwen,Qwen: Qwen3.8 Flash,1000000,131072,0.15,0.47,0.23,text+image+video->text,True,True,True,True,False,openrouter-api,2026-12-28T13:14:39Z
-qwen/qwen3.8-max-0902,qwen,Qwen: Qwen3.8 Max (0902),1000000,131072,2.0,6.0,3.0,text+image+video->text,True,True,True,True,False,openrouter-api,2026-12-28T13:14:39Z
-qwen/qwen3.8-max-0902:batch,qwen,Qwen: Qwen3.8 Max (0902) (batch),262144,131072,1.15,3.45,1.725,text+image+video->text,True,True,True,True,False,openrouter-api,2026-12-28T13:14:39Z
-qwen/qwen3.8-max-prime,qwen,Qwen: Qwen3.8 Max Prime,1000000,131072,4.0,12.0,6.0,text+image+video->text,True,True,True,True,False,openrouter-api,2026-12-28T13:14:39Z
-qwen/qwen3.8-omni-flash,qwen,Qwen: Qwen3.8 Omni Flash,1000000,131072,0.15,0.47,0.23,text+image+audio+video->text,True,True,True,True,False,openrouter-api,2026-12-28T13:14:39Z
-qwen/qwen4-35b-a3b,qwen,Qwen: Qwen4 35B A3B,1048576,65536,0.02,0.15,0.0525,text+image+video->text,True,True,True,True,False,openrouter-api,2026-12-28T13:14:39Z
-qwen/qwen4-35b-a3b:batch,qwen,Qwen: Qwen4 35B A3B (batch),1048576,131072,0.03,0.18,0.0675,text+image+video->text,True,True,True,True,False,openrouter-api,2026-12-28T13:14:39Z
-qwen/qwen4-35b-a3b:tee,qwen,Qwen: Qwen4 35B A3B (TEE),1048576,235929,0.029,0.175,0.0655,text+image+video->text,True,True,True,True,False,openrouter-api,2026-12-28T13:14:39Z
-qwen/qwen4-max,qwen,Qwen: Qwen4 Max,1000000,131072,1.425,4.275,2.1375,text+image+video->text,True,True,True,True,False,openrouter-api,2026-12-28T13:14:39Z
-radixark/daisyrose-27b,radixark,RadixArk: DaisyRose 27B,262144,235929,0.2,2.5,0.775,text+image->text,True,True,True,True,False,openrouter-api,2026-12-28T13:14:39Z
-recursive/flint-v1.1:free,recursive,Recursive: Flint 1.1 (free),262144,235929,0.0,0.0,0.0,text->text,True,False,True,True,True,openrouter-api,2026-12-28T13:14:39Z
-~recursive/flint-latest:free,recursive,Recursive: Flint Latest (free),262144,235929,0.0,0.0,0.0,text->text,True,False,True,True,True,openrouter-api,2026-12-28T13:14:39Z
-reflection/beam-1.0-501b-a23b,reflection,Reflection: Beam 1.0 501B A23B,1048576,131072,0.125,0.4,0.19375,text->text,True,False,True,True,False,openrouter-api,2026-12-28T13:14:39Z
-rekaai/reka-edge,rekaai,Reka Edge,16384,14745,0.1,0.1,0.1,text+image+video->text,True,True,False,True,False,openrouter-api,2026-12-28T13:14:39Z
-rekaai/reka-flash-3,rekaai,Reka Flash 3,65536,58982,0.1,0.2,0.125,text->text,False,False,True,True,False,openrouter-api,2026-12-28T13:14:39Z
-relace/relace-apply-3,relace,Relace: Relace Apply 3,256000,128000,0.85,1.25,0.95,text->text,False,False,False,False,False,openrouter-api,2026-12-28T13:14:39Z
-relace/relace-search,relace,Relace: Relace Search,256000,128000,1.0,3.0,1.5,text->text,True,False,False,True,False,openrouter-api,2026-12-28T13:14:39Z
-ricursiveai/ripple-65b-preview,ricursiveai,Ricursive: Ripple 65B Preview,131072,117964,0.2,0.6,0.3,text->text,False,False,True,True,False,openrouter-api,2026-12-28T13:14:39Z
-sakana/fugu-max,sakana,Sakana: Fugu Max,1000000,128000,2.0,6.0,3.0,text+image+file->text,True,True,True,True,False,openrouter-api,2026-12-28T13:14:39Z
-sakana/fugu-ultra,sakana,Sakana: Fugu Ultra,1000000,128000,5.0,30.0,11.25,text+image->text,True,True,True,True,False,openrouter-api,2026-12-28T13:14:39Z
-sakana/fugu-ultra-v2,sakana,Sakana: Fugu Ultra v2,1000000,128000,5.0,30.0,11.25,text+image+file->text,True,True,True,True,False,openrouter-api,2026-12-28T13:14:39Z
-sakana/sakana-namazu,sakana,Sakana: Sakana Namazu,262144,65536,1.9,6.0,2.925,text+image+file->text,True,True,True,True,False,openrouter-api,2026-12-28T13:14:39Z
-sao10k/l3-lunaris-8b,sao10k,Sao10K: Llama 3 8B Lunaris,8192,7372,0.04,0.05,0.0425,text->text,False,False,False,True,False,openrouter-api,2026-12-28T13:14:39Z
-scaledown/extract,scaledown,ScaleDown: Extract,1000000,900000,0.04,0.0,0.03,text+image+file->text,False,True,False,False,False,openrouter-api,2026-12-28T13:14:39Z
-scaledown/summarize,scaledown,ScaleDown: Summarize,1000000,4000,0.04,0.0,0.03,text+image+file->text,False,True,False,False,False,openrouter-api,2026-12-28T13:14:39Z
-scaledown/toolcall-fast,scaledown,ScaleDown: Toolcall Fast,100000,90000,0.04,0.0,0.03,text->text,True,False,False,False,False,openrouter-api,2026-12-28T13:14:39Z
-scaledown/toolcall:free,scaledown,ScaleDown: Toolcall (free),1000000,900000,0.0,0.0,0.0,text->text,True,False,False,False,True,openrouter-api,2026-12-28T13:14:39Z
-stepfun/step-3.7-flash,stepfun,StepFun: Step 3.7 Flash,256000,230400,0.2,1.15,0.4375,text+image+video->text,True,True,True,True,False,openrouter-api,2026-12-28T13:14:39Z
-stepfun/step-5,stepfun,StepFun: Step 5,1048576,64000,1.0,2.7,1.425,text+image+video->text,True,True,True,True,False,openrouter-api,2026-12-28T13:14:39Z
-subquadratic/subq-savant-1.5,subquadratic,Subquadratic: SubQ Savant 1.5,4194304,32768,0.05,0.25,0.1,text+image+file->text,True,True,True,True,False,openrouter-api,2026-12-28T13:14:39Z
-tencent/hy-mt2-1.8b,tencent,Tencent: Hy-MT2-1.8B,8192,4096,0.044,0.177,0.07725,text->text,False,False,False,False,False,openrouter-api,2026-12-28T13:14:39Z
-tencent/hy-mt2-30b-a3b,tencent,Tencent: Hy-MT2-30B-A3B,8192,4096,0.074,0.295,0.12925,text->text,False,False,False,True,False,openrouter-api,2026-12-28T13:14:39Z
-tencent/hy-mt2-7b,tencent,Tencent: Hy-MT2-7B,8192,4096,0.074,0.295,0.12925,text->text,False,False,False,True,False,openrouter-api,2026-12-28T13:14:39Z
-tencent/hy4,tencent,Tencent: Hy4,1048576,65536,0.417,1.2505,0.625375,text+image->text,True,True,True,True,False,openrouter-api,2026-12-28T13:14:39Z
-tencent/hy4-flash,tencent,Tencent: Hy4 flash,1048576,471859,0.035,0.1405,0.061375,text+image->text,True,True,True,True,False,openrouter-api,2026-12-28T13:14:39Z
-tencent/hy4.1-flash,tencent,Tencent: Hy4.1 flash,1048576,65536,0.035,0.1405,0.061375,text+image->text,True,True,True,True,False,openrouter-api,2026-12-28T13:14:39Z
-tencent/hy4.1-flash:tee,tencent,Tencent: Hy4.1 flash (TEE),1048576,65536,0.6,2.4,1.05,text+image->text,True,True,True,True,False,openrouter-api,2026-12-28T13:14:39Z
-thedrummer/cydonia-24b-v4.1,thedrummer,TheDrummer: Cydonia 24B V4.1,131072,117964,0.3,0.5,0.35,text->text,False,False,False,True,False,openrouter-api,2026-12-28T13:14:39Z
-thedrummer/skyfall-36b-v2,thedrummer,TheDrummer: Skyfall 36B V2,32768,29491,0.55,0.8,0.6125,text->text,False,False,False,True,False,openrouter-api,2026-12-28T13:14:39Z
-thedrummer/unslopnemo-12b,thedrummer,TheDrummer: UnslopNemo 12B,1024000,819200,0.4,0.4,0.4,text->text,False,False,False,True,False,openrouter-api,2026-12-28T13:14:39Z
-thinkingmachines/inkling,thinkingmachines,Thinking Machines: Inkling,1048576,262144,1.2,5.0,2.15,text+image+audio->text,True,True,True,False,False,openrouter-api,2026-12-28T13:14:39Z
-thinkingmachines/inkling-2-mini,thinkingmachines,Thinking Machines: Inkling 2 Mini,1048576,65536,0.02475,0.099,0.043313,text+image->text,True,True,True,True,False,openrouter-api,2026-12-28T13:14:39Z
-thinkingmachines/inkling-2-mini:tee,thinkingmachines,Thinking Machines: Inkling 2 Mini (TEE),262144,65536,0.06,0.24,0.105,text+image->text,True,True,True,True,False,openrouter-api,2026-12-28T13:14:39Z
-thinkingmachines/inkling-2-small,thinkingmachines,Thinking Machines: Inkling 2 Small,1048576,943718,0.15,0.5,0.2375,text+image->text,True,True,True,True,False,openrouter-api,2026-12-28T13:14:39Z
-thinkingmachines/inkling-2-small:tee,thinkingmachines,Thinking Machines: Inkling 2 Small (TEE),524288,471859,0.3,1.0,0.475,text+image->text,True,True,True,True,False,openrouter-api,2026-12-28T13:14:39Z
-thinkingmachines/inkling-small:batch,thinkingmachines,Thinking Machines: Inkling Small (batch),524288,262144,0.36,0.96,0.51,text+image+audio->text,True,True,True,False,False,openrouter-api,2026-12-28T13:14:39Z
-tngtech/deepseek-r1t2-chimera,tngtech,TNG: DeepSeek R1T2 Chimera,131072,32768,1.0,2.625,1.40625,text->text,False,False,True,True,False,openrouter-api,2026-12-28T13:14:39Z
-upstage/solar-mini-4-5,upstage,Upstage: Solar Mini 4.5,524288,131072,0.03,0.12,0.0525,text->text,True,False,True,True,False,openrouter-api,2026-12-28T13:14:39Z
-upstage/solar-pro-4-contributor,upstage,Upstage: Solar Pro 4 Contributor,524288,131072,0.09,0.36,0.1575,text->text,True,False,True,True,False,openrouter-api,2026-12-28T13:14:39Z
-upstage/solar-pro4,upstage,Upstage: Solar Pro 4,524288,131072,0.15,0.6,0.2625,text->text,True,False,True,True,False,openrouter-api,2026-12-28T13:14:39Z
-writer/palmyra-x5,writer,Writer: Palmyra X5,1040000,8192,0.6,6.0,1.95,text->text,False,False,False,False,False,openrouter-api,2026-12-28T13:14:39Z
-x-ai/grok-4.20,x-ai,SpaceXSI: Grok 4.20,2000000,1800000,1.25,2.5,1.5625,text+image+file->text,True,True,True,True,False,openrouter-api,2026-12-28T13:14:39Z
-x-ai/grok-4.20-multi-agent,x-ai,SpaceXSI: Grok 4.20 Multi-Agent,2000000,1800000,1.25,2.5,1.5625,text+image+file->text,False,True,True,True,False,openrouter-api,2026-12-28T13:14:39Z
-x-ai/grok-4.3,x-ai,SpaceXSI: Grok 4.3,1000000,900000,1.25,2.5,1.5625,text+image+file->text,True,True,True,True,False,openrouter-api,2026-12-28T13:14:39Z
-x-ai/grok-4.3:batch,x-ai,SpaceXSI: Grok 4.3 (batch),1000000,900000,1.0,2.0,1.25,text+image+file->text,True,True,True,True,False,openrouter-api,2026-12-28T13:14:39Z
-x-ai/grok-4.5,x-ai,SpaceXSI: Grok 4.5,500000,450000,2.0,6.0,3.0,text+image+file->text,True,True,True,True,False,openrouter-api,2026-12-28T13:14:39Z
-x-ai/grok-4.6,x-ai,SpaceXSI: Grok 4.6,500000,450000,2.0,6.0,3.0,text+image+file->text,True,True,True,True,False,openrouter-api,2026-12-28T13:14:39Z
-x-ai/grok-4.6:batch,x-ai,SpaceXSI: Grok 4.6 (batch),500000,450000,1.6,4.8,2.4,text+image+file->text,True,True,True,True,False,openrouter-api,2026-12-28T13:14:39Z
-x-ai/grok-4.7,x-ai,SpaceXSI: Grok 4.7,500000,450000,2.0,6.0,3.0,text+image+file->text,True,True,True,True,False,openrouter-api,2026-12-28T13:14:39Z
-x-ai/grok-4.7:batch,x-ai,SpaceXSI: Grok 4.7 (batch),500000,450000,1.6,4.8,2.4,text+image+file->text,True,True,True,True,False,openrouter-api,2026-12-28T13:14:39Z
-~x-ai/grok-latest,x-ai,xAI: Grok Latest,500000,450000,2.0,6.0,3.0,text+image+file->text,True,True,True,True,False,openrouter-api,2026-12-28T13:14:39Z
-xiaomi/mimo-v2.6-flash,xiaomi,Xiaomi: MiMo-V2.6-Flash,1048576,131072,0.14,0.28,0.175,text+image+audio+video->text,True,True,True,True,False,openrouter-api,2026-12-28T13:14:39Z
-xiaomi/mimo-v2.6-flash-mopd,xiaomi,Xiaomi: MiMo-V2.6-Flash-MOPD,1048576,32768,0.5,1.0,0.625,text+image+audio+video->text,True,True,True,True,False,openrouter-api,2026-12-28T13:14:39Z
-xiaomi/mimo-v2.6-pro,xiaomi,Xiaomi: MiMo-V2.6-Pro,1048576,131072,0.435,0.87,0.54375,text+image+audio+video->text,True,True,True,True,False,openrouter-api,2026-12-28T13:14:39Z
-xiaomi/mimo-v2.6-pro-ultraspeed,xiaomi,Xiaomi: MiMo-V2.6-Pro-UltraSpeed,1048576,131072,4.35,8.7,5.4375,text+image+audio+video->text,True,True,True,True,False,openrouter-api,2026-12-28T13:14:39Z
-z-ai/glm-4.5-air,z-ai,Z.ai: GLM 4.5 Air,131072,98304,0.2,1.1,0.425,text->text,True,False,True,False,False,openrouter-api,2026-12-28T13:14:39Z
-z-ai/glm-4.6,z-ai,Z.ai: GLM 4.6,202752,131072,0.5,2.0,0.875,text->text,True,False,True,True,False,openrouter-api,2026-12-28T13:14:39Z
-z-ai/glm-4.6v,z-ai,Z.ai: GLM 4.6V,131072,32768,0.3,0.9,0.45,text+image+video->text,True,True,True,False,False,openrouter-api,2026-12-28T13:14:39Z
-z-ai/glm-4.7,z-ai,Z.ai: GLM 4.7,202752,131072,0.4,1.75,0.7375,text->text,True,False,True,True,False,openrouter-api,2026-12-28T13:14:39Z
-z-ai/glm-4.7-flash,z-ai,Z.ai: GLM 4.7 Flash,131072,117964,0.0605,0.4,0.145375,text->text,True,False,True,True,False,openrouter-api,2026-12-28T13:14:39Z
-z-ai/glm-5,z-ai,Z.ai: GLM 5,204800,128000,0.6,1.92,0.93,text->text,True,False,True,True,False,openrouter-api,2026-12-28T13:14:39Z
-z-ai/glm-5.1,z-ai,Z.ai: GLM 5.1,204800,65535,1.95,6.2,3.0125,text->text,True,False,True,True,False,openrouter-api,2026-12-28T13:14:39Z
-z-ai/glm-5.1:tee,z-ai,Z.ai: GLM 5.1 (TEE),202752,65535,1.95,6.2,3.0125,text->text,True,False,True,True,False,openrouter-api,2026-12-28T13:14:39Z
-z-ai/glm-5.2,z-ai,Z.ai: GLM 5.2,1048576,943718,0.62,2.42,1.07,text->text,True,False,True,True,False,openrouter-api,2026-12-28T13:14:39Z
-z-ai/glm-5.3,z-ai,Z.ai: GLM 5.3,1048576,943718,0.45,2.0,0.8375,text->text,True,False,True,True,False,openrouter-api,2026-12-28T13:14:39Z
-z-ai/glm-5.3-flash,z-ai,Z.ai: GLM 5.3 Flash,1048576,943718,0.075,0.25,0.11875,text+image+video->text,True,True,True,True,False,openrouter-api,2026-12-28T13:14:39Z
-z-ai/glm-5.3-flash:batch,z-ai,Z.ai: GLM 5.3 Flash (batch),1048576,943717,0.023,0.068,0.03425,text+image+video->text,True,True,True,True,False,openrouter-api,2026-12-28T13:14:39Z
-z-ai/glm-5.3-flash:tee,z-ai,Z.ai: GLM 5.3 Flash (TEE),1048576,943718,0.08,0.5,0.185,text+image+video->text,True,True,True,True,False,openrouter-api,2026-12-28T13:14:39Z
-z-ai/glm-5.3-flashx,z-ai,Z.ai: GLM 5.3 FlashX,1048576,131072,0.37,1.25,0.59,text+image+video->text,True,True,True,True,False,openrouter-api,2026-12-28T13:14:39Z
-z-ai/glm-5.3-flashx-legal,z-ai,Z.ai: GLM 5.3 FlashX Legal,1048576,131072,0.37,1.25,0.59,text+image+video->text,True,True,True,True,False,openrouter-api,2026-12-28T13:14:39Z
-z-ai/glm-5.3-prime,z-ai,Z.ai: GLM 5.3 Prime,1000000,131072,1.68,5.28,2.58,text->text,True,False,True,True,False,openrouter-api,2026-12-28T13:14:39Z
-z-ai/glm-5.3:batch,z-ai,Z.ai: GLM 5.3 (batch),1048576,943717,0.28,1.249,0.52225,text->text,True,False,True,True,False,openrouter-api,2026-12-28T13:14:39Z
-z-ai/glm-5.3:free,z-ai,Z.ai: GLM 5.3 (free),1048576,943718,0.0,0.0,0.0,text->text,True,False,True,True,True,openrouter-api,2026-12-28T13:14:39Z
-z-ai/glm-5.3:tee,z-ai,Z.ai: GLM 5.3 (TEE),1048576,943718,1.8,5.75,2.7875,text->text,True,False,True,True,False,openrouter-api,2026-12-28T13:14:39Z
-z-ai/glm-5.4,z-ai,Z.ai: GLM 5.4,1048576,943718,1.4,4.4,2.15,text+image+video->text,True,True,True,True,False,openrouter-api,2026-12-28T13:14:39Z
-z-ai/glm-5v-turbo,z-ai,Z.ai: GLM 5V Turbo,202752,131072,1.2,4.0,1.9,text+image+video->text,True,True,True,True,False,openrouter-api,2026-12-28T13:14:39Z
-~z-ai/glm-flash-latest,z-ai,Z.ai: GLM Flash Latest,1048576,943718,0.075,0.25,0.11875,text+image+video->text,True,True,True,True,False,openrouter-api,2026-12-28T13:14:39Z
-~z-ai/glm-flash-latest:tee,z-ai,Z.ai: GLM Flash Latest (TEE),1048576,943718,0.08,0.5,0.185,text+image+video->text,True,True,True,True,False,openrouter-api,2026-12-28T13:14:39Z
-~z-ai/glm-latest,z-ai,Z.ai: GLM Latest,1048576,943718,1.4,4.4,2.15,text+image+video->text,True,True,True,True,False,openrouter-api,2026-12-28T13:14:39Z
-~z-ai/glm-latest:free,z-ai,Z.ai: GLM Latest (free),1048576,943718,0.0,0.0,0.0,text->text,True,False,True,True,True,openrouter-api,2026-12-28T13:14:39Z
-~z-ai/glm-latest:tee,z-ai,Z.ai: GLM Latest (TEE),1048576,943718,1.8,5.75,2.7875,text->text,True,False,True,True,False,openrouter-api,2026-12-28T13:14:39Z
+aion-labs/aion-2.0,aion-labs,AionLabs: Aion-2.0,131072,32768,0.8,1.6,1.0,text->text,True,False,True,True,False,openrouter-api,2026-12-29T12:39:53Z
+aion-labs/aion-3.0,aion-labs,AionLabs: Aion-3.0,131072,32768,3.0,6.0,3.75,text->text,True,False,True,True,False,openrouter-api,2026-12-29T12:39:53Z
+aion-labs/aion-3.0-mini,aion-labs,AionLabs: Aion-3.0-Mini,131072,32768,0.7,1.4,0.875,text->text,True,False,True,True,False,openrouter-api,2026-12-29T12:39:53Z
+aion-labs/aion-3.5,aion-labs,AionLabs: Aion 3.5,262144,32768,3.0,6.0,3.75,text->text,True,False,True,True,False,openrouter-api,2026-12-29T12:39:53Z
+aion-labs/aion-3.5-mini,aion-labs,AionLabs: Aion 3.5 Mini,262144,32768,0.7,1.4,0.875,text->text,True,False,True,True,False,openrouter-api,2026-12-29T12:39:53Z
+aion-labs/aion-rp-llama-3.1-8b,aion-labs,AionLabs: Aion-RP 1.0 (8B),32768,29491,0.8,1.6,1.0,text->text,False,False,False,False,False,openrouter-api,2026-12-29T12:39:53Z
+amazon/ergo-1.0,amazon,Amazon Ergo,1048576,131072,1.0,3.0,1.5,text->text,True,False,True,True,False,openrouter-api,2026-12-29T12:39:53Z
+amazon/ergo-1.0:batch,amazon,Amazon Ergo (batch),1048576,131072,0.5,1.337,0.70925,text->text,True,False,True,True,False,openrouter-api,2026-12-29T12:39:53Z
+amazon/ergo-1.0:tee,amazon,Amazon Ergo (TEE),1048576,131072,1.6,5.05,2.4625,text->text,True,False,True,True,False,openrouter-api,2026-12-29T12:39:53Z
+amazon/nova-2-lite-v1,amazon,Amazon: Nova 2 Lite,1000000,65535,0.33,2.75,0.935,text+image+file+video->text,True,True,True,False,False,openrouter-api,2026-12-29T12:39:53Z
+amazon/nova-lite-v1,amazon,Amazon: Nova Lite 1.0,300000,5120,0.06,0.24,0.105,text+image->text,True,True,False,False,False,openrouter-api,2026-12-29T12:39:53Z
+amazon/nova-micro-v1,amazon,Amazon: Nova Micro 1.0,128000,5120,0.035,0.14,0.06125,text->text,True,False,False,False,False,openrouter-api,2026-12-29T12:39:53Z
+amazon/nova-pro-v1,amazon,Amazon: Nova Pro 1.0,300000,5120,0.8,3.2,1.4,text+image->text,True,True,False,False,False,openrouter-api,2026-12-29T12:39:53Z
+anthropic/claude-fable-5,anthropic,Anthropic: Claude Fable 5,1000000,128000,10.0,50.0,20.0,text+image+file->text,True,True,True,True,False,openrouter-api,2026-12-29T12:39:53Z
+anthropic/claude-fable-5.1,anthropic,Anthropic: Claude Fable 5.1,1000000,128000,10.0,50.0,20.0,text+image+file->text,True,True,True,True,False,openrouter-api,2026-12-29T12:39:53Z
+anthropic/claude-fable-5.1:batch,anthropic,Anthropic: Claude Fable 5.1 (batch),1000000,128000,5.0,25.0,10.0,text+image+file->text,True,True,True,True,False,openrouter-api,2026-12-29T12:39:53Z
+anthropic/claude-fable-5.2,anthropic,Anthropic: Claude Fable 5.2,1000000,128000,8.0,40.0,16.0,text+image+file->text,True,True,True,True,False,openrouter-api,2026-12-29T12:39:53Z
+anthropic/claude-fable-5.2:batch,anthropic,Anthropic: Claude Fable 5.2 (batch),1000000,128000,4.0,20.0,8.0,text+image+file->text,True,True,True,True,False,openrouter-api,2026-12-29T12:39:53Z
+anthropic/claude-fable-5:batch,anthropic,Anthropic: Claude Fable 5 (batch),1000000,128000,5.0,25.0,10.0,text+image+file->text,True,True,True,True,False,openrouter-api,2026-12-29T12:39:53Z
+anthropic/claude-haiku-4.5,anthropic,Anthropic: Claude Haiku 4.5,200000,64000,1.0,5.0,2.0,text+image+file->text,True,True,True,True,False,openrouter-api,2026-12-29T12:39:53Z
+anthropic/claude-haiku-4.5:batch,anthropic,Anthropic: Claude Haiku 4.5 (batch),200000,64000,0.5,2.5,1.0,text+image+file->text,True,True,True,True,False,openrouter-api,2026-12-29T12:39:53Z
+anthropic/claude-haiku-5.5,anthropic,Anthropic: Claude Haiku 5.5,1000000,128000,0.1,0.5,0.2,text+image+file->text,True,True,True,True,False,openrouter-api,2026-12-29T12:39:53Z
+anthropic/claude-haiku-5.5:batch,anthropic,Anthropic: Claude Haiku 5.5 (batch),1000000,128000,0.05,0.25,0.1,text+image+file->text,True,True,True,True,False,openrouter-api,2026-12-29T12:39:53Z
+anthropic/claude-mythos-5,anthropic,Anthropic: Claude Mythos 5,1000000,128000,10.0,50.0,20.0,text+image+file->text,True,True,True,True,False,openrouter-api,2026-12-29T12:39:53Z
+anthropic/claude-mythos-5.1,anthropic,Anthropic: Claude Mythos 5.1,1000000,128000,10.0,50.0,20.0,text+image+file->text,True,True,True,True,False,openrouter-api,2026-12-29T12:39:53Z
+anthropic/claude-mythos-5.2,anthropic,Anthropic: Claude Mythos 5.2,1000000,128000,8.0,40.0,16.0,text+image+file->text,True,True,True,True,False,openrouter-api,2026-12-29T12:39:53Z
+anthropic/claude-opus-4.1,anthropic,Anthropic: Claude Opus 4.1,200000,32000,15.0,75.0,30.0,text+image+file->text,True,True,True,False,False,openrouter-api,2026-12-29T12:39:53Z
+anthropic/claude-opus-4.5,anthropic,Anthropic: Claude Opus 4.5,200000,64000,5.0,25.0,10.0,text+image+file->text,True,True,True,True,False,openrouter-api,2026-12-29T12:39:53Z
+anthropic/claude-opus-4.5:batch,anthropic,Anthropic: Claude Opus 4.5 (batch),200000,64000,2.5,12.5,5.0,text+image+file->text,True,True,True,True,False,openrouter-api,2026-12-29T12:39:53Z
+anthropic/claude-opus-4.6,anthropic,Anthropic: Claude Opus 4.6,1000000,128000,5.0,25.0,10.0,text+image+file->text,True,True,True,True,False,openrouter-api,2026-12-29T12:39:53Z
+anthropic/claude-opus-4.6:batch,anthropic,Anthropic: Claude Opus 4.6 (batch),1000000,128000,2.5,12.5,5.0,text+image+file->text,True,True,True,True,False,openrouter-api,2026-12-29T12:39:53Z
+anthropic/claude-opus-4.7,anthropic,Anthropic: Claude Opus 4.7,1000000,128000,5.0,25.0,10.0,text+image+file->text,True,True,True,True,False,openrouter-api,2026-12-29T12:39:53Z
+anthropic/claude-opus-4.7:batch,anthropic,Anthropic: Claude Opus 4.7 (batch),1000000,128000,2.5,12.5,5.0,text+image+file->text,True,True,True,True,False,openrouter-api,2026-12-29T12:39:53Z
+anthropic/claude-opus-4.8,anthropic,Anthropic: Claude Opus 4.8,1000000,128000,5.0,25.0,10.0,text+image+file->text,True,True,True,True,False,openrouter-api,2026-12-29T12:39:53Z
+anthropic/claude-opus-4.8:batch,anthropic,Anthropic: Claude Opus 4.8 (batch),1000000,128000,2.5,12.5,5.0,text+image+file->text,True,True,True,True,False,openrouter-api,2026-12-29T12:39:53Z
+anthropic/claude-opus-5,anthropic,Anthropic: Claude Opus 5,1000000,128000,5.0,25.0,10.0,text+image+file->text,True,True,True,True,False,openrouter-api,2026-12-29T12:39:53Z
+anthropic/claude-opus-5.5,anthropic,Anthropic: Claude Opus 5.5,1000000,128000,4.0,20.0,8.0,text+image+file->text,True,True,True,True,False,openrouter-api,2026-12-29T12:39:53Z
+anthropic/claude-opus-5.5:batch,anthropic,Anthropic: Claude Opus 5.5 (batch),1000000,128000,2.0,10.0,4.0,text+image+file->text,True,True,True,True,False,openrouter-api,2026-12-29T12:39:53Z
+anthropic/claude-opus-5.6,anthropic,Anthropic: Claude Opus 5.6,1000000,128000,4.0,20.0,8.0,text+image+file->text,True,True,True,True,False,openrouter-api,2026-12-29T12:39:53Z
+anthropic/claude-opus-5.6:batch,anthropic,Anthropic: Claude Opus 5.6 (batch),1000000,128000,2.0,10.0,4.0,text+image+file->text,True,True,True,True,False,openrouter-api,2026-12-29T12:39:53Z
+anthropic/claude-opus-5:batch,anthropic,Anthropic: Claude Opus 5 (batch),1000000,128000,2.5,12.5,5.0,text+image+file->text,True,True,True,True,False,openrouter-api,2026-12-29T12:39:53Z
+anthropic/claude-sonnet-4.5,anthropic,Anthropic: Claude Sonnet 4.5,1000000,64000,3.0,15.0,6.0,text+image+file->text,True,True,True,True,False,openrouter-api,2026-12-29T12:39:53Z
+anthropic/claude-sonnet-4.6,anthropic,Anthropic: Claude Sonnet 4.6,1000000,128000,3.0,15.0,6.0,text+image+file->text,True,True,True,True,False,openrouter-api,2026-12-29T12:39:53Z
+anthropic/claude-sonnet-4.6:batch,anthropic,Anthropic: Claude Sonnet 4.6 (batch),1000000,128000,1.5,7.5,3.0,text+image+file->text,True,True,True,True,False,openrouter-api,2026-12-29T12:39:53Z
+anthropic/claude-sonnet-5,anthropic,Anthropic: Claude Sonnet 5,1000000,128000,2.0,10.0,4.0,text+image+file->text,True,True,True,True,False,openrouter-api,2026-12-29T12:39:53Z
+anthropic/claude-sonnet-5.5,anthropic,Anthropic: Claude Sonnet 5.5,1000000,128000,2.0,10.0,4.0,text+image+file->text,True,True,True,True,False,openrouter-api,2026-12-29T12:39:53Z
+anthropic/claude-sonnet-5.5:batch,anthropic,Anthropic: Claude Sonnet 5.5 (batch),1000000,128000,1.0,5.0,2.0,text+image+file->text,True,True,True,True,False,openrouter-api,2026-12-29T12:39:53Z
+anthropic/claude-sonnet-5.6,anthropic,Anthropic: Claude Sonnet 5.6,1000000,128000,2.0,10.0,4.0,text+image+file->text,True,True,True,True,False,openrouter-api,2026-12-29T12:39:53Z
+anthropic/claude-sonnet-5.6:batch,anthropic,Anthropic: Claude Sonnet 5.6 (batch),1000000,128000,1.0,5.0,2.0,text+image+file->text,True,True,True,True,False,openrouter-api,2026-12-29T12:39:53Z
+anthropic/claude-sonnet-5:batch,anthropic,Anthropic: Claude Sonnet 5 (batch),1000000,128000,1.0,5.0,2.0,text+image+file->text,True,True,True,True,False,openrouter-api,2026-12-29T12:39:53Z
+~anthropic/claude-fable-latest,anthropic,Anthropic: Claude Fable Latest,1000000,128000,8.0,40.0,16.0,text+image+file->text,True,True,True,True,False,openrouter-api,2026-12-29T12:39:53Z
+~anthropic/claude-haiku-latest,anthropic,Anthropic: Claude Haiku Latest,1000000,128000,0.1,0.5,0.2,text+image+file->text,True,True,True,True,False,openrouter-api,2026-12-29T12:39:53Z
+~anthropic/claude-opus-latest,anthropic,Anthropic: Claude Opus Latest,1000000,128000,4.0,20.0,8.0,text+image+file->text,True,True,True,True,False,openrouter-api,2026-12-29T12:39:53Z
+~anthropic/claude-sonnet-latest,anthropic,Anthropic: Claude Sonnet Latest,1000000,128000,2.0,10.0,4.0,text+image+file->text,True,True,True,True,False,openrouter-api,2026-12-29T12:39:53Z
+baidu/ernie-5.5-flash-preview,baidu,Baidu: ERNIE-5.5-Flash-Preview,1024000,921600,0.28,1.13,0.4925,text->text,True,False,True,True,False,openrouter-api,2026-12-29T12:39:53Z
+baidu/ernie-light-dt-1.0-intl,baidu,Baidu: ERNIE-Light-DT-1.0,1024000,131072,1.13,3.94,1.8325,text->text,True,False,True,True,False,openrouter-api,2026-12-29T12:39:53Z
+bytedance/ui-tars-1.5-7b,bytedance,ByteDance: UI-TARS 7B,128000,2048,0.1,0.2,0.125,text+image->text,False,True,False,True,False,openrouter-api,2026-12-29T12:39:53Z
+bytedance-seed/seed-2-1-turbo,bytedance-seed,ByteDance Seed: Seed 2.1 Turbo,262144,235929,0.5,2.5,1.0,text+image+video->text,True,True,True,True,False,openrouter-api,2026-12-29T12:39:53Z
+bytedance-seed/seed-2.0-lite,bytedance-seed,ByteDance Seed: Seed-2.0-Lite,262144,131072,0.25,2.0,0.6875,text+image+video->text,True,True,True,True,False,openrouter-api,2026-12-29T12:39:53Z
+bytedance-seed/seed-2.0-mini,bytedance-seed,ByteDance Seed: Seed-2.0-Mini,262144,131072,0.1,0.4,0.175,text+image+video->text,True,True,True,True,False,openrouter-api,2026-12-29T12:39:53Z
+cognitivecomputations/dolphin-mistral-24b-venice-edition,cognitivecomputations,Venice: Uncensored,128000,8192,0.1,0.45,0.1875,text->text,False,False,False,True,False,openrouter-api,2026-12-29T12:39:53Z
+cohere/command-a,cohere,Cohere: Command A,256000,8192,2.5,10.0,4.375,text->text,True,False,False,True,False,openrouter-api,2026-12-29T12:39:53Z
+cohere/command-a-plus,cohere,Cohere: Command A+,192000,64000,0.3,1.5,0.6,text+image->text,True,True,True,True,False,openrouter-api,2026-12-29T12:39:53Z
+cohere/command-r-08-2024,cohere,Cohere: Command R (08-2024),128000,4000,0.15,0.6,0.2625,text->text,True,False,False,True,False,openrouter-api,2026-12-29T12:39:53Z
+cohere/command-r-plus-08-2024,cohere,Cohere: Command R+ (08-2024),128000,4000,2.5,10.0,4.375,text->text,True,False,False,True,False,openrouter-api,2026-12-29T12:39:53Z
+cohere/command-r7b-12-2024,cohere,Cohere: Command R7B (12-2024),128000,4000,0.0375,0.15,0.065625,text->text,True,False,False,True,False,openrouter-api,2026-12-29T12:39:53Z
+deepseek/deepseek-chat,deepseek,DeepSeek: DeepSeek V3,163840,16000,0.2574,1.0287,0.450225,text->text,True,False,False,True,False,openrouter-api,2026-12-29T12:39:53Z
+deepseek/deepseek-chat-v3-0324,deepseek,DeepSeek: DeepSeek V3 0324,163840,147456,0.25,1.0,0.4375,text->text,True,False,False,True,False,openrouter-api,2026-12-29T12:39:53Z
+deepseek/deepseek-chat-v3.1,deepseek,DeepSeek: DeepSeek V3.1,163840,147456,0.25,0.95,0.425,text->text,True,False,True,True,False,openrouter-api,2026-12-29T12:39:53Z
+deepseek/deepseek-r1-0528,deepseek,DeepSeek: R1 0528,163840,32768,0.5,2.15,0.9125,text->text,True,False,True,True,False,openrouter-api,2026-12-29T12:39:53Z
+deepseek/deepseek-v3.1-terminus,deepseek,DeepSeek: DeepSeek V3.1 Terminus,163840,147456,0.27,1.0,0.4525,text->text,True,False,True,True,False,openrouter-api,2026-12-29T12:39:53Z
+deepseek/deepseek-v3.2,deepseek,DeepSeek: DeepSeek V3.2,163840,147456,0.26,0.38,0.29,text->text,True,False,True,True,False,openrouter-api,2026-12-29T12:39:53Z
+deepseek/deepseek-v3.2-exp,deepseek,DeepSeek: DeepSeek V3.2 Exp,163840,147456,0.27,0.41,0.305,text->text,True,False,True,True,False,openrouter-api,2026-12-29T12:39:53Z
+deepseek/deepseek-v3.2:tee,deepseek,DeepSeek: DeepSeek V3.2 (TEE),163840,65536,1.42,4.7,2.24,text->text,True,False,True,True,False,openrouter-api,2026-12-29T12:39:53Z
+deepseek/deepseek-v4-flash,deepseek,DeepSeek: DeepSeek V4 Flash 0423,1048576,393216,0.09,0.18,0.1125,text->text,True,False,True,True,False,openrouter-api,2026-12-29T12:39:53Z
+deepseek/deepseek-v4-flash-0731,deepseek,DeepSeek: DeepSeek V4 Flash 0731,1048576,384000,0.06,0.18,0.09,text->text,True,False,True,True,False,openrouter-api,2026-12-29T12:39:53Z
+deepseek/deepseek-v4-flash-0731:batch,deepseek,DeepSeek: DeepSeek V4 Flash 0731 (batch),1048576,384000,0.048,0.144,0.072,text->text,True,False,True,True,False,openrouter-api,2026-12-29T12:39:53Z
+deepseek/deepseek-v4-flash-vision-exp,deepseek,DeepSeek: DeepSeek V4 Flash Vision Exp,1048576,262144,0.2156,0.6468,0.3234,text+image->text,True,True,True,True,False,openrouter-api,2026-12-29T12:39:53Z
+deepseek/deepseek-v4-pro,deepseek,DeepSeek: DeepSeek V4 Pro 0423,1048576,393216,0.89,1.5069,1.044225,text->text,True,False,True,True,False,openrouter-api,2026-12-29T12:39:53Z
+deepseek/deepseek-v4-pro-0813,deepseek,DeepSeek: DeepSeek V4 Pro 0813,1048576,393216,1.32,3.96,1.98,text->text,True,False,True,True,False,openrouter-api,2026-12-29T12:39:53Z
+deepseek/deepseek-v4.1-flash,deepseek,DeepSeek: DeepSeek V4.1 Flash,1048576,943718,0.05,0.24,0.0975,text+image->text,True,True,True,True,False,openrouter-api,2026-12-29T12:39:53Z
+deepseek/deepseek-v4.1-flash-1017,deepseek,DeepSeek: DeepSeek V4.1 Flash 1017,1048576,943718,0.04,0.3,0.105,text+image->text,True,True,True,True,False,openrouter-api,2026-12-29T12:39:53Z
+deepseek/deepseek-v4.1-flash-1017:batch,deepseek,DeepSeek: DeepSeek V4.1 Flash 1017 (batch),1048576,943718,0.035,0.149,0.0635,text+image->text,True,True,True,True,False,openrouter-api,2026-12-29T12:39:53Z
+deepseek/deepseek-v4.1-flash-1017:tee,deepseek,DeepSeek: DeepSeek V4.1 Flash 1017 (TEE),1048576,943718,0.3,1.2,0.525,text+image->text,True,True,True,True,False,openrouter-api,2026-12-29T12:39:53Z
+deepseek/deepseek-v4.1-flash-1214,deepseek,DeepSeek: DeepSeek V4.1 Flash 1214,1048576,393216,0.015,0.06,0.02625,text+image->text,True,True,True,True,False,openrouter-api,2026-12-29T12:39:53Z
+deepseek/deepseek-v4.1-flash-1214:batch,deepseek,DeepSeek: DeepSeek V4.1 Flash 1214 (batch),1048576,943718,0.038,0.135,0.06225,text+image->text,True,True,True,True,False,openrouter-api,2026-12-29T12:39:53Z
+deepseek/deepseek-v4.1-flash-1214:tee,deepseek,DeepSeek: DeepSeek V4.1 Flash 1214 (TEE),1048576,65536,0.21,1.1,0.4325,text+image->text,True,True,True,True,False,openrouter-api,2026-12-29T12:39:53Z
+deepseek/deepseek-v4.1-flash:batch,deepseek,DeepSeek: DeepSeek V4.1 Flash (batch),1048576,384000,0.05,0.15,0.075,text+image->text,True,True,True,True,False,openrouter-api,2026-12-29T12:39:53Z
+~deepseek/deepseek-flash-latest,deepseek,DeepSeek: DeepSeek Flash Latest,1048576,393216,0.015,0.06,0.02625,text+image->text,True,True,True,True,False,openrouter-api,2026-12-29T12:39:53Z
+~deepseek/deepseek-flash-latest:tee,deepseek,DeepSeek: DeepSeek Flash Latest (TEE),1048576,65536,0.21,1.1,0.4325,text+image->text,True,True,True,True,False,openrouter-api,2026-12-29T12:39:53Z
+~deepseek/deepseek-pro-latest,deepseek,DeepSeek: DeepSeek Pro Latest,1048576,393216,1.32,3.96,1.98,text->text,True,False,True,True,False,openrouter-api,2026-12-29T12:39:53Z
+~deepseek/deepseek-v4-flash-latest,deepseek,DeepSeek: DeepSeek V4 Flash Latest,1048576,384000,0.06,0.18,0.09,text->text,True,False,True,True,False,openrouter-api,2026-12-29T12:39:53Z
+elorian/glimpse,elorian,Elorian: Glimpse,262144,256000,0.6,3.0,1.2,text+image+video->text,True,True,True,True,False,openrouter-api,2026-12-29T12:39:53Z
+fireworks/ember-1,fireworks,Fireworks: Ember-1,1048576,943718,3.0,15.0,6.0,text+image->text,True,True,True,True,False,openrouter-api,2026-12-29T12:39:53Z
+google/gemini-2.5-flash-image,google,Google: Nano Banana (Gemini 2.5 Flash Image),32768,8192,0.3,2.5,0.85,text+image->text+image,False,True,False,True,False,openrouter-api,2026-12-29T12:39:53Z
+google/gemini-2.5-flash-lite,google,Google: Gemini 2.5 Flash Lite,1048576,65535,0.1,0.4,0.175,text+image+file+audio+video->text,True,True,True,True,False,openrouter-api,2026-12-29T12:39:53Z
+google/gemini-3-flash-preview,google,Google: Gemini 3 Flash Preview,1048576,65536,0.5,3.0,1.125,text+image+file+audio+video->text,True,True,True,True,False,openrouter-api,2026-12-29T12:39:53Z
+google/gemini-3-flash-preview:batch,google,Google: Gemini 3 Flash Preview (batch),1048576,65536,0.25,1.5,0.5625,text+image+file+audio+video->text,True,True,True,True,False,openrouter-api,2026-12-29T12:39:53Z
+google/gemini-3-pro-image,google,Google: Nano Banana Pro (Gemini 3 Pro Image),131072,32768,2.0,12.0,4.5,text+image->text+image,True,True,True,True,False,openrouter-api,2026-12-29T12:39:53Z
+google/gemini-3.1-flash-image,google,Google: Nano Banana 2 (Gemini 3.1 Flash Image),131072,58982,0.5,3.0,1.125,text+image->text+image,False,True,True,True,False,openrouter-api,2026-12-29T12:39:53Z
+google/gemini-3.1-flash-lite,google,Google: Gemini 3.1 Flash Lite,1048576,65536,0.25,1.5,0.5625,text+image+file+audio+video->text,True,True,True,True,False,openrouter-api,2026-12-29T12:39:53Z
+google/gemini-3.1-flash-lite-image,google,Google: Nano Banana 2 Lite (Gemini 3.1 Flash Lite Image),65536,58982,0.25,1.5,0.5625,text+image->text+image,False,True,True,True,False,openrouter-api,2026-12-29T12:39:53Z
+google/gemini-3.1-flash-lite-image:batch,google,Google: Nano Banana 2 Lite (Gemini 3.1 Flash Lite Image) (batch),65536,58982,0.125,0.75,0.28125,text+image->text+image,False,True,True,True,False,openrouter-api,2026-12-29T12:39:53Z
+google/gemini-3.1-flash-lite:batch,google,Google: Gemini 3.1 Flash Lite (batch),1048576,65536,0.125,0.75,0.28125,text+image+file+audio+video->text,True,True,True,True,False,openrouter-api,2026-12-29T12:39:53Z
+google/gemini-3.1-pro-preview,google,Google: Gemini 3.1 Pro Preview,1048576,65536,2.0,12.0,4.5,text+image+file+audio+video->text,True,True,True,True,False,openrouter-api,2026-12-29T12:39:53Z
+google/gemini-3.1-pro-preview-customtools,google,Google: Gemini 3.1 Pro Preview Custom Tools,1048576,65536,2.0,12.0,4.5,text+image+file+audio+video->text,True,True,True,True,False,openrouter-api,2026-12-29T12:39:53Z
+google/gemini-3.1-pro-preview:batch,google,Google: Gemini 3.1 Pro Preview (batch),1048576,65536,1.0,6.0,2.25,text+image+file+audio+video->text,True,True,True,True,False,openrouter-api,2026-12-29T12:39:53Z
+google/gemini-3.5-flash,google,Google: Gemini 3.5 Flash,1048576,65536,1.5,9.0,3.375,text+image+file+audio+video->text,True,True,True,True,False,openrouter-api,2026-12-29T12:39:53Z
+google/gemini-3.5-flash-lite,google,Google: Gemini 3.5 Flash Lite,1048576,65536,0.3,2.5,0.85,text+image+file+audio+video->text,True,True,True,True,False,openrouter-api,2026-12-29T12:39:53Z
+google/gemini-3.5-flash-lite:batch,google,Google: Gemini 3.5 Flash Lite (batch),1048576,65536,0.15,1.25,0.425,text+image+file+audio+video->text,True,True,True,True,False,openrouter-api,2026-12-29T12:39:53Z
+google/gemini-3.5-flash:batch,google,Google: Gemini 3.5 Flash (batch),1048576,65536,0.75,4.5,1.6875,text+image+file+audio+video->text,True,True,True,True,False,openrouter-api,2026-12-29T12:39:53Z
+google/gemini-3.6-flash,google,Google: Gemini 3.6 Flash,1048576,65536,0.75,3.75,1.5,text+image+file+audio+video->text,True,True,True,True,False,openrouter-api,2026-12-29T12:39:53Z
+google/gemini-3.6-flash:batch,google,Google: Gemini 3.6 Flash (batch),1048576,65536,0.375,1.875,0.75,text+image+file+audio+video->text,True,True,True,True,False,openrouter-api,2026-12-29T12:39:53Z
+google/gemini-3.7-flash,google,Google: Gemini 3.7 Flash,1048576,65536,0.75,3.75,1.5,text+image+file+audio+video->text,True,True,True,True,False,openrouter-api,2026-12-29T12:39:53Z
+google/gemini-3.7-flash:batch,google,Google: Gemini 3.7 Flash (batch),1048576,65536,0.375,1.875,0.75,text+image+file+audio+video->text,True,True,True,True,False,openrouter-api,2026-12-29T12:39:53Z
+google/gemini-3.8-flash,google,Google: Gemini 3.8 Flash,1048576,65536,0.825,4.125,1.65,text+image+file+audio+video->text,True,True,True,True,False,openrouter-api,2026-12-29T12:39:53Z
+google/gemini-3.8-flash:batch,google,Google: Gemini 3.8 Flash (batch),1048576,65536,0.375,1.875,0.75,text+image+file+audio+video->text,True,True,True,True,False,openrouter-api,2026-12-29T12:39:53Z
+google/gemini-4-argon,google,Google: Gemini 4 Argon,1048576,943718,4.0,20.0,8.0,text+image+file+audio+video->text,True,True,True,True,False,openrouter-api,2026-12-29T12:39:53Z
+google/gemini-4-argon:batch,google,Google: Gemini 4 Argon (batch),1048576,32768,2.0,10.0,4.0,text+image+file+audio+video->text,True,True,True,True,False,openrouter-api,2026-12-29T12:39:53Z
+google/gemini-4-carbon,google,Google: Gemini 4 Carbon,1048576,943718,4.0,20.0,8.0,text+image+file+audio+video->text,True,True,True,True,False,openrouter-api,2026-12-29T12:39:53Z
+google/gemini-4-carbon:batch,google,Google: Gemini 4 Carbon (batch),1048576,943718,2.0,10.0,4.0,text+image+file+audio+video->text,True,True,True,True,False,openrouter-api,2026-12-29T12:39:53Z
+google/gemini-4-hydrogen,google,Google: Gemini 4 Hydrogen,1048576,943718,1.5,7.5,3.0,text+image+file+audio+video->text,True,True,True,True,False,openrouter-api,2026-12-29T12:39:53Z
+google/gemini-4-hydrogen:batch,google,Google: Gemini 4 Hydrogen (batch),1048576,943718,0.75,3.75,1.5,text+image+file+audio+video->text,True,True,True,True,False,openrouter-api,2026-12-29T12:39:53Z
+google/gemini-4-neon,google,Google: Gemini 4 Neon,1048576,943718,3.0,15.0,6.0,text+image+file+audio+video->text,True,True,True,True,False,openrouter-api,2026-12-29T12:39:53Z
+google/gemini-4-neon:batch,google,Google: Gemini 4 Neon (batch),1048576,943718,1.5,7.5,3.0,text+image+file+audio+video->text,True,True,True,True,False,openrouter-api,2026-12-29T12:39:53Z
+google/gemini-helium,google,Google: Gemini Helium,1048576,65536,1.5,7.5,3.0,text+image+file+audio+video->text,True,True,True,True,False,openrouter-api,2026-12-29T12:39:53Z
+google/gemini-helium:batch,google,Google: Gemini Helium (batch),1048576,65536,0.75,3.75,1.5,text+image+file+audio+video->text,True,True,True,True,False,openrouter-api,2026-12-29T12:39:53Z
+google/gemini-nano-banana-2.1,google,Google: Nano Banana 2.1,65536,58982,1.5,7.5,3.0,text+image->text+image,True,True,True,True,False,openrouter-api,2026-12-29T12:39:53Z
+google/gemini-nano-banana-2.1:batch,google,Google: Nano Banana 2.1 (batch),65536,58982,0.75,3.75,1.5,text+image->text+image,True,True,True,True,False,openrouter-api,2026-12-29T12:39:53Z
+google/gemini-nano-banana-3,google,Google: Nano Banana 3,131072,65536,1.5,7.5,3.0,text+image->text+image,True,True,True,False,False,openrouter-api,2026-12-29T12:39:53Z
+google/gemini-nano-banana-3:batch,google,Google: Nano Banana 3 (batch),131072,65536,0.75,3.75,1.5,text+image->text+image,True,True,True,False,False,openrouter-api,2026-12-29T12:39:53Z
+google/gemini-omni-1.1-flash,google,Google: Gemini Omni 1.1 Flash,131072,65536,1.5,9.0,3.375,text+image+video->text+video,False,True,True,False,False,openrouter-api,2026-12-29T12:39:53Z
+google/gemini-omni-1.2-flash,google,Google: Gemini Omni 1.2 Flash,131072,65536,1.5,9.0,3.375,text+image+video->text+video,False,True,True,False,False,openrouter-api,2026-12-29T12:39:53Z
+google/gemma-2-27b-it,google,Google: Gemma 2 27B,8192,2048,0.65,0.65,0.65,text->text,False,False,False,True,False,openrouter-api,2026-12-29T12:39:53Z
+google/gemma-3-12b-it,google,Google: Gemma 3 12B,131072,16384,0.05,0.15,0.075,text+image->text,True,True,False,True,False,openrouter-api,2026-12-29T12:39:53Z
+google/gemma-3-27b-it,google,Google: Gemma 3 27B,131072,117964,0.08,0.45,0.1725,text+image->text,True,True,False,True,False,openrouter-api,2026-12-29T12:39:53Z
+google/gemma-3-4b-it,google,Google: Gemma 3 4B,131072,16384,0.05,0.1,0.0625,text+image->text,False,True,False,True,False,openrouter-api,2026-12-29T12:39:53Z
+google/gemma-4-26b-a4b-it,google,Google: Gemma 4 26B A4B,262144,235929,0.075,0.225,0.1125,text+image+video->text,True,True,True,True,False,openrouter-api,2026-12-29T12:39:53Z
+google/gemma-4-26b-a4b-it:free,google,Google: Gemma 4 26B A4B  (free),262144,32768,0.0,0.0,0.0,text+image+video->text,True,True,True,True,True,openrouter-api,2026-12-29T12:39:53Z
+google/gemma-4-26b-a4b-it:tee,google,Google: Gemma 4 26B A4B  (TEE),262144,235929,0.032,0.117,0.05325,text+image+video->text,True,True,True,True,False,openrouter-api,2026-12-29T12:39:53Z
+google/gemma-4-31b-it,google,Google: Gemma 4 31B,262144,16384,0.083,0.139,0.097,text+image+video->text,True,True,True,True,False,openrouter-api,2026-12-29T12:39:53Z
+google/gemma-4-31b-it:free,google,Google: Gemma 4 31B (free),262144,32768,0.0,0.0,0.0,text+image+video->text,True,True,True,True,True,openrouter-api,2026-12-29T12:39:53Z
+google/gemma-4-31b-it:tee,google,Google: Gemma 4 31B (TEE),262144,65536,0.095,0.29,0.14375,text+image+video->text,True,True,True,True,False,openrouter-api,2026-12-29T12:39:53Z
+google/lyria-3-clip-preview,google,Google: Lyria 3 Clip Preview,1048576,65536,0.0,0.0,0.0,text+image->text+audio,False,True,False,True,True,openrouter-api,2026-12-29T12:39:53Z
+google/lyria-3-pro-preview,google,Google: Lyria 3 Pro Preview,1048576,65536,0.0,0.0,0.0,text+image->text+audio,False,True,False,True,True,openrouter-api,2026-12-29T12:39:53Z
+google/lyria-4,google,Google: Lyria 4,1048576,65536,0.0,0.0,0.0,text+audio->text+audio,False,False,False,True,True,openrouter-api,2026-12-29T12:39:53Z
+~google/gemini-carbon-latest,google,Google: Gemini Carbon Latest,1048576,943718,4.0,20.0,8.0,text+image+file+audio+video->text,True,True,True,True,False,openrouter-api,2026-12-29T12:39:53Z
+~google/gemini-flash-latest,google,Google: Gemini Flash Latest,1048576,65536,1.5,7.5,3.0,text+image+file+audio+video->text,True,True,True,True,False,openrouter-api,2026-12-29T12:39:53Z
+~google/gemini-helium-latest,google,Google: Gemini Helium Latest,1048576,65536,1.5,7.5,3.0,text+image+file+audio+video->text,True,True,True,True,False,openrouter-api,2026-12-29T12:39:53Z
+~google/gemini-neon-latest,google,Google: Gemini Neon Latest,1048576,943718,3.0,15.0,6.0,text+image+file+audio+video->text,True,True,True,True,False,openrouter-api,2026-12-29T12:39:53Z
+~google/gemini-pro-latest,google,Google: Gemini Pro Latest,1048576,943718,4.0,20.0,8.0,text+image+file+audio+video->text,True,True,True,True,False,openrouter-api,2026-12-29T12:39:53Z
+gryphe/mythomax-l2-13b,gryphe,MythoMax 13B,4096,3686,0.08,0.11,0.0875,text->text,False,False,False,True,False,openrouter-api,2026-12-29T12:39:53Z
+ibm-granite/granite-4.2-8b,ibm-granite,IBM: Granite 4.2 8B,131072,117964,0.06,0.15,0.0825,text->text,True,False,True,True,False,openrouter-api,2026-12-29T12:39:53Z
+inclusionai/ling-3.1-flash,inclusionai,inclusionAI: Ling 3.1 Flash,1048576,262144,0.4,1.2,0.6,text->text,True,False,True,True,False,openrouter-api,2026-12-29T12:39:53Z
+inclusionai/ling-3.2-air,inclusionai,inclusionAI: Ling 3.2 Air,262144,32768,0.5,1.0,0.625,text+image->text,True,True,True,False,False,openrouter-api,2026-12-29T12:39:53Z
+inclusionai/ling-3.2-flash,inclusionai,inclusionAI: Ling 3.2 Flash,262144,235929,0.3,0.9,0.45,text+image->text,True,True,True,True,False,openrouter-api,2026-12-29T12:39:53Z
+inclusionai/lingsante-3.1-air-vl,inclusionai,inclusionAI: LingSante 3.1 Air VL,131072,32768,0.12,0.36,0.18,text+image->text,True,True,True,True,False,openrouter-api,2026-12-29T12:39:53Z
+inference-net/schematron-v2-small,inference-net,Inference.net: Schematron V2 Small,128000,8192,0.05,0.23,0.095,text->text,False,False,False,True,False,openrouter-api,2026-12-29T12:39:53Z
+inference-net/schematron-v2-turbo,inference-net,Inference.net: Schematron V2 Turbo,128000,8192,0.03,0.15,0.06,text->text,False,False,False,True,False,openrouter-api,2026-12-29T12:39:53Z
+juice/juice-1,juice,MagicPath: Juice 1,32000,28800,4.0,22.0,8.5,text+image->text,False,True,False,False,False,openrouter-api,2026-12-29T12:39:53Z
+kt/midm-k-3.0-pro,kt,KT: Mi:dm K 3.0 Pro,261795,235615,0.2,0.8,0.35,text->text,True,False,True,True,False,openrouter-api,2026-12-29T12:39:53Z
+liquid/lfm-2.5-24b-a2b,liquid,LiquidAI: LFM2.5-24B-A2B,128000,8192,0.05,0.7,0.2125,text->text,True,False,True,True,False,openrouter-api,2026-12-29T12:39:53Z
+liquid/lfm-3-1.7b,liquid,LiquidAI: LFM3-1.7B,262144,8192,0.08,0.2,0.11,text->text,True,False,True,True,False,openrouter-api,2026-12-29T12:39:53Z
+liquid/lfm-3-1.7b:free,liquid,LiquidAI: LFM3-1.7B (free),262144,8192,0.0,0.0,0.0,text->text,True,False,True,True,True,openrouter-api,2026-12-29T12:39:53Z
+meta/muse-ember,meta,Meta: Muse Ember,1048576,524288,0.1,0.5,0.2,text+image+file+audio+video->text,True,True,True,True,False,openrouter-api,2026-12-29T12:39:53Z
+meta/muse-ember-1.1,meta,Meta: Muse Ember 1.1,1048576,943718,0.07,0.35,0.14,text+image+file+audio+video->text,True,True,True,True,False,openrouter-api,2026-12-29T12:39:53Z
+meta/muse-glimmer-1.5,meta,Meta: Muse Glimmer 1.5,1048576,943718,0.3,1.2,0.525,text+image+video->text,True,True,True,True,False,openrouter-api,2026-12-29T12:39:53Z
+meta/muse-glimmer-1.5:tee,meta,Meta: Muse Glimmer 1.5 (TEE),1048576,65536,0.3,1.2,0.525,text+image+video->text,True,True,True,True,False,openrouter-api,2026-12-29T12:39:53Z
+meta/muse-glimmer-30b,meta,Meta: Muse Glimmer 30B,131072,16384,0.3,1.2,0.525,text+image->text,True,True,True,True,False,openrouter-api,2026-12-29T12:39:53Z
+meta/muse-glimmer-30b:batch,meta,Meta: Muse Glimmer 30B (batch),131072,16384,0.24,0.96,0.42,text+image->text,True,True,True,True,False,openrouter-api,2026-12-29T12:39:53Z
+meta/muse-spark-1.1,meta,Meta: Muse Spark 1.1,1048576,943718,1.25,4.25,2.0,text+image+file+video->text,True,True,True,True,False,openrouter-api,2026-12-29T12:39:53Z
+meta/muse-spark-1.2,meta,Meta: Muse Spark 1.2,1048576,943718,1.25,4.25,2.0,text+image+file+video->text,True,True,True,True,False,openrouter-api,2026-12-29T12:39:53Z
+meta/muse-spark-1.3,meta,Meta: Muse Spark 1.3,1048576,943718,1.25,4.25,2.0,text+image+file+video->text,True,True,True,True,False,openrouter-api,2026-12-29T12:39:53Z
+meta/muse-spark-open,meta,Meta: Muse Spark Open,1048576,943718,1.25,4.25,2.0,text+image+file+audio+video->text,True,True,True,True,False,openrouter-api,2026-12-29T12:39:53Z
+meta/muse-wonder,meta,Meta: Muse Wonder,1048576,943718,4.0,20.0,8.0,text+image+file+audio+video->text,True,True,True,True,False,openrouter-api,2026-12-29T12:39:53Z
+meta-llama/llama-3.1-70b-instruct,meta-llama,Meta: Llama 3.1 70B Instruct,131072,8192,0.72,0.72,0.72,text->text,True,False,False,False,False,openrouter-api,2026-12-29T12:39:53Z
+meta-llama/llama-3.1-8b-instruct,meta-llama,Meta: Llama 3.1 8B Instruct,131072,16384,0.02,0.04,0.025,text->text,True,False,False,True,False,openrouter-api,2026-12-29T12:39:53Z
+meta-llama/llama-3.2-3b-instruct,meta-llama,Meta: Llama 3.2 3B Instruct,131072,117964,0.05,0.33,0.12,text->text,False,False,False,True,False,openrouter-api,2026-12-29T12:39:53Z
+meta-llama/llama-3.3-70b-instruct,meta-llama,Meta: Llama 3.3 70B Instruct,131072,32768,0.59,0.79,0.64,text->text,True,False,False,True,False,openrouter-api,2026-12-29T12:39:53Z
+meta-llama/llama-4-maverick,meta-llama,Meta: Llama 4 Maverick,524288,32768,0.35,1.0,0.5125,text+image->text,True,True,False,True,False,openrouter-api,2026-12-29T12:39:53Z
+meta-llama/llama-4-scout,meta-llama,Meta: Llama 4 Scout,1310720,16384,0.1,0.3,0.15,text+image->text,True,True,False,True,False,openrouter-api,2026-12-29T12:39:53Z
+meta-llama/llama-guard-4-12b,meta-llama,Meta: Llama Guard 4 12B,163840,16384,0.18,0.18,0.18,text+image->text,False,True,False,False,False,openrouter-api,2026-12-29T12:39:53Z
+microsoft/phi-4,microsoft,Microsoft: Phi 4,16384,14745,0.07,0.14,0.0875,text->text,False,False,False,True,False,openrouter-api,2026-12-29T12:39:53Z
+minimax/minimax-m2.5,minimax,MiniMax: MiniMax M2.5,65536,58982,0.3,1.2,0.525,text->text,True,False,True,True,False,openrouter-api,2026-12-29T12:39:53Z
+minimax/minimax-m2.7,minimax,MiniMax: MiniMax M2.7,196608,131072,0.6,1.8,0.9,text->text,True,False,True,False,False,openrouter-api,2026-12-29T12:39:53Z
+minimax/minimax-m3,minimax,MiniMax: MiniMax M3,1048576,512000,0.3,1.2,0.525,text+image+video->text,True,True,True,True,False,openrouter-api,2026-12-29T12:39:53Z
+minimax/minimax-m3.1-flash,minimax,MiniMax: MiniMax M3.1 Flash,1048576,524288,0.15,0.6,0.2625,text+image+video->text,True,True,True,True,False,openrouter-api,2026-12-29T12:39:53Z
+minimax/minimax-m3:batch,minimax,MiniMax: MiniMax M3 (batch),524288,512000,0.224,0.88,0.388,text+image+video->text,True,True,True,True,False,openrouter-api,2026-12-29T12:39:53Z
+minimax/minimax-m4,minimax,MiniMax: MiniMax M4,1048576,524288,0.8,3.1,1.375,text+image+video->text,True,True,True,True,False,openrouter-api,2026-12-29T12:39:53Z
+mistralai/codestral-2508,mistralai,Mistral: Codestral 2508,256000,204800,0.3,0.9,0.45,text+file->text,True,False,False,True,False,openrouter-api,2026-12-29T12:39:53Z
+mistralai/codestral-2508:batch,mistralai,Mistral: Codestral 2508 (batch),256000,204800,0.15,0.45,0.225,text+file->text,True,False,False,True,False,openrouter-api,2026-12-29T12:39:53Z
+mistralai/ministral-14b-2512,mistralai,Mistral: Ministral 3 14B 2512,262144,209715,0.2,0.2,0.2,text+image->text,True,True,False,True,False,openrouter-api,2026-12-29T12:39:53Z
+mistralai/ministral-3b-2512,mistralai,Mistral: Ministral 3 3B 2512,131072,104857,0.1,0.1,0.1,text+image->text,True,True,False,True,False,openrouter-api,2026-12-29T12:39:53Z
+mistralai/ministral-8b-2512,mistralai,Mistral: Ministral 3 8B 2512,262144,209715,0.15,0.15,0.15,text+image->text,True,True,False,True,False,openrouter-api,2026-12-29T12:39:53Z
+mistralai/ministral-8b-2512:batch,mistralai,Mistral: Ministral 3 8B 2512 (batch),262144,209715,0.075,0.075,0.075,text+image->text,True,True,False,True,False,openrouter-api,2026-12-29T12:39:53Z
+mistralai/mistral-5-flash,mistralai,Mistral: Mistral 5 Flash,1048576,262144,0.084,0.24,0.123,text+image->text,True,True,True,True,False,openrouter-api,2026-12-29T12:39:53Z
+mistralai/mistral-5-nano,mistralai,Mistral: Mistral 5 Nano,1048576,262144,0.042,0.12,0.0615,text+image->text,True,True,True,True,False,openrouter-api,2026-12-29T12:39:53Z
+mistralai/mistral-large-2512,mistralai,Mistral: Mistral Large 3 2512,262144,209715,0.5,1.5,0.75,text+image+file->text,True,True,False,True,False,openrouter-api,2026-12-29T12:39:53Z
+mistralai/mistral-large-2512:batch,mistralai,Mistral: Mistral Large 3 2512 (batch),262144,209715,0.25,0.75,0.375,text+image+file->text,True,True,False,True,False,openrouter-api,2026-12-29T12:39:53Z
+mistralai/mistral-large-4-0,mistralai,Mistral: Mistral Large 4,1048576,262144,0.7,2.1,1.05,text+image->text,True,True,True,True,False,openrouter-api,2026-12-29T12:39:53Z
+mistralai/mistral-medium-3-5,mistralai,Mistral: Mistral Medium 3.5,262144,209715,1.5,7.5,3.0,text+image+file->text,True,True,True,True,False,openrouter-api,2026-12-29T12:39:53Z
+mistralai/mistral-medium-3-5:batch,mistralai,Mistral: Mistral Medium 3.5 (batch),262144,209715,0.75,3.75,1.5,text+image+file->text,True,True,True,True,False,openrouter-api,2026-12-29T12:39:53Z
+mistralai/mistral-nemo,mistralai,Mistral: Mistral Nemo,131072,16384,0.029,0.03,0.02925,text->text,True,False,False,True,False,openrouter-api,2026-12-29T12:39:53Z
+mistralai/mistral-nemo:tee,mistralai,Mistral: Mistral Nemo (TEE),131072,65536,0.03,0.03,0.03,text->text,True,False,False,True,False,openrouter-api,2026-12-29T12:39:53Z
+mistralai/mistral-small-24b-instruct-2501,mistralai,Mistral: Mistral Small 3,32768,16384,0.05,0.08,0.0575,text->text,False,False,False,True,False,openrouter-api,2026-12-29T12:39:53Z
+mistralai/mistral-small-2603,mistralai,Mistral: Mistral Small 4,262144,209715,0.15,0.6,0.2625,text+image->text,True,True,True,True,False,openrouter-api,2026-12-29T12:39:53Z
+mistralai/mistral-small-2603:batch,mistralai,Mistral: Mistral Small 4 (batch),262144,209715,0.075,0.3,0.13125,text+image->text,True,True,True,True,False,openrouter-api,2026-12-29T12:39:53Z
+mistralai/mistral-small-3.1-24b-instruct,mistralai,Mistral: Mistral Small 3.1 24B,128000,102400,0.351,0.555,0.402,text+image->text,True,True,False,True,False,openrouter-api,2026-12-29T12:39:53Z
+mistralai/mistral-small-3.2-24b-instruct,mistralai,Mistral: Mistral Small 3.2 24B,131072,16384,0.075,0.2,0.10625,text+image->text,True,True,False,True,False,openrouter-api,2026-12-29T12:39:53Z
+mistralai/pixtral-large-2502,mistralai,Mistral: Pixtral Large 2502,128000,102400,2.0,6.0,3.0,text+image->text,False,True,False,False,False,openrouter-api,2026-12-29T12:39:53Z
+mistralai/voxtral-small-24b-2507,mistralai,Mistral: Voxtral Small 24B 2507,32768,26214,0.1,0.3,0.15,text+file+audio->text,True,False,False,True,False,openrouter-api,2026-12-29T12:39:53Z
+moonshotai/kimi-k2.5,moonshotai,MoonshotAI: Kimi K2.5,262144,235929,0.6,3.0,1.2,text+image->text,True,True,True,True,False,openrouter-api,2026-12-29T12:39:53Z
+moonshotai/kimi-k2.6,moonshotai,MoonshotAI: Kimi K2.6,262144,235929,0.65,3.41,1.34,text+image->text,True,True,True,True,False,openrouter-api,2026-12-29T12:39:53Z
+moonshotai/kimi-k2.7-code,moonshotai,MoonshotAI: Kimi K2.7 Code,262144,235929,0.63,3.5,1.3475,text+image->text,True,True,True,True,False,openrouter-api,2026-12-29T12:39:53Z
+moonshotai/kimi-k3,moonshotai,MoonshotAI: Kimi K3,1048576,943718,0.192,15.9,4.119,text+image+video->text,True,True,True,True,False,openrouter-api,2026-12-29T12:39:53Z
+moonshotai/kimi-k3.1-pro,moonshotai,MoonshotAI: Kimi K3.1 Pro,1048576,943718,0.3,8.0,2.225,text+image+video->text,True,True,True,True,False,openrouter-api,2026-12-29T12:39:53Z
+moonshotai/kimi-k3.1-pro:batch,moonshotai,MoonshotAI: Kimi K3.1 Pro (batch),1048576,943718,0.372,5.583,1.67475,text+image+video->text,True,True,True,True,False,openrouter-api,2026-12-29T12:39:53Z
+moonshotai/kimi-k3.1-pro:tee,moonshotai,MoonshotAI: Kimi K3.1 Pro (TEE),1048576,65535,2.7,13.5,5.4,text+image+video->text,True,True,True,True,False,openrouter-api,2026-12-29T12:39:53Z
+moonshotai/kimi-k3.2-flash,moonshotai,MoonshotAI: Kimi K3.2 Flash,1048576,943718,0.3,1.2,0.525,text+image+video->text,True,True,True,True,False,openrouter-api,2026-12-29T12:39:53Z
+moonshotai/kimi-k3:batch,moonshotai,MoonshotAI: Kimi K3 (batch),1048576,16384,2.28,11.4,4.56,text+image+video->text,True,True,True,True,False,openrouter-api,2026-12-29T12:39:53Z
+~moonshotai/kimi-latest,moonshotai,MoonshotAI: Kimi Latest,1048576,943718,0.192,15.9,4.119,text+image+video->text,True,True,True,True,False,openrouter-api,2026-12-29T12:39:53Z
+~moonshotai/kimi-pro-latest,moonshotai,MoonshotAI: Kimi Pro Latest,1048576,943718,0.3,8.0,2.225,text+image+video->text,True,True,True,True,False,openrouter-api,2026-12-29T12:39:53Z
+~moonshotai/kimi-pro-latest:tee,moonshotai,MoonshotAI: Kimi Pro Latest (TEE),1048576,65535,2.7,13.5,5.4,text+image+video->text,True,True,True,True,False,openrouter-api,2026-12-29T12:39:53Z
+morph/morph-v3-fast,morph,Morph: Morph V3 Fast,262144,131072,0.8,1.2,0.9,text->text,False,False,False,True,False,openrouter-api,2026-12-29T12:39:53Z
+morph/morph-v3-large,morph,Morph: Morph V3 Large,262144,131072,0.9,1.9,1.15,text->text,False,False,False,True,False,openrouter-api,2026-12-29T12:39:53Z
+morph/morph-v3-large:batch,morph,Morph: Morph V3 Large (batch),262144,131072,0.45,0.95,0.575,text->text,False,False,False,True,False,openrouter-api,2026-12-29T12:39:53Z
+motif-technologies/motif-3,motif-technologies,Motif Technologies: Motif 3,262144,235929,0.3,1.2,0.525,text->text,True,False,True,True,False,openrouter-api,2026-12-29T12:39:53Z
+nex-agi/nex-ic,nex-agi,Nex AGI: Nex-IC,262144,235929,0.6,2.4,1.05,text+image->text,True,True,True,True,False,openrouter-api,2026-12-29T12:39:53Z
+nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free,nvidia,NVIDIA: Nemotron 3 Nano Omni (free),256000,65536,0.0,0.0,0.0,text+image+audio+video->text,True,True,True,False,True,openrouter-api,2026-12-29T12:39:53Z
+nvidia/nemotron-3-super-120b-a12b,nvidia,NVIDIA: Nemotron 3 Super,262144,16384,0.075,0.4,0.15625,text->text,True,False,True,True,False,openrouter-api,2026-12-29T12:39:53Z
+nvidia/nemotron-3-ultra-550b-a55b,nvidia,NVIDIA: Nemotron 3 Ultra,262144,235929,0.3,1.2,0.525,text->text,True,False,True,True,False,openrouter-api,2026-12-29T12:39:53Z
+nvidia/nemotron-3-ultra-550b-a55b:free,nvidia,NVIDIA: Nemotron 3 Ultra (free),1000000,65536,0.0,0.0,0.0,text->text,True,False,True,False,True,openrouter-api,2026-12-29T12:39:53Z
+nvidia/nemotron-3.5-lightning,nvidia,NVIDIA: Nemotron 3.5 Lightning,262144,235929,0.05,0.16,0.0775,text->text,True,False,True,True,False,openrouter-api,2026-12-29T12:39:53Z
+nvidia/nemotron-3.5-lightning:free,nvidia,NVIDIA: Nemotron 3.5 Lightning (free),1000000,65536,0.0,0.0,0.0,text->text,True,False,True,False,True,openrouter-api,2026-12-29T12:39:53Z
+nvidia/nemotron-3.5-super-vl,nvidia,NVIDIA: Nemotron 3.5 Super VL,1048576,943718,0.15,0.47,0.23,text+image+video->text,True,True,True,True,False,openrouter-api,2026-12-29T12:39:53Z
+nvidia/nemotron-3.5-super-vl:free,nvidia,NVIDIA: Nemotron 3.5 Super VL (free),1000000,131072,0.0,0.0,0.0,text+image+video->text,True,True,True,True,True,openrouter-api,2026-12-29T12:39:53Z
+openai/gpt-4.1,openai,OpenAI: GPT-4.1,1047576,32768,2.0,8.0,3.5,text+image+file->text,True,True,False,True,False,openrouter-api,2026-12-29T12:39:53Z
+openai/gpt-4.1-mini,openai,OpenAI: GPT-4.1 Mini,1047576,32768,0.4,1.6,0.7,text+image+file->text,True,True,False,True,False,openrouter-api,2026-12-29T12:39:53Z
+openai/gpt-4.1-mini:batch,openai,OpenAI: GPT-4.1 Mini (batch),1047576,32768,0.2,0.8,0.35,text+image+file->text,True,True,False,True,False,openrouter-api,2026-12-29T12:39:53Z
+openai/gpt-4.1-nano,openai,OpenAI: GPT-4.1 Nano,1047576,942818,0.1,0.4,0.175,text+image+file->text,True,True,False,True,False,openrouter-api,2026-12-29T12:39:53Z
+openai/gpt-4.1:batch,openai,OpenAI: GPT-4.1 (batch),1047576,32768,1.0,4.0,1.75,text+image+file->text,True,True,False,True,False,openrouter-api,2026-12-29T12:39:53Z
+openai/gpt-4o,openai,OpenAI: GPT-4o,128000,16384,2.5,10.0,4.375,text+image+file->text,True,True,False,True,False,openrouter-api,2026-12-29T12:39:53Z
+openai/gpt-4o-2024-05-13,openai,OpenAI: GPT-4o (2024-05-13),128000,4096,5.0,15.0,7.5,text+image+file->text,True,True,False,True,False,openrouter-api,2026-12-29T12:39:53Z
+openai/gpt-4o-2024-08-06,openai,OpenAI: GPT-4o (2024-08-06),128000,16384,2.5,10.0,4.375,text+image+file->text,True,True,False,True,False,openrouter-api,2026-12-29T12:39:53Z
+openai/gpt-4o-2024-11-20,openai,OpenAI: GPT-4o (2024-11-20),128000,16384,2.5,10.0,4.375,text+image+file->text,True,True,False,True,False,openrouter-api,2026-12-29T12:39:53Z
+openai/gpt-4o-mini,openai,OpenAI: GPT-4o-mini,128000,16384,0.15,0.6,0.2625,text+image+file->text,True,True,False,True,False,openrouter-api,2026-12-29T12:39:53Z
+openai/gpt-4o-mini-2024-07-18,openai,OpenAI: GPT-4o-mini (2024-07-18),128000,16384,0.15,0.6,0.2625,text+image+file->text,True,True,False,True,False,openrouter-api,2026-12-29T12:39:53Z
+openai/gpt-4o-mini:batch,openai,OpenAI: GPT-4o-mini (batch),128000,16384,0.075,0.3,0.13125,text+image+file->text,True,True,False,True,False,openrouter-api,2026-12-29T12:39:53Z
+openai/gpt-4o:batch,openai,OpenAI: GPT-4o (batch),128000,16384,1.25,5.0,2.1875,text+image+file->text,True,True,False,True,False,openrouter-api,2026-12-29T12:39:53Z
+openai/gpt-5,openai,OpenAI: GPT-5,400000,128000,1.25,10.0,3.4375,text+image+file->text,True,True,True,True,False,openrouter-api,2026-12-29T12:39:53Z
+openai/gpt-5-mini,openai,OpenAI: GPT-5 Mini,400000,360000,0.25,2.0,0.6875,text+image+file->text,True,True,True,True,False,openrouter-api,2026-12-29T12:39:53Z
+openai/gpt-5-nano,openai,OpenAI: GPT-5 Nano,400000,360000,0.05,0.4,0.1375,text+image+file->text,True,True,True,True,False,openrouter-api,2026-12-29T12:39:53Z
+openai/gpt-5.1,openai,OpenAI: GPT-5.1,400000,128000,1.25,10.0,3.4375,text+image+file->text,True,True,True,True,False,openrouter-api,2026-12-29T12:39:53Z
+openai/gpt-5.1-codex,openai,OpenAI: GPT-5.1-Codex,400000,128000,1.25,10.0,3.4375,text+image->text,True,True,True,True,False,openrouter-api,2026-12-29T12:39:53Z
+openai/gpt-5.1-codex-max,openai,OpenAI: GPT-5.1-Codex-Max,400000,128000,1.25,10.0,3.4375,text+image->text,True,True,True,True,False,openrouter-api,2026-12-29T12:39:53Z
+openai/gpt-5.1-codex-mini,openai,OpenAI: GPT-5.1-Codex-Mini,400000,128000,0.25,2.0,0.6875,text+image->text,True,True,True,True,False,openrouter-api,2026-12-29T12:39:53Z
+openai/gpt-5.1:batch,openai,OpenAI: GPT-5.1 (batch),400000,128000,0.625,5.0,1.71875,text+image+file->text,True,True,True,True,False,openrouter-api,2026-12-29T12:39:53Z
+openai/gpt-5.2,openai,OpenAI: GPT-5.2,400000,128000,1.75,14.0,4.8125,text+image+file->text,True,True,True,True,False,openrouter-api,2026-12-29T12:39:53Z
+openai/gpt-5.2-chat,openai,OpenAI: GPT-5.2 Chat,128000,32000,1.75,14.0,4.8125,text+image+file->text,True,True,False,True,False,openrouter-api,2026-12-29T12:39:53Z
+openai/gpt-5.2-codex,openai,OpenAI: GPT-5.2-Codex,400000,128000,1.75,14.0,4.8125,text+image->text,True,True,True,True,False,openrouter-api,2026-12-29T12:39:53Z
+openai/gpt-5.2-pro,openai,OpenAI: GPT-5.2 Pro,400000,128000,21.0,168.0,57.75,text+image+file->text,True,True,True,True,False,openrouter-api,2026-12-29T12:39:53Z
+openai/gpt-5.2-pro:batch,openai,OpenAI: GPT-5.2 Pro (batch),400000,128000,10.5,84.0,28.875,text+image+file->text,True,True,True,True,False,openrouter-api,2026-12-29T12:39:53Z
+openai/gpt-5.2:batch,openai,OpenAI: GPT-5.2 (batch),400000,128000,0.875,7.0,2.40625,text+image+file->text,True,True,True,True,False,openrouter-api,2026-12-29T12:39:53Z
+openai/gpt-5.3-codex,openai,OpenAI: GPT-5.3-Codex,400000,128000,1.75,14.0,4.8125,text+image+file->text,True,True,True,True,False,openrouter-api,2026-12-29T12:39:53Z
+openai/gpt-5.4,openai,OpenAI: GPT-5.4,1050000,128000,2.5,15.0,5.625,text+image+file->text,True,True,True,True,False,openrouter-api,2026-12-29T12:39:53Z
+openai/gpt-5.4-image-2,openai,OpenAI: GPT-5.4 Image 2,272000,128000,8.0,15.0,9.75,text+image+file->text+image,False,True,True,True,False,openrouter-api,2026-12-29T12:39:53Z
+openai/gpt-5.4-mini,openai,OpenAI: GPT-5.4 Mini,400000,128000,0.75,4.5,1.6875,text+image+file->text,True,True,True,True,False,openrouter-api,2026-12-29T12:39:53Z
+openai/gpt-5.4-mini:batch,openai,OpenAI: GPT-5.4 Mini (batch),400000,128000,0.375,2.25,0.84375,text+image+file->text,True,True,True,True,False,openrouter-api,2026-12-29T12:39:53Z
+openai/gpt-5.4-nano,openai,OpenAI: GPT-5.4 Nano,400000,128000,0.2,1.25,0.4625,text+image+file->text,True,True,True,True,False,openrouter-api,2026-12-29T12:39:53Z
+openai/gpt-5.4-nano:batch,openai,OpenAI: GPT-5.4 Nano (batch),400000,128000,0.1,0.625,0.23125,text+image+file->text,True,True,True,True,False,openrouter-api,2026-12-29T12:39:53Z
+openai/gpt-5.4-pro,openai,OpenAI: GPT-5.4 Pro,1050000,128000,30.0,180.0,67.5,text+image+file->text,True,True,True,True,False,openrouter-api,2026-12-29T12:39:53Z
+openai/gpt-5.4-pro:batch,openai,OpenAI: GPT-5.4 Pro (batch),1050000,128000,15.0,90.0,33.75,text+image+file->text,True,True,True,True,False,openrouter-api,2026-12-29T12:39:53Z
+openai/gpt-5.4:batch,openai,OpenAI: GPT-5.4 (batch),1050000,128000,1.25,7.5,2.8125,text+image+file->text,True,True,True,True,False,openrouter-api,2026-12-29T12:39:53Z
+openai/gpt-5.5,openai,OpenAI: GPT-5.5,1050000,128000,5.0,30.0,11.25,text+image+file->text,True,True,True,True,False,openrouter-api,2026-12-29T12:39:53Z
+openai/gpt-5.5-pro,openai,OpenAI: GPT-5.5 Pro,1050000,128000,30.0,180.0,67.5,text+image+file->text,True,True,True,True,False,openrouter-api,2026-12-29T12:39:53Z
+openai/gpt-5.5-pro:batch,openai,OpenAI: GPT-5.5 Pro (batch),1050000,128000,15.0,90.0,33.75,text+image+file->text,True,True,True,True,False,openrouter-api,2026-12-29T12:39:53Z
+openai/gpt-5.5:batch,openai,OpenAI: GPT-5.5 (batch),1050000,128000,2.5,15.0,5.625,text+image+file->text,True,True,True,True,False,openrouter-api,2026-12-29T12:39:53Z
+openai/gpt-5.6-cyber,openai,OpenAI: GPT-5.6 Cyber,400000,128000,12.5,75.0,28.125,text+image->text,True,True,True,True,False,openrouter-api,2026-12-29T12:39:53Z
+openai/gpt-5.6-luna,openai,OpenAI: GPT-5.6 Luna,1050000,128000,0.2,1.2,0.45,text+image+file->text,True,True,True,True,False,openrouter-api,2026-12-29T12:39:53Z
+openai/gpt-5.6-luna-pro,openai,OpenAI: GPT-5.6 Luna Pro,1050000,128000,0.2,1.2,0.45,text+image+file->text,True,True,True,True,False,openrouter-api,2026-12-29T12:39:53Z
+openai/gpt-5.6-luna-pro:batch,openai,OpenAI: GPT-5.6 Luna Pro (batch),1050000,128000,0.1,0.6,0.225,text+image+file->text,True,True,True,True,False,openrouter-api,2026-12-29T12:39:53Z
+openai/gpt-5.6-luna:batch,openai,OpenAI: GPT-5.6 Luna (batch),1050000,128000,0.1,0.6,0.225,text+image+file->text,True,True,True,True,False,openrouter-api,2026-12-29T12:39:53Z
+openai/gpt-5.6-sol,openai,OpenAI: GPT-5.6 Sol,1050000,128000,5.5,33.0,12.375,text+image+file->text,True,True,True,True,False,openrouter-api,2026-12-29T12:39:53Z
+openai/gpt-5.6-sol-pro,openai,OpenAI: GPT-5.6 Sol Pro,1050000,128000,5.0,30.0,11.25,text+image+file->text,True,True,True,True,False,openrouter-api,2026-12-29T12:39:53Z
+openai/gpt-5.6-sol-pro:batch,openai,OpenAI: GPT-5.6 Sol Pro (batch),1050000,128000,2.5,15.0,5.625,text+image+file->text,True,True,True,True,False,openrouter-api,2026-12-29T12:39:53Z
+openai/gpt-5.6-sol:batch,openai,OpenAI: GPT-5.6 Sol (batch),1050000,128000,2.5,15.0,5.625,text+image+file->text,True,True,True,True,False,openrouter-api,2026-12-29T12:39:53Z
+openai/gpt-5.6-terra,openai,OpenAI: GPT-5.6 Terra,1050000,128000,2.0,12.0,4.5,text+image+file->text,True,True,True,True,False,openrouter-api,2026-12-29T12:39:53Z
+openai/gpt-5.6-terra-pro,openai,OpenAI: GPT-5.6 Terra Pro,1050000,128000,2.0,12.0,4.5,text+image+file->text,True,True,True,True,False,openrouter-api,2026-12-29T12:39:53Z
+openai/gpt-5.6-terra-pro:batch,openai,OpenAI: GPT-5.6 Terra Pro (batch),1050000,128000,1.0,6.0,2.25,text+image+file->text,True,True,True,True,False,openrouter-api,2026-12-29T12:39:53Z
+openai/gpt-5.6-terra:batch,openai,OpenAI: GPT-5.6 Terra (batch),1050000,128000,1.0,6.0,2.25,text+image+file->text,True,True,True,True,False,openrouter-api,2026-12-29T12:39:53Z
+openai/gpt-6-astra,openai,OpenAI: GPT-6 Astra,1050000,128000,10.0,50.0,20.0,text+image+file->text,True,True,True,True,False,openrouter-api,2026-12-29T12:39:53Z
+openai/gpt-6-astra-pro,openai,OpenAI: GPT-6 Astra Pro,1050000,128000,10.0,50.0,20.0,text+image+file->text,True,True,True,True,False,openrouter-api,2026-12-29T12:39:53Z
+openai/gpt-6-astra-pro:batch,openai,OpenAI: GPT-6 Astra Pro (batch),1050000,128000,5.0,25.0,10.0,text+image+file->text,True,True,True,True,False,openrouter-api,2026-12-29T12:39:53Z
+openai/gpt-6-astra:batch,openai,OpenAI: GPT-6 Astra (batch),1050000,128000,5.0,25.0,10.0,text+image+file->text,True,True,True,True,False,openrouter-api,2026-12-29T12:39:53Z
+openai/gpt-6-luna,openai,OpenAI: GPT-6 Luna,1050000,128000,0.1,0.5,0.2,text+image+file->text,True,True,True,True,False,openrouter-api,2026-12-29T12:39:53Z
+openai/gpt-6-luna-pro,openai,OpenAI: GPT-6 Luna Pro,1050000,128000,0.1,0.5,0.2,text+image+file->text,True,True,True,True,False,openrouter-api,2026-12-29T12:39:53Z
+openai/gpt-6-luna-pro:batch,openai,OpenAI: GPT-6 Luna Pro (batch),1050000,128000,0.05,0.25,0.1,text+image+file->text,True,True,True,True,False,openrouter-api,2026-12-29T12:39:53Z
+openai/gpt-6-luna:batch,openai,OpenAI: GPT-6 Luna (batch),1050000,128000,0.05,0.25,0.1,text+image+file->text,True,True,True,True,False,openrouter-api,2026-12-29T12:39:53Z
+openai/gpt-6-sol,openai,OpenAI: GPT-6 Sol,1050000,128000,2.0,10.0,4.0,text+image+file->text,True,True,True,True,False,openrouter-api,2026-12-29T12:39:53Z
+openai/gpt-6-sol-pro,openai,OpenAI: GPT-6 Sol Pro,1050000,128000,2.0,10.0,4.0,text+image+file->text,True,True,True,True,False,openrouter-api,2026-12-29T12:39:53Z
+openai/gpt-6-sol-pro:batch,openai,OpenAI: GPT-6 Sol Pro (batch),1050000,128000,1.0,5.0,2.0,text+image+file->text,True,True,True,True,False,openrouter-api,2026-12-29T12:39:53Z
+openai/gpt-6-sol:batch,openai,OpenAI: GPT-6 Sol (batch),1050000,128000,1.0,5.0,2.0,text+image+file->text,True,True,True,True,False,openrouter-api,2026-12-29T12:39:53Z
+openai/gpt-6.1-sol,openai,OpenAI: GPT-6.1 Sol,1050000,128000,2.0,10.0,4.0,text+image+file->text,True,True,True,True,False,openrouter-api,2026-12-29T12:39:53Z
+openai/gpt-6.1-sol-pro,openai,OpenAI: GPT-6.1 Sol Pro,1050000,128000,2.0,10.0,4.0,text+image+file->text,True,True,True,True,False,openrouter-api,2026-12-29T12:39:53Z
+openai/gpt-6.1-sol-pro:batch,openai,OpenAI: GPT-6.1 Sol Pro (batch),1050000,128000,1.0,5.0,2.0,text+image+file->text,True,True,True,True,False,openrouter-api,2026-12-29T12:39:53Z
+openai/gpt-6.1-sol:batch,openai,OpenAI: GPT-6.1 Sol (batch),1050000,128000,1.0,5.0,2.0,text+image+file->text,True,True,True,True,False,openrouter-api,2026-12-29T12:39:53Z
+openai/gpt-6.1-terra,openai,OpenAI: GPT-6.1 Terra,1050000,128000,1.0,5.0,2.0,text+image+file->text,True,True,True,True,False,openrouter-api,2026-12-29T12:39:53Z
+openai/gpt-6.1-terra-pro,openai,OpenAI: GPT-6.1 Terra Pro,1050000,128000,1.0,5.0,2.0,text+image+file->text,True,True,True,True,False,openrouter-api,2026-12-29T12:39:53Z
+openai/gpt-6.1-terra-pro:batch,openai,OpenAI: GPT-6.1 Terra Pro (batch),1050000,128000,0.5,2.5,1.0,text+image+file->text,True,True,True,True,False,openrouter-api,2026-12-29T12:39:53Z
+openai/gpt-6.1-terra:batch,openai,OpenAI: GPT-6.1 Terra (batch),1050000,128000,0.5,2.5,1.0,text+image+file->text,True,True,True,True,False,openrouter-api,2026-12-29T12:39:53Z
+openai/gpt-6.2-astra,openai,OpenAI: GPT-6.2 Astra,1050000,128000,8.0,40.0,16.0,text+image+file->text,True,True,True,True,False,openrouter-api,2026-12-29T12:39:53Z
+openai/gpt-6.2-astra-pro,openai,OpenAI: GPT-6.2 Astra Pro,1050000,128000,8.0,40.0,16.0,text+image+file->text,True,True,True,True,False,openrouter-api,2026-12-29T12:39:53Z
+openai/gpt-6.2-astra-pro:batch,openai,OpenAI: GPT-6.2 Astra Pro (batch),1050000,128000,4.0,20.0,8.0,text+image+file->text,True,True,True,True,False,openrouter-api,2026-12-29T12:39:53Z
+openai/gpt-6.2-astra:batch,openai,OpenAI: GPT-6.2 Astra (batch),1050000,128000,4.0,20.0,8.0,text+image+file->text,True,True,True,True,False,openrouter-api,2026-12-29T12:39:53Z
+openai/gpt-6.2-cyber,openai,OpenAI: GPT-6.2 Cyber,1050000,128000,40.0,200.0,80.0,text->text,False,False,True,True,False,openrouter-api,2026-12-29T12:39:53Z
+openai/gpt-6.2-sol,openai,OpenAI: GPT-6.2 Sol,1050000,128000,2.0,10.0,4.0,text+image+file->text,True,True,True,True,False,openrouter-api,2026-12-29T12:39:53Z
+openai/gpt-6.2-sol-pro,openai,OpenAI: GPT-6.2 Sol Pro,1050000,128000,2.0,10.0,4.0,text+image+file->text,True,True,True,True,False,openrouter-api,2026-12-29T12:39:53Z
+openai/gpt-6.2-sol-pro:batch,openai,OpenAI: GPT-6.2 Sol Pro (batch),1050000,128000,1.0,5.0,2.0,text+image+file->text,True,True,True,True,False,openrouter-api,2026-12-29T12:39:53Z
+openai/gpt-6.2-sol:batch,openai,OpenAI: GPT-6.2 Sol (batch),1050000,128000,1.0,5.0,2.0,text+image+file->text,True,True,True,True,False,openrouter-api,2026-12-29T12:39:53Z
+openai/gpt-6.3-astra,openai,OpenAI: GPT-6.3 Astra,1050000,128000,8.0,40.0,16.0,text+image+file+audio->text,True,True,True,True,False,openrouter-api,2026-12-29T12:39:53Z
+openai/gpt-6.3-astra:batch,openai,OpenAI: GPT-6.3 Astra (batch),1050000,128000,4.0,20.0,8.0,text+image+file+audio->text,True,True,True,True,False,openrouter-api,2026-12-29T12:39:53Z
+openai/gpt-audio,openai,OpenAI: GPT Audio,128000,16384,2.5,10.0,4.375,text+audio->text+audio,True,False,False,True,False,openrouter-api,2026-12-29T12:39:53Z
+openai/gpt-audio-mini,openai,OpenAI: GPT Audio Mini,128000,16384,0.6,2.4,1.05,text+audio->text+audio,True,False,False,True,False,openrouter-api,2026-12-29T12:39:53Z
+openai/gpt-chat-latest,openai,OpenAI: GPT Chat Latest,400000,128000,5.0,30.0,11.25,text+image+file->text,True,True,False,True,False,openrouter-api,2026-12-29T12:39:53Z
+openai/gpt-oss-120b,openai,OpenAI: gpt-oss-120b,131072,117964,0.09,0.36,0.1575,text->text,True,False,True,True,False,openrouter-api,2026-12-29T12:39:53Z
+openai/gpt-oss-120b:batch,openai,OpenAI: gpt-oss-120b (batch),131072,117964,0.0296,0.136,0.0562,text->text,True,False,True,True,False,openrouter-api,2026-12-29T12:39:53Z
+openai/gpt-oss-120b:tee,openai,OpenAI: gpt-oss-120b (TEE),131072,65536,0.12,0.5,0.215,text->text,True,False,True,True,False,openrouter-api,2026-12-29T12:39:53Z
+openai/gpt-oss-20b,openai,OpenAI: gpt-oss-20b,131072,117964,0.03,0.13,0.055,text->text,True,False,True,True,False,openrouter-api,2026-12-29T12:39:53Z
+openai/gpt-oss-20b:batch,openai,OpenAI: gpt-oss-20b (batch),131072,117964,0.024,0.112,0.046,text->text,True,False,True,True,False,openrouter-api,2026-12-29T12:39:53Z
+openai/gpt-oss-safeguard-20b,openai,OpenAI: gpt-oss-safeguard-20b,131072,65536,0.17,0.36,0.2175,text->text,True,False,True,True,False,openrouter-api,2026-12-29T12:39:53Z
+~openai/gpt-astra-latest,openai,OpenAI: GPT Astra Latest,1050000,128000,8.0,40.0,16.0,text+image+file+audio->text,True,True,True,True,False,openrouter-api,2026-12-29T12:39:53Z
+~openai/gpt-luna-latest,openai,OpenAI: GPT Luna Latest,1050000,128000,0.1,0.5,0.2,text+image+file->text,True,True,True,True,False,openrouter-api,2026-12-29T12:39:53Z
+~openai/gpt-mini-latest,openai,OpenAI: GPT Mini Latest,400000,128000,0.75,4.5,1.6875,text+image+file->text,True,True,True,True,False,openrouter-api,2026-12-29T12:39:53Z
+~openai/gpt-sol-latest,openai,OpenAI: GPT Sol Latest,1050000,128000,2.0,10.0,4.0,text+image+file->text,True,True,True,True,False,openrouter-api,2026-12-29T12:39:53Z
+~openai/gpt-terra-latest,openai,OpenAI: GPT Terra Latest,1050000,128000,1.0,5.0,2.0,text+image+file->text,True,True,True,True,False,openrouter-api,2026-12-29T12:39:53Z
+openrouter/free,openrouter,Free Models Router,200000,,0.0,0.0,0.0,text+image->text,True,True,True,True,True,openrouter-api,2026-12-29T12:39:53Z
+particle-ai/particle-1,particle-ai,Particle AI: Particle-1,1048576,943718,0.07,0.5,0.1775,text+image->text,True,True,True,True,False,openrouter-api,2026-12-29T12:39:53Z
+particle-ai/particle-1:free,particle-ai,Particle AI: Particle-1 (free),1048576,943718,0.0,0.0,0.0,text+image->text,True,True,True,True,True,openrouter-api,2026-12-29T12:39:53Z
+perceptron/perceptron-mk1,perceptron,Perceptron: Perceptron Mk1,32768,8192,0.15,1.5,0.4875,text+image+video->text,False,True,True,True,False,openrouter-api,2026-12-29T12:39:53Z
+perceptron/perceptron-mk1.5,perceptron,Perceptron: Perceptron Mk1.5,36864,8192,0.15,1.5,0.4875,text+image+audio+video->text,True,True,True,True,False,openrouter-api,2026-12-29T12:39:53Z
+perplexity/sonar,perplexity,Perplexity: Sonar,127072,114364,1.0,1.0,1.0,text+image->text,False,True,False,True,False,openrouter-api,2026-12-29T12:39:53Z
+perplexity/sonar-deep-research,perplexity,Perplexity: Sonar Deep Research,128000,115200,2.0,8.0,3.5,text->text,False,False,True,True,False,openrouter-api,2026-12-29T12:39:53Z
+perplexity/sonar-pro,perplexity,Perplexity: Sonar Pro,200000,8000,3.0,15.0,6.0,text+image->text,False,True,False,False,False,openrouter-api,2026-12-29T12:39:53Z
+perplexity/sonar-pro-search,perplexity,Perplexity: Sonar Pro Search,200000,8000,3.0,15.0,6.0,text+image->text,False,True,True,True,False,openrouter-api,2026-12-29T12:39:53Z
+perplexity/sonar-reasoning-pro,perplexity,Perplexity: Sonar Reasoning Pro,128000,115200,2.0,8.0,3.5,text+image->text,False,True,True,True,False,openrouter-api,2026-12-29T12:39:53Z
+prime-intellect/intellect-4,prime-intellect,Prime Intellect: INTELLECT-4,1048576,131072,0.1,0.4,0.175,text->text,True,False,True,True,False,openrouter-api,2026-12-29T12:39:53Z
+prime-intellect/intellect-4:free,prime-intellect,Prime Intellect: INTELLECT-4 (free),1048576,131072,0.0,0.0,0.0,text->text,True,False,True,True,True,openrouter-api,2026-12-29T12:39:53Z
+prism-ml/ternary-bonsai-2-27b,prism-ml,PrismML: Ternary Bonsai 2 27B,262144,32768,0.075,0.5,0.18125,text+image->text,True,True,True,True,False,openrouter-api,2026-12-29T12:39:53Z
+prism-ml/ternary-bonsai-2-9b,prism-ml,PrismML: Ternary Bonsai 2 9B,262144,65536,0.08,0.13,0.0925,text+image->text,True,True,True,True,False,openrouter-api,2026-12-29T12:39:53Z
+qwen/qwen-2.5-72b-instruct,qwen,Qwen2.5 72B Instruct,32768,16384,0.36,0.4,0.37,text->text,True,False,False,True,False,openrouter-api,2026-12-29T12:39:53Z
+qwen/qwen-2.5-coder-32b-instruct,qwen,Qwen2.5 Coder 32B Instruct,32768,29491,0.66,1.0,0.745,text->text,False,False,False,True,False,openrouter-api,2026-12-29T12:39:53Z
+qwen/qwen-plus,qwen,Qwen: Qwen-Plus,1000000,32768,0.26,0.78,0.39,text->text,True,False,False,True,False,openrouter-api,2026-12-29T12:39:53Z
+qwen/qwen2.5-vl-72b-instruct,qwen,Qwen: Qwen2.5 VL 72B Instruct,128000,115200,0.8,1.0,0.85,text+image->text,False,True,False,True,False,openrouter-api,2026-12-29T12:39:53Z
+qwen/qwen3-14b,qwen,Qwen: Qwen3 14B,40960,16384,0.12,0.24,0.15,text->text,True,False,True,True,False,openrouter-api,2026-12-29T12:39:53Z
+qwen/qwen3-235b-a22b-2507,qwen,Qwen: Qwen3 235B A22B Instruct 2507,262144,16384,0.09,0.55,0.205,text->text,True,False,False,True,False,openrouter-api,2026-12-29T12:39:53Z
+qwen/qwen3-30b-a3b,qwen,Qwen: Qwen3 30B A3B,40960,16384,0.12,0.5,0.215,text->text,True,False,True,True,False,openrouter-api,2026-12-29T12:39:53Z
+qwen/qwen3-30b-a3b-instruct-2507,qwen,Qwen: Qwen3 30B A3B Instruct 2507,262144,235929,0.09,0.3,0.1425,text->text,True,False,False,True,False,openrouter-api,2026-12-29T12:39:53Z
+qwen/qwen3-30b-a3b-instruct-2507:tee,qwen,Qwen: Qwen3 30B A3B Instruct 2507 (TEE),262144,65536,0.1,0.32,0.155,text->text,True,False,False,True,False,openrouter-api,2026-12-29T12:39:53Z
+qwen/qwen3-32b,qwen,Qwen: Qwen3 32B,131072,16384,0.08,0.28,0.13,text->text,True,False,True,True,False,openrouter-api,2026-12-29T12:39:53Z
+qwen/qwen3-coder,qwen,Qwen: Qwen3 Coder 480B A35B,262144,65536,0.3,1.0,0.475,text->text,True,False,False,True,False,openrouter-api,2026-12-29T12:39:53Z
+qwen/qwen3-coder-30b-a3b-instruct,qwen,Qwen: Qwen3 Coder 30B A3B Instruct,262144,235929,0.07,0.28,0.1225,text->text,True,False,False,True,False,openrouter-api,2026-12-29T12:39:53Z
+qwen/qwen3-coder-flash,qwen,Qwen: Qwen3 Coder Flash,1000000,65536,0.195,0.975,0.39,text->text,True,False,False,True,False,openrouter-api,2026-12-29T12:39:53Z
+qwen/qwen3-coder-next,qwen,Qwen: Qwen3 Coder Next,262144,235929,0.12,0.8,0.29,text->text,True,False,False,True,False,openrouter-api,2026-12-29T12:39:53Z
+qwen/qwen3-coder-next:tee,qwen,Qwen: Qwen3 Coder Next (TEE),262144,65536,0.11,0.8,0.2825,text->text,True,False,False,True,False,openrouter-api,2026-12-29T12:39:53Z
+qwen/qwen3-next-80b-a3b-instruct,qwen,Qwen: Qwen3 Next 80B A3B Instruct,262144,16384,0.09,1.1,0.3425,text->text,True,False,False,True,False,openrouter-api,2026-12-29T12:39:53Z
+qwen/qwen3-vl-235b-a22b-instruct,qwen,Qwen: Qwen3 VL 235B A22B Instruct,262144,235929,0.21,1.9,0.6325,text+image->text,True,True,False,True,False,openrouter-api,2026-12-29T12:39:53Z
+qwen/qwen3-vl-30b-a3b-instruct,qwen,Qwen: Qwen3 VL 30B A3B Instruct,262144,16384,0.15,0.6,0.2625,text+image->text,True,True,False,True,False,openrouter-api,2026-12-29T12:39:53Z
+qwen/qwen3-vl-30b-a3b-instruct:tee,qwen,Qwen: Qwen3 VL 30B A3B Instruct (TEE),262144,16384,0.17,0.65,0.29,text+image->text,True,True,False,True,False,openrouter-api,2026-12-29T12:39:53Z
+qwen/qwen3-vl-8b-instruct,qwen,Qwen: Qwen3 VL 8B Instruct,262144,235929,0.25,0.75,0.375,text+image->text,True,True,False,True,False,openrouter-api,2026-12-29T12:39:53Z
+qwen/qwen3.5-122b-a10b,qwen,Qwen: Qwen3.5-122B-A10B,262144,65536,0.26,2.08,0.715,text+image+video->text,True,True,True,True,False,openrouter-api,2026-12-29T12:39:53Z
+qwen/qwen3.5-27b,qwen,Qwen: Qwen3.5-27B,262144,81920,0.26,2.6,0.845,text+image+video->text,True,True,True,True,False,openrouter-api,2026-12-29T12:39:53Z
+qwen/qwen3.5-27b:tee,qwen,Qwen: Qwen3.5-27B (TEE),262144,235929,0.225,1.88,0.63875,text+image+video->text,True,True,True,True,False,openrouter-api,2026-12-29T12:39:53Z
+qwen/qwen3.5-35b-a3b,qwen,Qwen: Qwen3.5-35B-A3B,262144,81920,0.14,1.0,0.355,text+image+video->text,True,True,True,True,False,openrouter-api,2026-12-29T12:39:53Z
+qwen/qwen3.5-397b-a17b,qwen,Qwen: Qwen3.5 397B A17B,262144,235929,0.5,3.6,1.275,text+image+video->text,True,True,True,True,False,openrouter-api,2026-12-29T12:39:53Z
+qwen/qwen3.5-9b,qwen,Qwen: Qwen3.5-9B,262144,40960,0.085,0.125,0.095,text+image+video->text,True,True,True,True,False,openrouter-api,2026-12-29T12:39:53Z
+qwen/qwen3.5-flash-02-23,qwen,Qwen: Qwen3.5-Flash,1000000,65536,0.065,0.26,0.11375,text+image+video->text,True,True,True,True,False,openrouter-api,2026-12-29T12:39:53Z
+qwen/qwen3.5-plus-02-15,qwen,Qwen: Qwen3.5 Plus 2026-02-15,1000000,65536,0.26,1.56,0.585,text+image+video->text,True,True,True,True,False,openrouter-api,2026-12-29T12:39:53Z
+qwen/qwen3.5-plus-20260420,qwen,Qwen: Qwen3.5 Plus 2026-04-20,1000000,65536,0.3,1.8,0.675,text+image+video->text,True,True,True,True,False,openrouter-api,2026-12-29T12:39:53Z
+qwen/qwen3.6-27b,qwen,Qwen: Qwen3.6 27B,262144,32768,0.45,3.2,1.1375,text+image+video->text,True,True,True,True,False,openrouter-api,2026-12-29T12:39:53Z
+qwen/qwen3.6-27b:tee,qwen,Qwen: Qwen3.6 27B (TEE),262144,65536,0.31,3.04,0.9925,text+image+video->text,True,True,True,True,False,openrouter-api,2026-12-29T12:39:53Z
+qwen/qwen3.6-35b-a3b,qwen,Qwen: Qwen3.6 35B A3B,262144,65536,0.12,0.9,0.315,text+image+video->text,True,True,True,True,False,openrouter-api,2026-12-29T12:39:53Z
+qwen/qwen3.6-flash,qwen,Qwen: Qwen3.6 Flash,1000000,65536,0.1875,1.125,0.421875,text+image+video->text,True,True,True,True,False,openrouter-api,2026-12-29T12:39:53Z
+qwen/qwen3.6-plus,qwen,Qwen: Qwen3.6 Plus,1000000,65536,0.325,1.95,0.73125,text+image+video->text,True,True,True,True,False,openrouter-api,2026-12-29T12:39:53Z
+qwen/qwen3.7-flash,qwen,Qwen: Qwen3.7 Flash,1000000,131072,0.03,0.13,0.055,text+image+video->text,True,True,True,True,False,openrouter-api,2026-12-29T12:39:53Z
+qwen/qwen3.7-max,qwen,Qwen: Qwen3.7 Max,1000000,131072,1.475,4.425,2.2125,text->text,True,False,True,True,False,openrouter-api,2026-12-29T12:39:53Z
+qwen/qwen3.7-plus,qwen,Qwen: Qwen3.7 Plus,1000000,131072,0.32,1.28,0.56,text+image->text,True,True,True,True,False,openrouter-api,2026-12-29T12:39:53Z
+qwen/qwen3.7-plus:batch,qwen,Qwen: Qwen3.7 Plus (batch),262144,131072,0.23,0.92,0.4025,text+image->text,True,True,True,True,False,openrouter-api,2026-12-29T12:39:53Z
+qwen/qwen3.8-2.4t-a95b,qwen,Qwen: Qwen3.8 2.4T A95B,1000000,900000,2.0,6.0,3.0,text->text,True,False,True,True,False,openrouter-api,2026-12-29T12:39:53Z
+qwen/qwen3.8-27b,qwen,Qwen: Qwen3.8 27B,1024000,235929,0.06,1.96,0.535,text+image+video->text,True,True,True,True,False,openrouter-api,2026-12-29T12:39:53Z
+qwen/qwen3.8-27b:batch,qwen,Qwen: Qwen3.8 27B (batch),262144,235929,0.16,2.0,0.62,text+image+video->text,True,True,True,True,False,openrouter-api,2026-12-29T12:39:53Z
+qwen/qwen3.8-27b:tee,qwen,Qwen: Qwen3.8 27B (TEE),262144,235929,0.04,1.25,0.3425,text+image+video->text,True,True,True,True,False,openrouter-api,2026-12-29T12:39:53Z
+qwen/qwen3.8-flash,qwen,Qwen: Qwen3.8 Flash,1000000,131072,0.15,0.47,0.23,text+image+video->text,True,True,True,True,False,openrouter-api,2026-12-29T12:39:53Z
+qwen/qwen3.8-max-0902,qwen,Qwen: Qwen3.8 Max (0902),1000000,131072,2.0,6.0,3.0,text+image+video->text,True,True,True,True,False,openrouter-api,2026-12-29T12:39:53Z
+qwen/qwen3.8-max-0902:batch,qwen,Qwen: Qwen3.8 Max (0902) (batch),262144,131072,1.15,3.45,1.725,text+image+video->text,True,True,True,True,False,openrouter-api,2026-12-29T12:39:53Z
+qwen/qwen3.8-max-prime,qwen,Qwen: Qwen3.8 Max Prime,1000000,131072,4.0,12.0,6.0,text+image+video->text,True,True,True,True,False,openrouter-api,2026-12-29T12:39:53Z
+qwen/qwen3.8-omni-flash,qwen,Qwen: Qwen3.8 Omni Flash,1000000,131072,0.15,0.47,0.23,text+image+audio+video->text,True,True,True,True,False,openrouter-api,2026-12-29T12:39:53Z
+qwen/qwen4-35b-a3b,qwen,Qwen: Qwen4 35B A3B,1048576,65536,0.02,0.15,0.0525,text+image+video->text,True,True,True,True,False,openrouter-api,2026-12-29T12:39:53Z
+qwen/qwen4-35b-a3b:batch,qwen,Qwen: Qwen4 35B A3B (batch),1048576,131072,0.03,0.18,0.0675,text+image+video->text,True,True,True,True,False,openrouter-api,2026-12-29T12:39:53Z
+qwen/qwen4-35b-a3b:tee,qwen,Qwen: Qwen4 35B A3B (TEE),1048576,235929,0.029,0.175,0.0655,text+image+video->text,True,True,True,True,False,openrouter-api,2026-12-29T12:39:53Z
+qwen/qwen4-max,qwen,Qwen: Qwen4 Max,1000000,131072,1.425,4.275,2.1375,text+image+video->text,True,True,True,True,False,openrouter-api,2026-12-29T12:39:53Z
+radixark/daisyrose-27b,radixark,RadixArk: DaisyRose 27B,262144,235929,0.2,2.5,0.775,text+image->text,True,True,True,True,False,openrouter-api,2026-12-29T12:39:53Z
+recursive/flint-v1.1:free,recursive,Recursive: Flint 1.1 (free),262144,235929,0.0,0.0,0.0,text->text,True,False,True,True,True,openrouter-api,2026-12-29T12:39:53Z
+~recursive/flint-latest:free,recursive,Recursive: Flint Latest (free),262144,235929,0.0,0.0,0.0,text->text,True,False,True,True,True,openrouter-api,2026-12-29T12:39:53Z
+reflection/beam-1.0-501b-a23b,reflection,Reflection: Beam 1.0 501B A23B,1048576,131072,0.125,0.4,0.19375,text->text,True,False,True,True,False,openrouter-api,2026-12-29T12:39:53Z
+rekaai/reka-edge,rekaai,Reka Edge,16384,14745,0.1,0.1,0.1,text+image+video->text,True,True,False,True,False,openrouter-api,2026-12-29T12:39:53Z
+rekaai/reka-flash-3,rekaai,Reka Flash 3,65536,58982,0.1,0.2,0.125,text->text,False,False,True,True,False,openrouter-api,2026-12-29T12:39:53Z
+relace/relace-apply-3,relace,Relace: Relace Apply 3,256000,128000,0.85,1.25,0.95,text->text,False,False,False,False,False,openrouter-api,2026-12-29T12:39:53Z
+relace/relace-search,relace,Relace: Relace Search,256000,128000,1.0,3.0,1.5,text->text,True,False,False,True,False,openrouter-api,2026-12-29T12:39:53Z
+ricursiveai/ripple-65b-preview,ricursiveai,Ricursive: Ripple 65B Preview,131072,117964,0.2,0.6,0.3,text->text,False,False,True,True,False,openrouter-api,2026-12-29T12:39:53Z
+sakana/fugu-max,sakana,Sakana: Fugu Max,1000000,128000,2.0,6.0,3.0,text+image+file->text,True,True,True,True,False,openrouter-api,2026-12-29T12:39:53Z
+sakana/fugu-ultra,sakana,Sakana: Fugu Ultra,1000000,128000,5.0,30.0,11.25,text+image->text,True,True,True,True,False,openrouter-api,2026-12-29T12:39:53Z
+sakana/fugu-ultra-v2,sakana,Sakana: Fugu Ultra v2,1000000,128000,5.0,30.0,11.25,text+image+file->text,True,True,True,True,False,openrouter-api,2026-12-29T12:39:53Z
+sakana/sakana-namazu,sakana,Sakana: Sakana Namazu,262144,65536,1.9,6.0,2.925,text+image+file->text,True,True,True,True,False,openrouter-api,2026-12-29T12:39:53Z
+sao10k/l3-lunaris-8b,sao10k,Sao10K: Llama 3 8B Lunaris,8192,7372,0.04,0.05,0.0425,text->text,False,False,False,True,False,openrouter-api,2026-12-29T12:39:53Z
+scaledown/extract,scaledown,ScaleDown: Extract,1000000,900000,0.04,0.0,0.03,text+image+file->text,False,True,False,False,False,openrouter-api,2026-12-29T12:39:53Z
+scaledown/summarize,scaledown,ScaleDown: Summarize,1000000,4000,0.04,0.0,0.03,text+image+file->text,False,True,False,False,False,openrouter-api,2026-12-29T12:39:53Z
+scaledown/toolcall-fast,scaledown,ScaleDown: Toolcall Fast,100000,90000,0.04,0.0,0.03,text->text,True,False,False,False,False,openrouter-api,2026-12-29T12:39:53Z
+scaledown/toolcall:free,scaledown,ScaleDown: Toolcall (free),1000000,900000,0.0,0.0,0.0,text->text,True,False,False,False,True,openrouter-api,2026-12-29T12:39:53Z
+stepfun/step-3.7-flash,stepfun,StepFun: Step 3.7 Flash,256000,230400,0.2,1.15,0.4375,text+image+video->text,True,True,True,True,False,openrouter-api,2026-12-29T12:39:53Z
+stepfun/step-5,stepfun,StepFun: Step 5,1048576,943718,1.0,2.7,1.425,text+image+video->text,True,True,True,True,False,openrouter-api,2026-12-29T12:39:53Z
+subquadratic/subq-savant-1.5,subquadratic,Subquadratic: SubQ Savant 1.5,4194304,32768,0.05,0.25,0.1,text+image+file->text,True,True,True,True,False,openrouter-api,2026-12-29T12:39:53Z
+tencent/hy-mt2-1.8b,tencent,Tencent: Hy-MT2-1.8B,8192,4096,0.044,0.177,0.07725,text->text,False,False,False,False,False,openrouter-api,2026-12-29T12:39:53Z
+tencent/hy-mt2-30b-a3b,tencent,Tencent: Hy-MT2-30B-A3B,8192,4096,0.074,0.295,0.12925,text->text,False,False,False,True,False,openrouter-api,2026-12-29T12:39:53Z
+tencent/hy-mt2-7b,tencent,Tencent: Hy-MT2-7B,8192,4096,0.074,0.295,0.12925,text->text,False,False,False,True,False,openrouter-api,2026-12-29T12:39:53Z
+tencent/hy4,tencent,Tencent: Hy4,1048576,65536,0.417,1.2505,0.625375,text+image->text,True,True,True,True,False,openrouter-api,2026-12-29T12:39:53Z
+tencent/hy4-flash,tencent,Tencent: Hy4 flash,1048576,471859,0.035,0.1405,0.061375,text+image->text,True,True,True,True,False,openrouter-api,2026-12-29T12:39:53Z
+tencent/hy4.1-flash,tencent,Tencent: Hy4.1 flash,1048576,65536,0.035,0.1405,0.061375,text+image->text,True,True,True,True,False,openrouter-api,2026-12-29T12:39:53Z
+tencent/hy4.1-flash:tee,tencent,Tencent: Hy4.1 flash (TEE),1048576,65536,0.6,2.4,1.05,text+image->text,True,True,True,True,False,openrouter-api,2026-12-29T12:39:53Z
+thedrummer/cydonia-24b-v4.1,thedrummer,TheDrummer: Cydonia 24B V4.1,131072,117964,0.3,0.5,0.35,text->text,False,False,False,True,False,openrouter-api,2026-12-29T12:39:53Z
+thedrummer/skyfall-36b-v2,thedrummer,TheDrummer: Skyfall 36B V2,32768,29491,0.55,0.8,0.6125,text->text,False,False,False,True,False,openrouter-api,2026-12-29T12:39:53Z
+thedrummer/unslopnemo-12b,thedrummer,TheDrummer: UnslopNemo 12B,1024000,819200,0.4,0.4,0.4,text->text,False,False,False,True,False,openrouter-api,2026-12-29T12:39:53Z
+thinkingmachines/inkling,thinkingmachines,Thinking Machines: Inkling,1048576,262144,1.2,5.0,2.15,text+image+audio->text,True,True,True,False,False,openrouter-api,2026-12-29T12:39:53Z
+thinkingmachines/inkling-2-mini,thinkingmachines,Thinking Machines: Inkling 2 Mini,1048576,65536,0.02475,0.099,0.043313,text+image->text,True,True,True,True,False,openrouter-api,2026-12-29T12:39:53Z
+thinkingmachines/inkling-2-mini:tee,thinkingmachines,Thinking Machines: Inkling 2 Mini (TEE),262144,65536,0.06,0.24,0.105,text+image->text,True,True,True,True,False,openrouter-api,2026-12-29T12:39:53Z
+thinkingmachines/inkling-2-small,thinkingmachines,Thinking Machines: Inkling 2 Small,1048576,40960,0.19,1.5,0.5175,text+image->text,True,True,True,True,False,openrouter-api,2026-12-29T12:39:53Z
+thinkingmachines/inkling-2-small:tee,thinkingmachines,Thinking Machines: Inkling 2 Small (TEE),524288,471859,0.3,1.0,0.475,text+image->text,True,True,True,True,False,openrouter-api,2026-12-29T12:39:53Z
+thinkingmachines/inkling-small:batch,thinkingmachines,Thinking Machines: Inkling Small (batch),524288,262144,0.36,0.96,0.51,text+image+audio->text,True,True,True,False,False,openrouter-api,2026-12-29T12:39:53Z
+tngtech/deepseek-r1t2-chimera,tngtech,TNG: DeepSeek R1T2 Chimera,131072,32768,1.0,2.625,1.40625,text->text,False,False,True,True,False,openrouter-api,2026-12-29T12:39:53Z
+upstage/solar-mini-4-5,upstage,Upstage: Solar Mini 4.5,524288,131072,0.03,0.12,0.0525,text->text,True,False,True,True,False,openrouter-api,2026-12-29T12:39:53Z
+upstage/solar-pro-4-contributor,upstage,Upstage: Solar Pro 4 Contributor,524288,131072,0.09,0.36,0.1575,text->text,True,False,True,True,False,openrouter-api,2026-12-29T12:39:53Z
+upstage/solar-pro4,upstage,Upstage: Solar Pro 4,524288,131072,0.15,0.6,0.2625,text->text,True,False,True,True,False,openrouter-api,2026-12-29T12:39:53Z
+writer/palmyra-x5,writer,Writer: Palmyra X5,1040000,8192,0.6,6.0,1.95,text->text,False,False,False,False,False,openrouter-api,2026-12-29T12:39:53Z
+x-ai/grok-4.20,x-ai,SpaceXSI: Grok 4.20,2000000,1800000,1.25,2.5,1.5625,text+image+file->text,True,True,True,True,False,openrouter-api,2026-12-29T12:39:53Z
+x-ai/grok-4.20-multi-agent,x-ai,SpaceXSI: Grok 4.20 Multi-Agent,2000000,1800000,1.25,2.5,1.5625,text+image+file->text,False,True,True,True,False,openrouter-api,2026-12-29T12:39:53Z
+x-ai/grok-4.3,x-ai,SpaceXSI: Grok 4.3,1000000,900000,1.25,2.5,1.5625,text+image+file->text,True,True,True,True,False,openrouter-api,2026-12-29T12:39:53Z
+x-ai/grok-4.3:batch,x-ai,SpaceXSI: Grok 4.3 (batch),1000000,900000,1.0,2.0,1.25,text+image+file->text,True,True,True,True,False,openrouter-api,2026-12-29T12:39:53Z
+x-ai/grok-4.5,x-ai,SpaceXSI: Grok 4.5,500000,450000,2.0,6.0,3.0,text+image+file->text,True,True,True,True,False,openrouter-api,2026-12-29T12:39:53Z
+x-ai/grok-4.6,x-ai,SpaceXSI: Grok 4.6,500000,450000,2.0,6.0,3.0,text+image+file->text,True,True,True,True,False,openrouter-api,2026-12-29T12:39:53Z
+x-ai/grok-4.6:batch,x-ai,SpaceXSI: Grok 4.6 (batch),500000,450000,1.6,4.8,2.4,text+image+file->text,True,True,True,True,False,openrouter-api,2026-12-29T12:39:53Z
+x-ai/grok-4.7,x-ai,SpaceXSI: Grok 4.7,500000,450000,2.0,6.0,3.0,text+image+file->text,True,True,True,True,False,openrouter-api,2026-12-29T12:39:53Z
+x-ai/grok-4.7:batch,x-ai,SpaceXSI: Grok 4.7 (batch),500000,450000,1.6,4.8,2.4,text+image+file->text,True,True,True,True,False,openrouter-api,2026-12-29T12:39:53Z
+~x-ai/grok-latest,x-ai,xAI: Grok Latest,500000,450000,2.0,6.0,3.0,text+image+file->text,True,True,True,True,False,openrouter-api,2026-12-29T12:39:53Z
+xiaomi/mimo-v2.6-flash,xiaomi,Xiaomi: MiMo-V2.6-Flash,1048576,131072,0.14,0.28,0.175,text+image+audio+video->text,True,True,True,True,False,openrouter-api,2026-12-29T12:39:53Z
+xiaomi/mimo-v2.6-flash-mopd,xiaomi,Xiaomi: MiMo-V2.6-Flash-MOPD,1048576,32768,0.5,1.0,0.625,text+image+audio+video->text,True,True,True,True,False,openrouter-api,2026-12-29T12:39:53Z
+xiaomi/mimo-v2.6-pro,xiaomi,Xiaomi: MiMo-V2.6-Pro,1048576,131072,0.435,0.87,0.54375,text+image+audio+video->text,True,True,True,True,False,openrouter-api,2026-12-29T12:39:53Z
+xiaomi/mimo-v2.6-pro-ultraspeed,xiaomi,Xiaomi: MiMo-V2.6-Pro-UltraSpeed,1048576,131072,4.35,8.7,5.4375,text+image+audio+video->text,True,True,True,True,False,openrouter-api,2026-12-29T12:39:53Z
+z-ai/glm-4.5-air,z-ai,Z.ai: GLM 4.5 Air,131072,98304,0.2,1.1,0.425,text->text,True,False,True,False,False,openrouter-api,2026-12-29T12:39:53Z
+z-ai/glm-4.6,z-ai,Z.ai: GLM 4.6,202752,131072,0.5,2.0,0.875,text->text,True,False,True,True,False,openrouter-api,2026-12-29T12:39:53Z
+z-ai/glm-4.6v,z-ai,Z.ai: GLM 4.6V,131072,32768,0.3,0.9,0.45,text+image+video->text,True,True,True,False,False,openrouter-api,2026-12-29T12:39:53Z
+z-ai/glm-4.7,z-ai,Z.ai: GLM 4.7,202752,131072,0.4,1.75,0.7375,text->text,True,False,True,True,False,openrouter-api,2026-12-29T12:39:53Z
+z-ai/glm-4.7-flash,z-ai,Z.ai: GLM 4.7 Flash,131072,117964,0.0605,0.4,0.145375,text->text,True,False,True,True,False,openrouter-api,2026-12-29T12:39:53Z
+z-ai/glm-5,z-ai,Z.ai: GLM 5,204800,128000,0.6,1.92,0.93,text->text,True,False,True,True,False,openrouter-api,2026-12-29T12:39:53Z
+z-ai/glm-5.1,z-ai,Z.ai: GLM 5.1,204800,65535,1.95,6.2,3.0125,text->text,True,False,True,True,False,openrouter-api,2026-12-29T12:39:53Z
+z-ai/glm-5.1:tee,z-ai,Z.ai: GLM 5.1 (TEE),202752,65535,1.95,6.2,3.0125,text->text,True,False,True,True,False,openrouter-api,2026-12-29T12:39:53Z
+z-ai/glm-5.2,z-ai,Z.ai: GLM 5.2,1048576,943718,0.62,2.42,1.07,text->text,True,False,True,True,False,openrouter-api,2026-12-29T12:39:53Z
+z-ai/glm-5.3,z-ai,Z.ai: GLM 5.3,1048576,943718,0.45,2.0,0.8375,text->text,True,False,True,True,False,openrouter-api,2026-12-29T12:39:53Z
+z-ai/glm-5.3-flash,z-ai,Z.ai: GLM 5.3 Flash,1048576,943718,0.075,0.25,0.11875,text+image+video->text,True,True,True,True,False,openrouter-api,2026-12-29T12:39:53Z
+z-ai/glm-5.3-flash:batch,z-ai,Z.ai: GLM 5.3 Flash (batch),1048576,943717,0.023,0.068,0.03425,text+image+video->text,True,True,True,True,False,openrouter-api,2026-12-29T12:39:53Z
+z-ai/glm-5.3-flash:tee,z-ai,Z.ai: GLM 5.3 Flash (TEE),1048576,943718,0.08,0.5,0.185,text+image+video->text,True,True,True,True,False,openrouter-api,2026-12-29T12:39:53Z
+z-ai/glm-5.3-flashx,z-ai,Z.ai: GLM 5.3 FlashX,1048576,131072,0.37,1.25,0.59,text+image+video->text,True,True,True,True,False,openrouter-api,2026-12-29T12:39:53Z
+z-ai/glm-5.3-flashx-legal,z-ai,Z.ai: GLM 5.3 FlashX Legal,1048576,131072,0.37,1.25,0.59,text+image+video->text,True,True,True,True,False,openrouter-api,2026-12-29T12:39:53Z
+z-ai/glm-5.3-prime,z-ai,Z.ai: GLM 5.3 Prime,1000000,131072,1.68,5.28,2.58,text->text,True,False,True,True,False,openrouter-api,2026-12-29T12:39:53Z
+z-ai/glm-5.3:batch,z-ai,Z.ai: GLM 5.3 (batch),1048576,943717,0.28,1.249,0.52225,text->text,True,False,True,True,False,openrouter-api,2026-12-29T12:39:53Z
+z-ai/glm-5.3:free,z-ai,Z.ai: GLM 5.3 (free),1048576,943718,0.0,0.0,0.0,text->text,True,False,True,True,True,openrouter-api,2026-12-29T12:39:53Z
+z-ai/glm-5.3:tee,z-ai,Z.ai: GLM 5.3 (TEE),1048576,943718,1.8,5.75,2.7875,text->text,True,False,True,True,False,openrouter-api,2026-12-29T12:39:53Z
+z-ai/glm-5.4,z-ai,Z.ai: GLM 5.4,1048576,943718,1.4,4.4,2.15,text+image+video->text,True,True,True,True,False,openrouter-api,2026-12-29T12:39:53Z
+z-ai/glm-5v-turbo,z-ai,Z.ai: GLM 5V Turbo,202752,131072,1.2,4.0,1.9,text+image+video->text,True,True,True,True,False,openrouter-api,2026-12-29T12:39:53Z
+~z-ai/glm-flash-latest,z-ai,Z.ai: GLM Flash Latest,1048576,943718,0.075,0.25,0.11875,text+image+video->text,True,True,True,True,False,openrouter-api,2026-12-29T12:39:53Z
+~z-ai/glm-flash-latest:tee,z-ai,Z.ai: GLM Flash Latest (TEE),1048576,943718,0.08,0.5,0.185,text+image+video->text,True,True,True,True,False,openrouter-api,2026-12-29T12:39:53Z
+~z-ai/glm-latest,z-ai,Z.ai: GLM Latest,1048576,943718,1.4,4.4,2.15,text+image+video->text,True,True,True,True,False,openrouter-api,2026-12-29T12:39:53Z
+~z-ai/glm-latest:free,z-ai,Z.ai: GLM Latest (free),1048576,943718,0.0,0.0,0.0,text->text,True,False,True,True,True,openrouter-api,2026-12-29T12:39:53Z
+~z-ai/glm-latest:tee,z-ai,Z.ai: GLM Latest (TEE),1048576,943718,1.8,5.75,2.7875,text->text,True,False,True,True,False,openrouter-api,2026-12-29T12:39:53Z
