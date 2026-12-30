@@ -1,6 +1,6 @@
 # rateloom Model Catalog
 
-> **Snapshot updated:** `2026-12-29T12:39:53Z`  
+> **Snapshot updated:** `2026-12-30T11:56:30Z`  
 > **Data source:** `openrouter-api`  
 > **Models tracked:** 482 across 57 providers  
 
@@ -43,8 +43,6 @@ Prices are normalized to **USD per 1,000,000 tokens**. Blended price assumes a 3
 | Model ID | Provider | Context | Input $/1M | Output $/1M | Capabilities |
 | --- | --- | ---: | ---: | ---: | --- |
 | `meta-llama/llama-3.1-8b-instruct` | `meta-llama` | 131.1K | $0.02 | $0.04 | Tools, JSON |
-| `deepseek/deepseek-v4.1-flash-1214` | `deepseek` | 1M | $0.015 | $0.06 | Tools, Vision, Reasoning, JSON |
-| `~deepseek/deepseek-flash-latest` | `deepseek` | 1M | $0.015 | $0.06 | Tools, Vision, Reasoning, JSON |
 | `mistralai/mistral-nemo` | `mistralai` | 131.1K | $0.029 | $0.03 | Tools, JSON |
 | `scaledown/extract` | `scaledown` | 1M | $0.04 | Free | Vision |
 | `scaledown/summarize` | `scaledown` | 1M | $0.04 | Free | Vision |
@@ -54,7 +52,6 @@ Prices are normalized to **USD per 1,000,000 tokens**. Blended price assumes a 3
 | `sao10k/l3-lunaris-8b` | `sao10k` | 8.2K | $0.04 | $0.05 | JSON |
 | `thinkingmachines/inkling-2-mini` | `thinkingmachines` | 1M | $0.0248 | $0.099 | Tools, Vision, Reasoning, JSON |
 | `openai/gpt-oss-20b:batch` | `openai` | 131.1K | $0.024 | $0.112 | Tools, Reasoning, JSON |
-| `qwen/qwen4-35b-a3b` | `qwen` | 1M | $0.02 | $0.15 | Tools, Vision, Reasoning, JSON |
 | `upstage/solar-mini-4-5` | `upstage` | 524.3K | $0.03 | $0.12 | Tools, Reasoning, JSON |
 | `google/gemma-4-26b-a4b-it:tee` | `google` | 262.1K | $0.032 | $0.117 | Tools, Vision, Reasoning, JSON |
 | `qwen/qwen3.7-flash` | `qwen` | 1M | $0.03 | $0.13 | Tools, Vision, Reasoning, JSON |
@@ -63,30 +60,31 @@ Prices are normalized to **USD per 1,000,000 tokens**. Blended price assumes a 3
 | `mistralai/mistral-small-24b-instruct-2501` | `mistralai` | 32.8K | $0.05 | $0.08 | JSON |
 | `inference-net/schematron-v2-turbo` | `inference-net` | 128K | $0.03 | $0.15 | JSON |
 | `amazon/nova-micro-v1` | `amazon` | 128K | $0.035 | $0.14 | Tools |
-| `tencent/hy4-flash` | `tencent` | 1M | $0.035 | $0.1405 | Tools, Vision, Reasoning, JSON |
 | `tencent/hy4.1-flash` | `tencent` | 1M | $0.035 | $0.1405 | Tools, Vision, Reasoning, JSON |
 | `mistralai/mistral-5-nano` | `mistralai` | 1M | $0.042 | $0.12 | Tools, Vision, Reasoning, JSON |
-| `deepseek/deepseek-v4.1-flash-1214:batch` | `deepseek` | 1M | $0.038 | $0.135 | Tools, Vision, Reasoning, JSON |
 | `google/gemma-3-4b-it` | `google` | 131.1K | $0.05 | $0.1 | Vision, JSON |
 | `deepseek/deepseek-v4.1-flash-1017:batch` | `deepseek` | 1M | $0.035 | $0.149 | Tools, Vision, Reasoning, JSON |
 | `qwen/qwen4-35b-a3b:tee` | `qwen` | 1M | $0.029 | $0.175 | Tools, Vision, Reasoning, JSON |
 | `cohere/command-r7b-12-2024` | `cohere` | 128K | $0.0375 | $0.15 | Tools, JSON |
 | `qwen/qwen4-35b-a3b:batch` | `qwen` | 1M | $0.03 | $0.18 | Tools, Vision, Reasoning, JSON |
+| `google/gemma-4-31b-it` | `google` | 262.1K | $0.061 | $0.103 | Tools, Vision, Reasoning, JSON |
 | `deepseek/deepseek-v4-flash-0731:batch` | `deepseek` | 1M | $0.048 | $0.144 | Tools, Reasoning, JSON |
+| `deepseek/deepseek-v4.1-flash-1214:batch` | `deepseek` | 1M | $0.05 | $0.15 | Tools, Vision, Reasoning, JSON |
 | `deepseek/deepseek-v4.1-flash:batch` | `deepseek` | 1M | $0.05 | $0.15 | Tools, Vision, Reasoning, JSON |
 | `mistralai/ministral-8b-2512:batch` | `mistralai` | 262.1K | $0.075 | $0.075 | Tools, Vision, JSON |
 | `google/gemma-3-12b-it` | `google` | 131.1K | $0.05 | $0.15 | Tools, Vision, JSON |
 | `tencent/hy-mt2-1.8b` | `tencent` | 8.2K | $0.044 | $0.177 | - |
 | `nvidia/nemotron-3.5-lightning` | `nvidia` | 262.1K | $0.05 | $0.16 | Tools, Reasoning, JSON |
 | `ibm-granite/granite-4.2-8b` | `ibm-granite` | 131.1K | $0.06 | $0.15 | Tools, Reasoning, JSON |
+| `tencent/hy4-flash` | `tencent` | 1M | $0.05 | $0.2 | Tools, Vision, Reasoning, JSON |
 | `microsoft/phi-4` | `microsoft` | 16.4K | $0.07 | $0.14 | JSON |
 | `gryphe/mythomax-l2-13b` | `gryphe` | 4.1K | $0.08 | $0.11 | JSON |
+| `google/gemma-4-26b-a4b-it` | `google` | 262.1K | $0.0455 | $0.221 | Tools, Vision, Reasoning, JSON |
 | `deepseek/deepseek-v4-flash-0731` | `deepseek` | 1M | $0.06 | $0.18 | Tools, Reasoning, JSON |
 | `~deepseek/deepseek-v4-flash-latest` | `deepseek` | 1M | $0.06 | $0.18 | Tools, Reasoning, JSON |
 | `prism-ml/ternary-bonsai-2-9b` | `prism-ml` | 262.1K | $0.08 | $0.13 | Tools, Vision, Reasoning, JSON |
 | `qwen/qwen3.5-9b` | `qwen` | 262.1K | $0.085 | $0.125 | Tools, Vision, Reasoning, JSON |
 | `inference-net/schematron-v2-small` | `inference-net` | 128K | $0.05 | $0.23 | JSON |
-| `google/gemma-4-31b-it` | `google` | 262.1K | $0.083 | $0.139 | Tools, Vision, Reasoning, JSON |
 | `deepseek/deepseek-v4.1-flash` | `deepseek` | 1M | $0.05 | $0.24 | Tools, Vision, Reasoning, JSON |
 | `subquadratic/subq-savant-1.5` | `subquadratic` | 4.2M | $0.05 | $0.25 | Tools, Vision, Reasoning, JSON |
 | `openai/gpt-6-luna-pro:batch` | `openai` | 1.1M | $0.05 | $0.25 | Tools, Vision, Reasoning, JSON |
@@ -100,7 +98,6 @@ Prices are normalized to **USD per 1,000,000 tokens**. Blended price assumes a 3
 | `mistralai/mistral-small-3.2-24b-instruct` | `mistralai` | 131.1K | $0.075 | $0.2 | Tools, Vision, JSON |
 | `liquid/lfm-3-1.7b` | `liquid` | 262.1K | $0.08 | $0.2 | Tools, Reasoning, JSON |
 | `deepseek/deepseek-v4-flash` | `deepseek` | 1M | $0.09 | $0.18 | Tools, Reasoning, JSON |
-| `google/gemma-4-26b-a4b-it` | `google` | 262.1K | $0.075 | $0.225 | Tools, Vision, Reasoning, JSON |
 | `qwen/qwen3.5-flash-02-23` | `qwen` | 1M | $0.065 | $0.26 | Tools, Vision, Reasoning, JSON |
 | `z-ai/glm-5.3-flash` | `z-ai` | 1M | $0.075 | $0.25 | Tools, Vision, Reasoning, JSON |
 | `~z-ai/glm-flash-latest` | `z-ai` | 1M | $0.075 | $0.25 | Tools, Vision, Reasoning, JSON |
@@ -114,6 +111,7 @@ Prices are normalized to **USD per 1,000,000 tokens**. Blended price assumes a 3
 | `qwen/qwen3-32b` | `qwen` | 131.1K | $0.08 | $0.28 | Tools, Reasoning, JSON |
 | `mistralai/mistral-small-2603:batch` | `mistralai` | 262.1K | $0.075 | $0.3 | Tools, Vision, Reasoning, JSON |
 | `openai/gpt-4o-mini:batch` | `openai` | 128K | $0.075 | $0.3 | Tools, Vision, JSON |
+| `qwen/qwen4-35b-a3b` | `qwen` | 1M | $0.06 | $0.36 | Tools, Vision, Reasoning, JSON |
 | `openai/gpt-5-nano` | `openai` | 400K | $0.05 | $0.4 | Tools, Vision, Reasoning, JSON |
 | `meta/muse-ember-1.1` | `meta` | 1M | $0.07 | $0.35 | Tools, Vision, Reasoning, JSON |
 | `qwen/qwen3-30b-a3b-instruct-2507` | `qwen` | 262.1K | $0.09 | $0.3 | Tools, JSON |
@@ -160,7 +158,9 @@ Prices are normalized to **USD per 1,000,000 tokens**. Blended price assumes a 3
 | `qwen/qwen3.8-flash` | `qwen` | 1M | $0.15 | $0.47 | Tools, Vision, Reasoning, JSON |
 | `qwen/qwen3.8-omni-flash` | `qwen` | 1M | $0.15 | $0.47 | Tools, Vision, Reasoning, JSON |
 | `openai/gpt-5.4-nano:batch` | `openai` | 400K | $0.1 | $0.625 | Tools, Vision, Reasoning, JSON |
+| `deepseek/deepseek-v4.1-flash-1214` | `deepseek` | 1M | $0.15 | $0.6 | Tools, Vision, Reasoning, JSON |
 | `minimax/minimax-m3.1-flash` | `minimax` | 1M | $0.15 | $0.6 | Tools, Vision, Reasoning, JSON |
+| `~deepseek/deepseek-flash-latest` | `deepseek` | 1M | $0.15 | $0.6 | Tools, Vision, Reasoning, JSON |
 | `upstage/solar-pro4` | `upstage` | 524.3K | $0.15 | $0.6 | Tools, Reasoning, JSON |
 | `mistralai/mistral-small-2603` | `mistralai` | 262.1K | $0.15 | $0.6 | Tools, Vision, Reasoning, JSON |
 | `qwen/qwen3-vl-30b-a3b-instruct` | `qwen` | 262.1K | $0.15 | $0.6 | Tools, Vision, JSON |
@@ -201,6 +201,7 @@ Prices are normalized to **USD per 1,000,000 tokens**. Blended price assumes a 3
 | `~deepseek/deepseek-flash-latest:tee` | `deepseek` | 1M | $0.21 | $1.10 | Tools, Vision, Reasoning, JSON |
 | `stepfun/step-3.7-flash` | `stepfun` | 256K | $0.2 | $1.15 | Tools, Vision, Reasoning, JSON |
 | `deepseek/deepseek-chat-v3-0324` | `deepseek` | 163.8K | $0.25 | $1.00 | Tools, JSON |
+| `z-ai/glm-5.3` | `z-ai` | 1M | $0.0774 | $1.55 | Tools, Reasoning, JSON |
 | `openai/gpt-5.6-luna` | `openai` | 1.1M | $0.2 | $1.20 | Tools, Vision, Reasoning, JSON |
 | `openai/gpt-5.6-luna-pro` | `openai` | 1.1M | $0.2 | $1.20 | Tools, Vision, Reasoning, JSON |
 | `inclusionai/ling-3.2-flash` | `inclusionai` | 262.1K | $0.3 | $0.9 | Tools, Vision, Reasoning, JSON |
@@ -253,10 +254,10 @@ Prices are normalized to **USD per 1,000,000 tokens**. Blended price assumes a 3
 | `openai/gpt-5.1-codex-mini` | `openai` | 400K | $0.25 | $2.00 | Tools, Vision, Reasoning, JSON |
 | `bytedance-seed/seed-2.0-lite` | `bytedance-seed` | 262.1K | $0.25 | $2.00 | Tools, Vision, Reasoning, JSON |
 | `openai/gpt-4.1-mini` | `openai` | 1M | $0.4 | $1.60 | Tools, Vision, JSON |
-| `amazon/ergo-1.0:batch` | `amazon` | 1M | $0.5 | $1.34 | Tools, Reasoning, JSON |
 | `qwen/qwen3.5-122b-a10b` | `qwen` | 262.1K | $0.26 | $2.08 | Tools, Vision, Reasoning, JSON |
 | `meta-llama/llama-3.1-70b-instruct` | `meta-llama` | 131.1K | $0.72 | $0.72 | Tools |
 | `qwen/qwen3.6-plus` | `qwen` | 1M | $0.325 | $1.95 | Tools, Vision, Reasoning, JSON |
+| `amazon/ergo-1.0:batch` | `amazon` | 1M | $0.496 | $1.45 | Tools, Reasoning, JSON |
 | `z-ai/glm-4.7` | `z-ai` | 202.8K | $0.4 | $1.75 | Tools, Reasoning, JSON |
 | `qwen/qwen-2.5-coder-32b-instruct` | `qwen` | 32.8K | $0.66 | $1.00 | JSON |
 | `google/gemini-3.6-flash:batch` | `google` | 1M | $0.375 | $1.88 | Tools, Vision, Reasoning, JSON |
@@ -264,7 +265,6 @@ Prices are normalized to **USD per 1,000,000 tokens**. Blended price assumes a 3
 | `google/gemini-3.8-flash:batch` | `google` | 1M | $0.375 | $1.88 | Tools, Vision, Reasoning, JSON |
 | `mistralai/mistral-large-2512` | `mistralai` | 262.1K | $0.5 | $1.50 | Tools, Vision, JSON |
 | `radixark/daisyrose-27b` | `radixark` | 262.1K | $0.2 | $2.50 | Tools, Vision, Reasoning, JSON |
-| `z-ai/glm-5.3` | `z-ai` | 1M | $0.45 | $2.00 | Tools, Reasoning, JSON |
 | `openai/gpt-5.4-mini:batch` | `openai` | 400K | $0.375 | $2.25 | Tools, Vision, Reasoning, JSON |
 | `qwen/qwen3.5-27b` | `qwen` | 262.1K | $0.26 | $2.60 | Tools, Vision, Reasoning, JSON |
 | `google/gemini-3.5-flash-lite` | `google` | 1M | $0.3 | $2.50 | Tools, Vision, Reasoning, JSON |
@@ -495,6 +495,7 @@ Prices are normalized to **USD per 1,000,000 tokens**. Blended price assumes a 3
 | `tngtech/deepseek-r1t2-chimera` | `tngtech` | 131.1K | $1.00 | $2.62 | Reasoning, JSON |
 | `amazon/nova-pro-v1` | `amazon` | 300K | $0.8 | $3.20 | Tools, Vision |
 | `minimax/minimax-m4` | `minimax` | 1M | $0.8 | $3.10 | Tools, Vision, Reasoning, JSON |
+| `z-ai/glm-5.2` | `z-ai` | 1M | $0.065 | $5.20 | Tools, Reasoning, JSON |
 | `moonshotai/kimi-k2.7-code` | `moonshotai` | 262.1K | $0.63 | $3.50 | Tools, Vision, Reasoning, JSON |
 | `moonshotai/kimi-k2.6` | `moonshotai` | 262.1K | $0.65 | $3.41 | Tools, Vision, Reasoning, JSON |
 | `qwen/qwen3.5-397b-a17b` | `qwen` | 262.1K | $0.5 | $3.60 | Tools, Vision, Reasoning, JSON |
@@ -505,12 +506,11 @@ Prices are normalized to **USD per 1,000,000 tokens**. Blended price assumes a 3
 | `qwen/qwen3.6-27b` | `qwen` | 262.1K | $0.45 | $3.20 | Tools, Vision, Reasoning, JSON |
 | `google/gemini-3-flash-preview` | `google` | 1M | $0.5 | $3.00 | Tools, Vision, Reasoning, JSON |
 | `google/gemini-3.1-flash-image` | `google` | 131.1K | $0.5 | $3.00 | Vision, Reasoning, JSON |
-| `z-ai/glm-5.2` | `z-ai` | 1M | $0.62 | $2.42 | Tools, Reasoning, JSON |
+| `deepseek/deepseek-v4-pro` | `deepseek` | 1M | $0.9 | $1.70 | Tools, Reasoning, JSON |
 | `mistralai/mistral-large-4-0` | `mistralai` | 1M | $0.7 | $2.10 | Tools, Vision, Reasoning, JSON |
 | `nex-agi/nex-ic` | `nex-agi` | 262.1K | $0.6 | $2.40 | Tools, Vision, Reasoning, JSON |
 | `openai/gpt-audio-mini` | `openai` | 128K | $0.6 | $2.40 | Tools, JSON |
 | `tencent/hy4.1-flash:tee` | `tencent` | 1M | $0.6 | $2.40 | Tools, Vision, Reasoning, JSON |
-| `deepseek/deepseek-v4-pro` | `deepseek` | 1M | $0.89 | $1.51 | Tools, Reasoning, JSON |
 | `aion-labs/aion-2.0` | `aion-labs` | 131.1K | $0.8 | $1.60 | Tools, Reasoning, JSON |
 | `anthropic/claude-haiku-4.5:batch` | `anthropic` | 200K | $0.5 | $2.50 | Tools, Vision, Reasoning, JSON |
 | `bytedance-seed/seed-2-1-turbo` | `bytedance-seed` | 262.1K | $0.5 | $2.50 | Tools, Vision, Reasoning, JSON |
@@ -527,15 +527,14 @@ Prices are normalized to **USD per 1,000,000 tokens**. Blended price assumes a 3
 | `google/gemini-3.5-flash-lite` | `google` | 1M | $0.3 | $2.50 | Tools, Vision, Reasoning, JSON |
 | `qwen/qwen3.5-27b` | `qwen` | 262.1K | $0.26 | $2.60 | Tools, Vision, Reasoning, JSON |
 | `openai/gpt-5.4-mini:batch` | `openai` | 400K | $0.375 | $2.25 | Tools, Vision, Reasoning, JSON |
-| `z-ai/glm-5.3` | `z-ai` | 1M | $0.45 | $2.00 | Tools, Reasoning, JSON |
 | `radixark/daisyrose-27b` | `radixark` | 262.1K | $0.2 | $2.50 | Tools, Vision, Reasoning, JSON |
 | `google/gemini-3.6-flash:batch` | `google` | 1M | $0.375 | $1.88 | Tools, Vision, Reasoning, JSON |
 | `google/gemini-3.7-flash:batch` | `google` | 1M | $0.375 | $1.88 | Tools, Vision, Reasoning, JSON |
 | `google/gemini-3.8-flash:batch` | `google` | 1M | $0.375 | $1.88 | Tools, Vision, Reasoning, JSON |
 | `z-ai/glm-4.7` | `z-ai` | 202.8K | $0.4 | $1.75 | Tools, Reasoning, JSON |
+| `amazon/ergo-1.0:batch` | `amazon` | 1M | $0.496 | $1.45 | Tools, Reasoning, JSON |
 | `qwen/qwen3.6-plus` | `qwen` | 1M | $0.325 | $1.95 | Tools, Vision, Reasoning, JSON |
 | `qwen/qwen3.5-122b-a10b` | `qwen` | 262.1K | $0.26 | $2.08 | Tools, Vision, Reasoning, JSON |
-| `amazon/ergo-1.0:batch` | `amazon` | 1M | $0.5 | $1.34 | Tools, Reasoning, JSON |
 | `bytedance-seed/seed-2.0-lite` | `bytedance-seed` | 262.1K | $0.25 | $2.00 | Tools, Vision, Reasoning, JSON |
 | `openai/gpt-5-mini` | `openai` | 400K | $0.25 | $2.00 | Tools, Vision, Reasoning, JSON |
 | `openai/gpt-5.1-codex-mini` | `openai` | 400K | $0.25 | $2.00 | Tools, Vision, Reasoning, JSON |
@@ -578,6 +577,7 @@ Prices are normalized to **USD per 1,000,000 tokens**. Blended price assumes a 3
 | `openai/gpt-5.6-luna` | `openai` | 1.1M | $0.2 | $1.20 | Tools, Vision, Reasoning, JSON |
 | `openai/gpt-5.6-luna-pro` | `openai` | 1.1M | $0.2 | $1.20 | Tools, Vision, Reasoning, JSON |
 | `z-ai/glm-4.6v` | `z-ai` | 131.1K | $0.3 | $0.9 | Tools, Vision, Reasoning |
+| `z-ai/glm-5.3` | `z-ai` | 1M | $0.0774 | $1.55 | Tools, Reasoning, JSON |
 | `stepfun/step-3.7-flash` | `stepfun` | 256K | $0.2 | $1.15 | Tools, Vision, Reasoning, JSON |
 | `deepseek/deepseek-v4.1-flash-1214:tee` | `deepseek` | 1M | $0.21 | $1.10 | Tools, Vision, Reasoning, JSON |
 | `~deepseek/deepseek-flash-latest:tee` | `deepseek` | 1M | $0.21 | $1.10 | Tools, Vision, Reasoning, JSON |
@@ -598,9 +598,11 @@ Prices are normalized to **USD per 1,000,000 tokens**. Blended price assumes a 3
 | `deepseek/deepseek-v3.2` | `deepseek` | 163.8K | $0.26 | $0.38 | Tools, Reasoning, JSON |
 | `google/gemini-3.1-flash-lite-image:batch` | `google` | 65.5K | $0.125 | $0.75 | Vision, Reasoning, JSON |
 | `google/gemini-3.1-flash-lite:batch` | `google` | 1M | $0.125 | $0.75 | Tools, Vision, Reasoning, JSON |
+| `deepseek/deepseek-v4.1-flash-1214` | `deepseek` | 1M | $0.15 | $0.6 | Tools, Vision, Reasoning, JSON |
 | `minimax/minimax-m3.1-flash` | `minimax` | 1M | $0.15 | $0.6 | Tools, Vision, Reasoning, JSON |
 | `mistralai/mistral-small-2603` | `mistralai` | 262.1K | $0.15 | $0.6 | Tools, Vision, Reasoning, JSON |
 | `upstage/solar-pro4` | `upstage` | 524.3K | $0.15 | $0.6 | Tools, Reasoning, JSON |
+| `~deepseek/deepseek-flash-latest` | `deepseek` | 1M | $0.15 | $0.6 | Tools, Vision, Reasoning, JSON |
 | `openai/gpt-5.4-nano:batch` | `openai` | 400K | $0.1 | $0.625 | Tools, Vision, Reasoning, JSON |
 | `nvidia/nemotron-3.5-super-vl` | `nvidia` | 1M | $0.15 | $0.47 | Tools, Vision, Reasoning, JSON |
 | `qwen/qwen3.8-flash` | `qwen` | 1M | $0.15 | $0.47 | Tools, Vision, Reasoning, JSON |
@@ -635,6 +637,7 @@ Prices are normalized to **USD per 1,000,000 tokens**. Blended price assumes a 3
 | `google/gemma-4-31b-it:tee` | `google` | 262.1K | $0.095 | $0.29 | Tools, Vision, Reasoning, JSON |
 | `meta/muse-ember-1.1` | `meta` | 1M | $0.07 | $0.35 | Tools, Vision, Reasoning, JSON |
 | `openai/gpt-5-nano` | `openai` | 400K | $0.05 | $0.4 | Tools, Vision, Reasoning, JSON |
+| `qwen/qwen4-35b-a3b` | `qwen` | 1M | $0.06 | $0.36 | Tools, Vision, Reasoning, JSON |
 | `mistralai/mistral-small-2603:batch` | `mistralai` | 262.1K | $0.075 | $0.3 | Tools, Vision, Reasoning, JSON |
 | `qwen/qwen3-32b` | `qwen` | 131.1K | $0.08 | $0.28 | Tools, Reasoning, JSON |
 | `rekaai/reka-flash-3` | `rekaai` | 65.5K | $0.1 | $0.2 | Reasoning, JSON |
@@ -643,7 +646,6 @@ Prices are normalized to **USD per 1,000,000 tokens**. Blended price assumes a 3
 | `~z-ai/glm-flash-latest` | `z-ai` | 1M | $0.075 | $0.25 | Tools, Vision, Reasoning, JSON |
 | `qwen/qwen3.5-flash-02-23` | `qwen` | 1M | $0.065 | $0.26 | Tools, Vision, Reasoning, JSON |
 | `deepseek/deepseek-v4-flash` | `deepseek` | 1M | $0.09 | $0.18 | Tools, Reasoning, JSON |
-| `google/gemma-4-26b-a4b-it` | `google` | 262.1K | $0.075 | $0.225 | Tools, Vision, Reasoning, JSON |
 | `liquid/lfm-3-1.7b` | `liquid` | 262.1K | $0.08 | $0.2 | Tools, Reasoning, JSON |
 | `deepseek/deepseek-v4.1-flash-1017` | `deepseek` | 1M | $0.04 | $0.3 | Tools, Vision, Reasoning, JSON |
 | `thinkingmachines/inkling-2-mini:tee` | `thinkingmachines` | 262.1K | $0.06 | $0.24 | Tools, Vision, Reasoning, JSON |
@@ -652,33 +654,31 @@ Prices are normalized to **USD per 1,000,000 tokens**. Blended price assumes a 3
 | `openai/gpt-6-luna:batch` | `openai` | 1.1M | $0.05 | $0.25 | Tools, Vision, Reasoning, JSON |
 | `subquadratic/subq-savant-1.5` | `subquadratic` | 4.2M | $0.05 | $0.25 | Tools, Vision, Reasoning, JSON |
 | `deepseek/deepseek-v4.1-flash` | `deepseek` | 1M | $0.05 | $0.24 | Tools, Vision, Reasoning, JSON |
-| `google/gemma-4-31b-it` | `google` | 262.1K | $0.083 | $0.139 | Tools, Vision, Reasoning, JSON |
 | `qwen/qwen3.5-9b` | `qwen` | 262.1K | $0.085 | $0.125 | Tools, Vision, Reasoning, JSON |
 | `prism-ml/ternary-bonsai-2-9b` | `prism-ml` | 262.1K | $0.08 | $0.13 | Tools, Vision, Reasoning, JSON |
 | `deepseek/deepseek-v4-flash-0731` | `deepseek` | 1M | $0.06 | $0.18 | Tools, Reasoning, JSON |
 | `~deepseek/deepseek-v4-flash-latest` | `deepseek` | 1M | $0.06 | $0.18 | Tools, Reasoning, JSON |
+| `google/gemma-4-26b-a4b-it` | `google` | 262.1K | $0.0455 | $0.221 | Tools, Vision, Reasoning, JSON |
+| `tencent/hy4-flash` | `tencent` | 1M | $0.05 | $0.2 | Tools, Vision, Reasoning, JSON |
 | `ibm-granite/granite-4.2-8b` | `ibm-granite` | 131.1K | $0.06 | $0.15 | Tools, Reasoning, JSON |
 | `nvidia/nemotron-3.5-lightning` | `nvidia` | 262.1K | $0.05 | $0.16 | Tools, Reasoning, JSON |
+| `deepseek/deepseek-v4.1-flash-1214:batch` | `deepseek` | 1M | $0.05 | $0.15 | Tools, Vision, Reasoning, JSON |
 | `deepseek/deepseek-v4.1-flash:batch` | `deepseek` | 1M | $0.05 | $0.15 | Tools, Vision, Reasoning, JSON |
 | `deepseek/deepseek-v4-flash-0731:batch` | `deepseek` | 1M | $0.048 | $0.144 | Tools, Reasoning, JSON |
+| `google/gemma-4-31b-it` | `google` | 262.1K | $0.061 | $0.103 | Tools, Vision, Reasoning, JSON |
 | `qwen/qwen4-35b-a3b:batch` | `qwen` | 1M | $0.03 | $0.18 | Tools, Vision, Reasoning, JSON |
 | `qwen/qwen4-35b-a3b:tee` | `qwen` | 1M | $0.029 | $0.175 | Tools, Vision, Reasoning, JSON |
 | `deepseek/deepseek-v4.1-flash-1017:batch` | `deepseek` | 1M | $0.035 | $0.149 | Tools, Vision, Reasoning, JSON |
-| `deepseek/deepseek-v4.1-flash-1214:batch` | `deepseek` | 1M | $0.038 | $0.135 | Tools, Vision, Reasoning, JSON |
 | `mistralai/mistral-5-nano` | `mistralai` | 1M | $0.042 | $0.12 | Tools, Vision, Reasoning, JSON |
-| `tencent/hy4-flash` | `tencent` | 1M | $0.035 | $0.1405 | Tools, Vision, Reasoning, JSON |
 | `tencent/hy4.1-flash` | `tencent` | 1M | $0.035 | $0.1405 | Tools, Vision, Reasoning, JSON |
 | `openai/gpt-oss-120b:batch` | `openai` | 131.1K | $0.0296 | $0.136 | Tools, Reasoning, JSON |
 | `openai/gpt-oss-20b` | `openai` | 131.1K | $0.03 | $0.13 | Tools, Reasoning, JSON |
 | `qwen/qwen3.7-flash` | `qwen` | 1M | $0.03 | $0.13 | Tools, Vision, Reasoning, JSON |
 | `google/gemma-4-26b-a4b-it:tee` | `google` | 262.1K | $0.032 | $0.117 | Tools, Vision, Reasoning, JSON |
-| `qwen/qwen4-35b-a3b` | `qwen` | 1M | $0.02 | $0.15 | Tools, Vision, Reasoning, JSON |
 | `upstage/solar-mini-4-5` | `upstage` | 524.3K | $0.03 | $0.12 | Tools, Reasoning, JSON |
 | `openai/gpt-oss-20b:batch` | `openai` | 131.1K | $0.024 | $0.112 | Tools, Reasoning, JSON |
 | `thinkingmachines/inkling-2-mini` | `thinkingmachines` | 1M | $0.0248 | $0.099 | Tools, Vision, Reasoning, JSON |
 | `z-ai/glm-5.3-flash:batch` | `z-ai` | 1M | $0.023 | $0.068 | Tools, Vision, Reasoning, JSON |
-| `deepseek/deepseek-v4.1-flash-1214` | `deepseek` | 1M | $0.015 | $0.06 | Tools, Vision, Reasoning, JSON |
-| `~deepseek/deepseek-flash-latest` | `deepseek` | 1M | $0.015 | $0.06 | Tools, Vision, Reasoning, JSON |
 
 ## Long-Context Tier (>= 200K Tokens)
 
@@ -750,20 +750,17 @@ Prices are normalized to **USD per 1,000,000 tokens**. Blended price assumes a 3
 | `prime-intellect/intellect-4:free` | `prime-intellect` | 1M | Free | Free | Tools, Reasoning, JSON |
 | `z-ai/glm-5.3:free` | `z-ai` | 1M | Free | Free | Tools, Reasoning, JSON |
 | `~z-ai/glm-latest:free` | `z-ai` | 1M | Free | Free | Tools, Reasoning, JSON |
-| `deepseek/deepseek-v4.1-flash-1214` | `deepseek` | 1M | $0.015 | $0.06 | Tools, Vision, Reasoning, JSON |
-| `~deepseek/deepseek-flash-latest` | `deepseek` | 1M | $0.015 | $0.06 | Tools, Vision, Reasoning, JSON |
 | `z-ai/glm-5.3-flash:batch` | `z-ai` | 1M | $0.023 | $0.068 | Tools, Vision, Reasoning, JSON |
 | `thinkingmachines/inkling-2-mini` | `thinkingmachines` | 1M | $0.0248 | $0.099 | Tools, Vision, Reasoning, JSON |
-| `qwen/qwen4-35b-a3b` | `qwen` | 1M | $0.02 | $0.15 | Tools, Vision, Reasoning, JSON |
-| `tencent/hy4-flash` | `tencent` | 1M | $0.035 | $0.1405 | Tools, Vision, Reasoning, JSON |
 | `tencent/hy4.1-flash` | `tencent` | 1M | $0.035 | $0.1405 | Tools, Vision, Reasoning, JSON |
 | `mistralai/mistral-5-nano` | `mistralai` | 1M | $0.042 | $0.12 | Tools, Vision, Reasoning, JSON |
-| `deepseek/deepseek-v4.1-flash-1214:batch` | `deepseek` | 1M | $0.038 | $0.135 | Tools, Vision, Reasoning, JSON |
 | `deepseek/deepseek-v4.1-flash-1017:batch` | `deepseek` | 1M | $0.035 | $0.149 | Tools, Vision, Reasoning, JSON |
 | `qwen/qwen4-35b-a3b:tee` | `qwen` | 1M | $0.029 | $0.175 | Tools, Vision, Reasoning, JSON |
 | `qwen/qwen4-35b-a3b:batch` | `qwen` | 1M | $0.03 | $0.18 | Tools, Vision, Reasoning, JSON |
 | `deepseek/deepseek-v4-flash-0731:batch` | `deepseek` | 1M | $0.048 | $0.144 | Tools, Reasoning, JSON |
+| `deepseek/deepseek-v4.1-flash-1214:batch` | `deepseek` | 1M | $0.05 | $0.15 | Tools, Vision, Reasoning, JSON |
 | `deepseek/deepseek-v4.1-flash:batch` | `deepseek` | 1M | $0.05 | $0.15 | Tools, Vision, Reasoning, JSON |
+| `tencent/hy4-flash` | `tencent` | 1M | $0.05 | $0.2 | Tools, Vision, Reasoning, JSON |
 | `deepseek/deepseek-v4-flash-0731` | `deepseek` | 1M | $0.06 | $0.18 | Tools, Reasoning, JSON |
 | `~deepseek/deepseek-v4-flash-latest` | `deepseek` | 1M | $0.06 | $0.18 | Tools, Reasoning, JSON |
 | `deepseek/deepseek-v4.1-flash` | `deepseek` | 1M | $0.05 | $0.24 | Tools, Vision, Reasoning, JSON |
@@ -772,6 +769,7 @@ Prices are normalized to **USD per 1,000,000 tokens**. Blended price assumes a 3
 | `z-ai/glm-5.3-flash` | `z-ai` | 1M | $0.075 | $0.25 | Tools, Vision, Reasoning, JSON |
 | `~z-ai/glm-flash-latest` | `z-ai` | 1M | $0.075 | $0.25 | Tools, Vision, Reasoning, JSON |
 | `mistralai/mistral-5-flash` | `mistralai` | 1M | $0.084 | $0.24 | Tools, Vision, Reasoning, JSON |
+| `qwen/qwen4-35b-a3b` | `qwen` | 1M | $0.06 | $0.36 | Tools, Vision, Reasoning, JSON |
 | `meta/muse-ember-1.1` | `meta` | 1M | $0.07 | $0.35 | Tools, Vision, Reasoning, JSON |
 | `google/gemini-2.5-flash-lite` | `google` | 1M | $0.1 | $0.4 | Tools, Vision, Reasoning, JSON |
 | `prime-intellect/intellect-4` | `prime-intellect` | 1M | $0.1 | $0.4 | Tools, Reasoning, JSON |
@@ -782,12 +780,15 @@ Prices are normalized to **USD per 1,000,000 tokens**. Blended price assumes a 3
 | `reflection/beam-1.0-501b-a23b` | `reflection` | 1M | $0.125 | $0.4 | Tools, Reasoning, JSON |
 | `meta/muse-ember` | `meta` | 1M | $0.1 | $0.5 | Tools, Vision, Reasoning, JSON |
 | `nvidia/nemotron-3.5-super-vl` | `nvidia` | 1M | $0.15 | $0.47 | Tools, Vision, Reasoning, JSON |
+| `deepseek/deepseek-v4.1-flash-1214` | `deepseek` | 1M | $0.15 | $0.6 | Tools, Vision, Reasoning, JSON |
 | `minimax/minimax-m3.1-flash` | `minimax` | 1M | $0.15 | $0.6 | Tools, Vision, Reasoning, JSON |
+| `~deepseek/deepseek-flash-latest` | `deepseek` | 1M | $0.15 | $0.6 | Tools, Vision, Reasoning, JSON |
 | `google/gemini-3.1-flash-lite:batch` | `google` | 1M | $0.125 | $0.75 | Tools, Vision, Reasoning, JSON |
 | `deepseek/deepseek-v4-flash-vision-exp` | `deepseek` | 1M | $0.2156 | $0.6468 | Tools, Vision, Reasoning, JSON |
 | `google/gemini-3.5-flash-lite:batch` | `google` | 1M | $0.15 | $1.25 | Tools, Vision, Reasoning, JSON |
 | `deepseek/deepseek-v4.1-flash-1214:tee` | `deepseek` | 1M | $0.21 | $1.10 | Tools, Vision, Reasoning, JSON |
 | `~deepseek/deepseek-flash-latest:tee` | `deepseek` | 1M | $0.21 | $1.10 | Tools, Vision, Reasoning, JSON |
+| `z-ai/glm-5.3` | `z-ai` | 1M | $0.0774 | $1.55 | Tools, Reasoning, JSON |
 | `thinkingmachines/inkling-2-small` | `thinkingmachines` | 1M | $0.19 | $1.50 | Tools, Vision, Reasoning, JSON |
 | `z-ai/glm-5.3:batch` | `z-ai` | 1M | $0.28 | $1.25 | Tools, Reasoning, JSON |
 | `deepseek/deepseek-v4.1-flash-1017:tee` | `deepseek` | 1M | $0.3 | $1.20 | Tools, Vision, Reasoning, JSON |
@@ -803,17 +804,16 @@ Prices are normalized to **USD per 1,000,000 tokens**. Blended price assumes a 3
 | `inclusionai/ling-3.1-flash` | `inclusionai` | 1M | $0.4 | $1.20 | Tools, Reasoning, JSON |
 | `xiaomi/mimo-v2.6-flash-mopd` | `xiaomi` | 1M | $0.5 | $1.00 | Tools, Vision, Reasoning, JSON |
 | `tencent/hy4` | `tencent` | 1M | $0.417 | $1.25 | Tools, Vision, Reasoning, JSON |
-| `amazon/ergo-1.0:batch` | `amazon` | 1M | $0.5 | $1.34 | Tools, Reasoning, JSON |
+| `amazon/ergo-1.0:batch` | `amazon` | 1M | $0.496 | $1.45 | Tools, Reasoning, JSON |
 | `google/gemini-3.6-flash:batch` | `google` | 1M | $0.375 | $1.88 | Tools, Vision, Reasoning, JSON |
 | `google/gemini-3.7-flash:batch` | `google` | 1M | $0.375 | $1.88 | Tools, Vision, Reasoning, JSON |
 | `google/gemini-3.8-flash:batch` | `google` | 1M | $0.375 | $1.88 | Tools, Vision, Reasoning, JSON |
-| `z-ai/glm-5.3` | `z-ai` | 1M | $0.45 | $2.00 | Tools, Reasoning, JSON |
 | `google/gemini-3.5-flash-lite` | `google` | 1M | $0.3 | $2.50 | Tools, Vision, Reasoning, JSON |
-| `deepseek/deepseek-v4-pro` | `deepseek` | 1M | $0.89 | $1.51 | Tools, Reasoning, JSON |
 | `mistralai/mistral-large-4-0` | `mistralai` | 1M | $0.7 | $2.10 | Tools, Vision, Reasoning, JSON |
 | `tencent/hy4.1-flash:tee` | `tencent` | 1M | $0.6 | $2.40 | Tools, Vision, Reasoning, JSON |
-| `z-ai/glm-5.2` | `z-ai` | 1M | $0.62 | $2.42 | Tools, Reasoning, JSON |
+| `deepseek/deepseek-v4-pro` | `deepseek` | 1M | $0.9 | $1.70 | Tools, Reasoning, JSON |
 | `google/gemini-3-flash-preview` | `google` | 1M | $0.5 | $3.00 | Tools, Vision, Reasoning, JSON |
+| `z-ai/glm-5.2` | `z-ai` | 1M | $0.065 | $5.20 | Tools, Reasoning, JSON |
 | `minimax/minimax-m4` | `minimax` | 1M | $0.8 | $3.10 | Tools, Vision, Reasoning, JSON |
 | `stepfun/step-5` | `stepfun` | 1M | $1.00 | $2.70 | Tools, Vision, Reasoning, JSON |
 | `amazon/ergo-1.0` | `amazon` | 1M | $1.00 | $3.00 | Tools, Reasoning, JSON |
@@ -981,14 +981,14 @@ Prices are normalized to **USD per 1,000,000 tokens**. Blended price assumes a 3
 | `recursive/flint-v1.1:free` | `recursive` | 262.1K | Free | Free | Tools, Reasoning, JSON |
 | `~recursive/flint-latest:free` | `recursive` | 262.1K | Free | Free | Tools, Reasoning, JSON |
 | `google/gemma-4-26b-a4b-it:tee` | `google` | 262.1K | $0.032 | $0.117 | Tools, Vision, Reasoning, JSON |
+| `google/gemma-4-31b-it` | `google` | 262.1K | $0.061 | $0.103 | Tools, Vision, Reasoning, JSON |
 | `mistralai/ministral-8b-2512:batch` | `mistralai` | 262.1K | $0.075 | $0.075 | Tools, Vision, JSON |
 | `nvidia/nemotron-3.5-lightning` | `nvidia` | 262.1K | $0.05 | $0.16 | Tools, Reasoning, JSON |
+| `google/gemma-4-26b-a4b-it` | `google` | 262.1K | $0.0455 | $0.221 | Tools, Vision, Reasoning, JSON |
 | `prism-ml/ternary-bonsai-2-9b` | `prism-ml` | 262.1K | $0.08 | $0.13 | Tools, Vision, Reasoning, JSON |
 | `qwen/qwen3.5-9b` | `qwen` | 262.1K | $0.085 | $0.125 | Tools, Vision, Reasoning, JSON |
-| `google/gemma-4-31b-it` | `google` | 262.1K | $0.083 | $0.139 | Tools, Vision, Reasoning, JSON |
 | `thinkingmachines/inkling-2-mini:tee` | `thinkingmachines` | 262.1K | $0.06 | $0.24 | Tools, Vision, Reasoning, JSON |
 | `liquid/lfm-3-1.7b` | `liquid` | 262.1K | $0.08 | $0.2 | Tools, Reasoning, JSON |
-| `google/gemma-4-26b-a4b-it` | `google` | 262.1K | $0.075 | $0.225 | Tools, Vision, Reasoning, JSON |
 | `qwen/qwen3-coder-30b-a3b-instruct` | `qwen` | 262.1K | $0.07 | $0.28 | Tools, JSON |
 | `mistralai/mistral-small-2603:batch` | `mistralai` | 262.1K | $0.075 | $0.3 | Tools, Vision, Reasoning, JSON |
 | `qwen/qwen3-30b-a3b-instruct-2507` | `qwen` | 262.1K | $0.09 | $0.3 | Tools, JSON |
